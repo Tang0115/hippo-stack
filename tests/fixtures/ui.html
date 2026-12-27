@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>hippostack fixture: good and buggy UI</title>
+<style>
+  body { font-family: system-ui, sans-serif; padding: 24px; min-height: 600px; }
+  .menu { display: none; border: 1px solid #999; padding: 8px; width: 160px; }
+  .menu.open { display: block; }
+  .dialog { border: 1px solid #333; padding: 16px; margin: 8px 0; background: #fff; }
+  section { margin-bottom: 24px; }
+  body.dark main { background: #111; color: #eee; }
+  .warn { color: #8b0000; font-weight: 600; }
+</style>
+</head>
+<body>
+<!-- Each control has a "good" version that follows the UI rules and a "bad" one that breaks them. -->
+<section>
+  <button id="good-menu-btn">Good menu</button>
+  <div id="good-menu" class="menu" role="menu"><div>Item A</div><div>Item B</div></div>
+</section>
+<section>
+  <button id="bad-menu-btn">Bad menu</button>
+  <div id="bad-menu" class="menu" role="menu"><div>Item A</div><div>Item B</div></div>
+</section>
+<section>
+  <button id="good-modal-btn">Good modal</button>
+  <button id="bad-modal-btn">Bad modal</button>
+  <div id="dialogs"></div>
+</section>
+<section>
+  <button id="good-submit">Good submit</button> count: <span id="good-count">0</span>
+</section>
+<section>
+  <button id="bad-submit">Bad submit</button> count: <span id="bad-count">0</span>
+</section>
+<section>
+  <button id="bad-add">Bad add</button>
+  <ul id="bad-list"></ul>
+</section>
+<section>
+  <button id="toggle-btn">Toggle panel</button>
+  <div id="toggle-panel" class="menu">Panel</div>
+</section>
+<section>
+  <button id="show-wide">Show wide</button>
+  <div id="wide" style="display:none;white-space:nowrap">WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW</div>
+</section>
+<section>
+  <button id="dead-btn">Dead</button> count: <span id="dead-count">0</span>
+  <button id="throw-btn">Throw</button>
+  <div id="fake-btn" style="cursor:pointer" onclick="void 0">Fake button</div>
+  <button id="show-clipped">Show clipped</button>
+  <button id="slow-btn">Slow</button> <span id="slow-out">before</span> <div id="slow-box" style="display:none">late box</div>
+  <div id="clipped" style="display:none;position:absolute;left:1200px;width:400px">clipped</div>
+</section>
+<button id="show-tight">Show tight</button>
+<button id="show-ugly">Show ugly</button>
+<button id="show-darkzone">Show darkzone</button>
+<main><section id="darkzone" style="display:none">
+  <p>Task one <span class="warn">Overdue</span></p>
+  <input aria-label="Due date" value="x">
+</section>
+<section id="ugly" style="display:none">
+  <div style="display:flex;gap:8px"><input style="flex:1;min-width:0" aria-label="x"><button style="align-self:stretch;height:140px">Go</button></div>
+  <p>Due 2026-12-11</p>
+</section>
+<section id="tight" style="display:none;gap:8px;max-width:600px">
+  <span class="name" style="white-space:nowrap">Short name</span><button>Act</button>
+</section></main>
+<section id="look-good">
+  <p style="color:#222;background:#fff">Readable text</p>
+  <button style="padding:10px 16px">Save</button>
+</section>
+<section id="look-bad" style="background:#fff">
+  <p style="color:#ddd">Faint text nobody can read</p>
+  <h2 style="background:linear-gradient(90deg,#a0f,#0af);-webkit-background-clip:text;background-clip:text;color:transparent">Gradient title</h2>
+  <button style="padding:8px 12px">✨ Generate</button>
+  <button style="width:14px;height:14px;padding:0;font-size:8px">x</button>
+</section>
+<script>
+  document.getElementById('slow-btn').addEventListener('click', () => setTimeout(() => {
+    document.getElementById('slow-out').textContent = 'after';
+    document.getElementById('slow-box').style.display = 'block';
+  }, 400));
+  document.getElementById('show-darkzone').addEventListener('click', () => { document.getElementById('darkzone').style.display = 'block'; });
+  document.getElementById('show-ugly').addEventListener('click', () => { document.getElementById('ugly').style.display = 'block'; });
+  document.getElementById('show-tight').addEventListener('click', () => { document.getElementById('tight').style.display = 'flex'; });
+  document.getElementById('throw-btn').addEventListener('click', () => { throw new Error('kaboom'); });
+  document.getElementById('show-clipped').addEventListener('click', () => {
+    document.documentElement.style.overflowX = 'hidden';
+    document.getElementById('clipped').style.display = 'block';
+  });
+  const goodMenu = document.getElementById('good-menu');
+  document.getElementById('good-menu-btn').addEventListener('click', (e) => {
+    e.stopPropagation();
+    goodMenu.classList.toggle('open');
+  });
+  document.addEventListener('click', (e) => {
+    if (!goodMenu.contains(e.target)) goodMenu.classList.remove('open');
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') goodMenu.classList.remove('open');
+  });
+
+  // Bad menu: opens, never closes.
+  document.getElementById('bad-menu-btn').addEventListener('click', () => {
+    document.getElementById('bad-menu').classList.add('open');
+  });
+
+  const dialogs = document.getElementById('dialogs');
+  document.getElementById('good-modal-btn').addEventListener('click', () => {
+    if (dialogs.querySelector('.good-dialog')) return;
+    const d = document.createElement('div');
+    d.className = 'dialog good-dialog';
+    d.textContent = 'Good dialog';
+    dialogs.appendChild(d);
+  });
+  // Bad modal: stacks a new dialog on every click.
+  document.getElementById('bad-modal-btn').addEventListener('click', () => {
+    const d = document.createElement('div');
+    d.className = 'dialog bad-dialog';
+    d.textContent = 'Bad dialog';
+    dialogs.appendChild(d);
+  });
+
+  const goodBtn = document.getElementById('good-submit');
+  const goodCount = document.getElementById('good-count');
+  goodBtn.addEventListener('click', () => {
+    if (goodBtn.disabled) return;
+    goodBtn.disabled = true;
+    goodCount.textContent = String(Number(goodCount.textContent) + 1);
+    setTimeout(() => { goodBtn.disabled = false; }, 800);
+  });
+  const badCount = document.getElementById('bad-count');
+  document.getElementById('bad-submit').addEventListener('click', () => {
+    badCount.textContent = String(Number(badCount.textContent) + 1);
+  });
+  document.getElementById('bad-add').addEventListener('click', () => {
+    const li = document.createElement('li'); li.textContent = 'item';
+    document.getElementById('bad-list').appendChild(li);
+  });
+  document.getElementById('toggle-btn').addEventListener('click', () => {
+    document.getElementById('toggle-panel').classList.toggle('open');
+  });
+  document.getElementById('show-wide').addEventListener('click', () => {
+    document.getElementById('wide').style.display = 'block';
+  });
+</script>
+</body>
+</html>

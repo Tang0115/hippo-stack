@@ -1,0 +1,4 @@
+node_modules/
+.hippostack/evidence/
+.hippostack/secrets.md
+journal.md

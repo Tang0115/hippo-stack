@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# Start a hippostack session on Haiku (the cheap default; hippostack steps up to Opus when a job needs it).
+#   hippostack                    interactive session, then type what you want
+#   hippostack "add dark mode"    start straight away with a request
+if [[ $# -gt 0 ]]; then exec claude --model haiku "/hippostack $*"; else exec claude --model haiku; fi

@@ -1,0 +1,13 @@
+{
+  "name": "hippostack",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Claude Code skill pack: Fable/Opus/Sonnet chain, headless user-style testing, project notebook.",
+  "scripts": {
+    "test": "node --test tests/"
+  },
+  "dependencies": {
+    "playwright": "1.65.2"
+  }
+}
