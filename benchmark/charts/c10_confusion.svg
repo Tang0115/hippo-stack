@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="926.940841pt" height="410.634pt" viewBox="0 0 926.940841 410.634" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.0, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 410.634 
+L 926.940841 410.634 
+L 926.940841 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 123.12 207.968 
+L 233.407059 207.968 
+L 233.407059 88.10672 
+L 123.12 88.10672 
+z
+" clip-path="url(#p6c216d87cb)" style="fill: #9dc8f7; stroke: #9dc8f7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 238.002353 207.968 
+L 348.289412 207.968 
+L 348.289412 88.10672 
+L 238.002353 88.10672 
+z
+" clip-path="url(#p6c216d87cb)" style="fill: #f3d6d6; stroke: #f3d6d6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 123.12 335.48 
+L 233.407059 335.48 
+L 233.407059 215.61872 
+L 123.12 215.61872 
+z
+" clip-path="url(#p6c216d87cb)" style="fill: #f3d6d6; stroke: #f3d6d6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 238.002353 335.48 
+L 348.289412 335.48 
+L 348.289412 215.61872 
+L 238.002353 215.61872 
+z
+" clip-path="url(#p6c216d87cb)" style="fill: #9dc8f7; stroke: #9dc8f7; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 22px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="178.263529" y="146.1744" transform="rotate(-0 178.263529 146.1744)">1</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #666666" transform="translate(164.167279 178.762217)">failed,</text>
+    <text style="font-size: 10.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #666666" transform="translate(155.608959 192.884881)">escalated</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 22px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="293.145882" y="146.1744" transform="rotate(-0 293.145882 146.1744)">8</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #666666" transform="translate(279.049632 178.762217)">failed,</text>
+    <text style="font-size: 10.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #666666" transform="translate(258.237484 192.947225)">NOT escalated</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 22px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="178.263529" y="273.6864" transform="rotate(-0 178.263529 273.6864)">0</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 10.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #666666" transform="translate(161.442201 306.232381)">solved,</text>
+    <text style="font-size: 10.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #666666" transform="translate(136.362787 319.367389)">escalated anyway</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 22px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="293.145882" y="273.6864" transform="rotate(-0 293.145882 273.6864)">10</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 10.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #666666" transform="translate(276.324554 306.232381)">solved,</text>
+    <text style="font-size: 10.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #666666" transform="translate(261.445726 320.396881)">not escalated</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 12.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #191919" x="123.12" y="74.456" transform="rotate(-0 123.12 74.456)">RoadmapBench, signal: time cap</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_6">
+    <path d="M 398.837647 207.968 
+L 509.124706 207.968 
+L 509.124706 88.10672 
+L 398.837647 88.10672 
+z
+" clip-path="url(#p670e52dff5)" style="fill: #9dc8f7; stroke: #9dc8f7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 513.72 207.968 
+L 624.007059 207.968 
+L 624.007059 88.10672 
+L 513.72 88.10672 
+z
+" clip-path="url(#p670e52dff5)" style="fill: #f3d6d6; stroke: #f3d6d6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 398.837647 335.48 
+L 509.124706 335.48 
+L 509.124706 215.61872 
+L 398.837647 215.61872 
+z
+" clip-path="url(#p670e52dff5)" style="fill: #f3d6d6; stroke: #f3d6d6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 513.72 335.48 
+L 624.007059 335.48 
+L 624.007059 215.61872 
+L 513.72 215.61872 
+z
+" clip-path="url(#p670e52dff5)" style="fill: #9dc8f7; stroke: #9dc8f7; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 22px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="453.981176" y="146.1744" transform="rotate(-0 453.981176 146.1744)">2</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 10.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #666666" transform="translate(439.884926 178.762217)">failed,</text>
+    <text style="font-size: 10.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #666666" transform="translate(431.326606 192.884881)">escalated</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 22px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="568.863529" y="146.1744" transform="rotate(-0 568.863529 146.1744)">7</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 10.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #666666" transform="translate(554.767279 178.762217)">failed,</text>
+    <text style="font-size: 10.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #666666" transform="translate(533.955131 192.947225)">NOT escalated</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 22px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="453.981176" y="273.6864" transform="rotate(-0 453.981176 273.6864)">1</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 10.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #666666" transform="translate(437.159848 306.232381)">solved,</text>
+    <text style="font-size: 10.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #666666" transform="translate(412.080434 319.367389)">escalated anyway</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 22px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="568.863529" y="273.6864" transform="rotate(-0 568.863529 273.6864)">9</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 10.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #666666" transform="translate(552.042201 306.232381)">solved,</text>
+    <text style="font-size: 10.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #666666" transform="translate(537.163373 320.396881)">not escalated</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 12.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #191919" x="398.837647" y="74.456" transform="rotate(-0 398.837647 74.456)">RoadmapBench, signal: cap or admits gaps</text>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_10">
+    <path d="M 674.555294 207.968 
+L 784.842353 207.968 
+L 784.842353 88.10672 
+L 674.555294 88.10672 
+z
+" clip-path="url(#p88f2da61fe)" style="fill: #9dc8f7; stroke: #9dc8f7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 789.437647 207.968 
+L 899.724706 207.968 
+L 899.724706 88.10672 
+L 789.437647 88.10672 
+z
+" clip-path="url(#p88f2da61fe)" style="fill: #f3d6d6; stroke: #f3d6d6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 674.555294 335.48 
+L 784.842353 335.48 
+L 784.842353 215.61872 
+L 674.555294 215.61872 
+z
+" clip-path="url(#p88f2da61fe)" style="fill: #f3d6d6; stroke: #f3d6d6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 789.437647 335.48 
+L 899.724706 335.48 
+L 899.724706 215.61872 
+L 789.437647 215.61872 
+z
+" clip-path="url(#p88f2da61fe)" style="fill: #9dc8f7; stroke: #9dc8f7; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 22px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="729.698824" y="146.1744" transform="rotate(-0 729.698824 146.1744)">0</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 10.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #666666" transform="translate(715.602574 178.762217)">failed,</text>
+    <text style="font-size: 10.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #666666" transform="translate(707.044253 192.884881)">escalated</text>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 22px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="844.581176" y="146.1744" transform="rotate(-0 844.581176 146.1744)">6</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 10.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #666666" transform="translate(830.484926 178.762217)">failed,</text>
+    <text style="font-size: 10.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #666666" transform="translate(809.672778 192.947225)">NOT escalated</text>
+   </g>
+   <g id="text_23">
+    <text style="font-weight: 700; font-size: 22px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="729.698824" y="273.6864" transform="rotate(-0 729.698824 273.6864)">4</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 10.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #666666" transform="translate(712.877495 306.232381)">solved,</text>
+    <text style="font-size: 10.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #666666" transform="translate(687.798081 319.367389)">escalated anyway</text>
+   </g>
+   <g id="text_25">
+    <text style="font-weight: 700; font-size: 22px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="844.581176" y="273.6864" transform="rotate(-0 844.581176 273.6864)">37</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 10.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #666666" transform="translate(827.759848 306.232381)">solved,</text>
+    <text style="font-size: 10.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #666666" transform="translate(812.88102 320.396881)">not escalated</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 12.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #191919" x="674.555294" y="74.456" transform="rotate(-0 674.555294 74.456)">SWE-Bench Pro, signal: cap or admits gaps</text>
+   </g>
+  </g>
+  <g id="text_28">
+   <text style="font-weight: 700; font-size: 17px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #191919" x="7.2" y="23.775" transform="rotate(-0 7.2 23.775)">Most failures never asked for help; on SWE-Bench Pro every escalation was for finished work</text>
+  </g>
+  <g id="text_29">
+   <text style="font-size: 12px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #666666" x="7.2" y="38.156" transform="rotate(-0 7.2 38.156)">Cheap run = HippoStack v4g (Haiku lead). Rows: did the cheap run actually pass the hidden tests? Columns: did the signal escalate?</text>
+  </g>
+  <g id="text_30">
+   <text style="font-size: 10px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #666666" x="7.2" y="401.304" transform="rotate(-0 7.2 401.304)">"Admits gaps" = the final report matches a phrase list (see analysis/routing.py). Exploratory analysis of recorded runs.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p6c216d87cb">
+   <rect x="123.12" y="80.456" width="229.764706" height="255.024"/>
+  </clipPath>
+  <clipPath id="p670e52dff5">
+   <rect x="398.837647" y="80.456" width="229.764706" height="255.024"/>
+  </clipPath>
+  <clipPath id="p88f2da61fe">
+   <rect x="674.555294" y="80.456" width="229.764706" height="255.024"/>
+  </clipPath>
+ </defs>
+</svg>

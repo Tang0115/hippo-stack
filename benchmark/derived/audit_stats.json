@@ -1,0 +1,651 @@
+{
+ "prereg_swe": [
+  {
+   "version": "tstack-v4g",
+   "vs": "plain",
+   "n": 47,
+   "diff": -0.10638297872340426,
+   "ci": [
+    -0.19148936170212766,
+    -0.02127659574468085
+   ],
+   "excludes0": true
+  },
+  {
+   "version": "tstack-v4g",
+   "vs": "pstack",
+   "n": 47,
+   "diff": -0.10638297872340426,
+   "ci": [
+    -0.2127659574468085,
+    -0.02127659574468085
+   ],
+   "excludes0": true
+  },
+  {
+   "version": "tstack-v4g",
+   "vs": "gstack",
+   "n": 47,
+   "diff": -0.0425531914893617,
+   "ci": [
+    -0.1702127659574468,
+    0.06382978723404255
+   ],
+   "excludes0": false
+  },
+  {
+   "version": "tstack-v4g-opus",
+   "vs": "plain",
+   "n": 47,
+   "diff": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "excludes0": false
+  },
+  {
+   "version": "tstack-v4g-opus",
+   "vs": "pstack",
+   "n": 47,
+   "diff": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "excludes0": false
+  },
+  {
+   "version": "tstack-v4g-opus",
+   "vs": "gstack",
+   "n": 47,
+   "diff": 0.06382978723404255,
+   "ci": [
+    0.0,
+    0.14893617021276595
+   ],
+   "excludes0": false
+  },
+  {
+   "version": "tstack-v4j",
+   "vs": "plain",
+   "n": 47,
+   "diff": -0.10638297872340426,
+   "ci": [
+    -0.2127659574468085,
+    -0.02127659574468085
+   ],
+   "excludes0": true
+  },
+  {
+   "version": "tstack-v4j",
+   "vs": "pstack",
+   "n": 47,
+   "diff": -0.10638297872340426,
+   "ci": [
+    -0.19148936170212766,
+    -0.02127659574468085
+   ],
+   "excludes0": true
+  },
+  {
+   "version": "tstack-v4j",
+   "vs": "gstack",
+   "n": 47,
+   "diff": -0.0425531914893617,
+   "ci": [
+    -0.14893617021276595,
+    0.06382978723404255
+   ],
+   "excludes0": false
+  },
+  {
+   "version": "tstack-v4k",
+   "vs": "plain",
+   "n": 47,
+   "diff": -0.02127659574468085,
+   "ci": [
+    -0.06382978723404255,
+    0.0
+   ],
+   "excludes0": false
+  },
+  {
+   "version": "tstack-v4k",
+   "vs": "pstack",
+   "n": 47,
+   "diff": -0.02127659574468085,
+   "ci": [
+    -0.06382978723404255,
+    0.0
+   ],
+   "excludes0": false
+  },
+  {
+   "version": "tstack-v4k",
+   "vs": "gstack",
+   "n": 47,
+   "diff": 0.0425531914893617,
+   "ci": [
+    -0.0425531914893617,
+    0.1276595744680851
+   ],
+   "excludes0": false
+  }
+ ],
+ "prereg_rb": [
+  {
+   "config": "plain-parallel",
+   "diff": -0.03684210526315789,
+   "ci": [
+    -0.11052631578947367,
+    0.0
+   ],
+   "under_band": true
+  },
+  {
+   "config": "pstack",
+   "diff": -0.027485380116959068,
+   "ci": [
+    -0.07076023391812866,
+    0.0
+   ],
+   "under_band": true
+  },
+  {
+   "config": "gstack",
+   "diff": -0.12470760233918128,
+   "ci": [
+    -0.2482456140350877,
+    -0.03508771929824561
+   ],
+   "under_band": false
+  },
+  {
+   "config": "tstack-v4g",
+   "diff": -0.1097953216374269,
+   "ci": [
+    -0.25629020467836255,
+    0.056140350877192984
+   ],
+   "under_band": false
+  },
+  {
+   "config": "tstack-v4g-opus",
+   "diff": -0.035526315789473684,
+   "ci": [
+    -0.09078947368421053,
+    0.0
+   ],
+   "under_band": true
+  },
+  {
+   "config": "tstack-v4j",
+   "diff": -0.11555330634278003,
+   "ci": [
+    -0.293859649122807,
+    0.06496710526315759
+   ],
+   "under_band": false
+  },
+  {
+   "config": "tstack-v4k",
+   "diff": -0.011695906432748537,
+   "ci": [
+    -0.03508771929824561,
+    0.0
+   ],
+   "under_band": true
+  }
+ ],
+ "newcombe": [
+  {
+   "benchmark": "SWE-Bench Pro",
+   "config": "plain-parallel",
+   "b": 0,
+   "c": 1,
+   "diff": -0.02127659574468077,
+   "ci": [
+    -0.11679416309965684,
+    0.0634155249896171
+   ]
+  },
+  {
+   "benchmark": "SWE-Bench Pro",
+   "config": "pstack",
+   "b": 0,
+   "c": 0,
+   "diff": 0.0,
+   "ci": [
+    -0.08271051763346163,
+    0.08271051763346164
+   ]
+  },
+  {
+   "benchmark": "SWE-Bench Pro",
+   "config": "gstack",
+   "b": 0,
+   "c": 3,
+   "diff": -0.06382978723404253,
+   "ci": [
+    -0.17551446613945376,
+    0.029431793573691994
+   ]
+  },
+  {
+   "benchmark": "SWE-Bench Pro",
+   "config": "tstack-v4g",
+   "b": 0,
+   "c": 5,
+   "diff": -0.10638297872340419,
+   "ci": [
+    -0.2288066713834669,
+    -0.0030995181070980343
+   ]
+  },
+  {
+   "benchmark": "SWE-Bench Pro",
+   "config": "tstack-v4g-opus",
+   "b": 0,
+   "c": 0,
+   "diff": 0.0,
+   "ci": [
+    -0.08271051763346163,
+    0.08271051763346164
+   ]
+  },
+  {
+   "benchmark": "SWE-Bench Pro",
+   "config": "tstack-v4j",
+   "b": 0,
+   "c": 5,
+   "diff": -0.10638297872340419,
+   "ci": [
+    -0.2288066713834669,
+    -0.0030995181070980343
+   ]
+  },
+  {
+   "benchmark": "SWE-Bench Pro",
+   "config": "tstack-v4k",
+   "b": 0,
+   "c": 1,
+   "diff": -0.02127659574468077,
+   "ci": [
+    -0.11679416309965684,
+    0.0634155249896171
+   ]
+  },
+  {
+   "benchmark": "RoadmapBench",
+   "config": "plain-parallel",
+   "b": 0,
+   "c": 1,
+   "diff": -0.05263157894736836,
+   "ci": [
+    -0.22560747984255425,
+    0.11173158629849034
+   ]
+  },
+  {
+   "benchmark": "RoadmapBench",
+   "config": "pstack",
+   "b": 0,
+   "c": 2,
+   "diff": -0.10526315789473684,
+   "ci": [
+    -0.29282623810595443,
+    0.07651052126421082
+   ]
+  },
+  {
+   "benchmark": "RoadmapBench",
+   "config": "gstack",
+   "b": 0,
+   "c": 5,
+   "diff": -0.26315789473684204,
+   "ci": [
+    -0.46620505814283286,
+    -0.031819104252898384
+   ]
+  },
+  {
+   "benchmark": "RoadmapBench",
+   "config": "tstack-v4g",
+   "b": 1,
+   "c": 7,
+   "diff": -0.3157894736842105,
+   "ci": [
+    -0.5467546856292098,
+    -0.023244891648557753
+   ]
+  },
+  {
+   "benchmark": "RoadmapBench",
+   "config": "tstack-v4g-opus",
+   "b": 0,
+   "c": 2,
+   "diff": -0.10526315789473684,
+   "ci": [
+    -0.29282623810595443,
+    0.07651052126421082
+   ]
+  },
+  {
+   "benchmark": "RoadmapBench",
+   "config": "tstack-v4j",
+   "b": 1,
+   "c": 5,
+   "diff": -0.21052631578947367,
+   "ci": [
+    -0.44312448495163526,
+    0.05333153919528577
+   ]
+  },
+  {
+   "benchmark": "RoadmapBench",
+   "config": "tstack-v4k",
+   "b": 0,
+   "c": 1,
+   "diff": -0.05263157894736836,
+   "ci": [
+    -0.22560747984255425,
+    0.11173158629849034
+   ]
+  }
+ ],
+ "small_rb_wilcoxon": [
+  {
+   "config": "tstack-haiku",
+   "n": 19,
+   "diff": -0.08260233918128657,
+   "p": 0.234375,
+   "holm": 0.703125
+  },
+  {
+   "config": "pstack-cc-haiku",
+   "n": 19,
+   "diff": -0.09330143540669857,
+   "p": 0.125,
+   "holm": 0.5
+  },
+  {
+   "config": "gstack-haiku",
+   "n": 19,
+   "diff": -0.36650732133363717,
+   "p": 0.0018725554959720947,
+   "holm": 0.011235332975832568
+  },
+  {
+   "config": "tstack-sonnet",
+   "n": 19,
+   "diff": -0.03435672514619883,
+   "p": 0.875,
+   "holm": 1.0
+  },
+  {
+   "config": "pstack-cc-sonnet",
+   "n": 19,
+   "diff": -0.05921052631578947,
+   "p": 0.5,
+   "holm": 1.0
+  },
+  {
+   "config": "gstack-sonnet",
+   "n": 19,
+   "diff": -0.17461266803372066,
+   "p": 0.001953125,
+   "holm": 0.011235332975832568
+  }
+ ],
+ "cps_first_tries": [
+  {
+   "benchmark": "SWE-Bench Pro",
+   "config": "plain",
+   "solved": 46,
+   "cost": 48.1564,
+   "first_try_cost": 0.0
+  },
+  {
+   "benchmark": "SWE-Bench Pro",
+   "config": "plain-parallel",
+   "solved": 45,
+   "cost": 187.3144,
+   "first_try_cost": 12.9527
+  },
+  {
+   "benchmark": "SWE-Bench Pro",
+   "config": "pstack",
+   "solved": 46,
+   "cost": 103.2313,
+   "first_try_cost": 0.0
+  },
+  {
+   "benchmark": "SWE-Bench Pro",
+   "config": "gstack",
+   "solved": 43,
+   "cost": 448.994,
+   "first_try_cost": 0.0
+  },
+  {
+   "benchmark": "SWE-Bench Pro",
+   "config": "tstack-v4g",
+   "solved": 41,
+   "cost": 46.9197,
+   "first_try_cost": 0.0
+  },
+  {
+   "benchmark": "SWE-Bench Pro",
+   "config": "tstack-v4g-opus",
+   "solved": 46,
+   "cost": 104.6622,
+   "first_try_cost": 0.0
+  },
+  {
+   "benchmark": "SWE-Bench Pro",
+   "config": "tstack-v4j",
+   "solved": 41,
+   "cost": 46.8077,
+   "first_try_cost": 0.0
+  },
+  {
+   "benchmark": "SWE-Bench Pro",
+   "config": "tstack-v4k",
+   "solved": 45,
+   "cost": 72.5812,
+   "first_try_cost": 5.544
+  },
+  {
+   "benchmark": "RoadmapBench",
+   "config": "plain",
+   "solved": 16,
+   "cost": 87.02420000000001,
+   "first_try_cost": 18.9909
+  },
+  {
+   "benchmark": "RoadmapBench",
+   "config": "plain-parallel",
+   "solved": 15,
+   "cost": 230.0326,
+   "first_try_cost": 0.0
+  },
+  {
+   "benchmark": "RoadmapBench",
+   "config": "pstack",
+   "solved": 14,
+   "cost": 172.1804,
+   "first_try_cost": 53.570299999999996
+  },
+  {
+   "benchmark": "RoadmapBench",
+   "config": "gstack",
+   "solved": 11,
+   "cost": 425.5336,
+   "first_try_cost": 159.0935
+  },
+  {
+   "benchmark": "RoadmapBench",
+   "config": "tstack-v4g",
+   "solved": 10,
+   "cost": 45.598800000000004,
+   "first_try_cost": 0.0
+  },
+  {
+   "benchmark": "RoadmapBench",
+   "config": "tstack-v4g-opus",
+   "solved": 14,
+   "cost": 114.6199,
+   "first_try_cost": 31.4803
+  },
+  {
+   "benchmark": "RoadmapBench",
+   "config": "tstack-v4j",
+   "solved": 12,
+   "cost": 50.6842,
+   "first_try_cost": 0.0
+  },
+  {
+   "benchmark": "RoadmapBench",
+   "config": "tstack-v4k",
+   "solved": 15,
+   "cost": 151.6458,
+   "first_try_cost": 0.0
+  }
+ ],
+ "v4g_split": {
+  "plain": [
+   43,
+   3
+  ],
+  "plain-parallel": [
+   42,
+   3
+  ],
+  "pstack": [
+   43,
+   3
+  ],
+  "gstack": [
+   41,
+   2
+  ],
+  "tstack-v4g": [
+   40,
+   1
+  ],
+  "tstack-v4g-opus": [
+   43,
+   3
+  ],
+  "tstack-v4j": [
+   38,
+   3
+  ],
+  "tstack-v4k": [
+   42,
+   3
+  ]
+ },
+ "native_tokens": [
+  {
+   "benchmark": "SWE-Bench Pro",
+   "set": "four-way common",
+   "n": 16,
+   "plain_mean_m": 0.3975,
+   "ratios": {
+    "gstack-full": 45.37264150943396,
+    "pstack-cc-full": 2.8003144654088046,
+    "tstack-full": 13.888364779874212
+   },
+   "n_by_arm": {
+    "gstack-full": 16,
+    "pstack-cc-full": 16,
+    "tstack-full": 16
+   }
+  },
+  {
+   "benchmark": "SWE-Bench Pro",
+   "set": "all tasks with a pair",
+   "n": 47,
+   "plain_mean_m": 0.5461702127659575,
+   "ratios": {
+    "gstack-full": 45.37264150943396,
+    "pstack-cc-full": 2.11024542267238,
+    "tstack-full": 10.709388391118036
+   },
+   "n_by_arm": {
+    "gstack-full": 16,
+    "pstack-cc-full": 47,
+    "tstack-full": 47
+   }
+  },
+  {
+   "benchmark": "RoadmapBench",
+   "set": "four-way common",
+   "n": 9,
+   "plain_mean_m": 2.0744444444444445,
+   "ratios": {
+    "gstack-full": 14.826459560792715,
+    "pstack-cc-full": 2.4606320299946436,
+    "tstack-full": 7.470273165506159
+   },
+   "n_by_arm": {
+    "gstack-full": 9,
+    "pstack-cc-full": 9,
+    "tstack-full": 9
+   }
+  },
+  {
+   "benchmark": "RoadmapBench",
+   "set": "all tasks with a pair",
+   "n": 19,
+   "plain_mean_m": 4.472105263157895,
+   "ratios": {
+    "gstack-full": 14.826459560792715,
+    "pstack-cc-full": 2.1492291396963634,
+    "tstack-full": 4.868659526891844
+   },
+   "n_by_arm": {
+    "gstack-full": 9,
+    "pstack-cc-full": 19,
+    "tstack-full": 19
+   }
+  }
+ ],
+ "native_gstack_rb": {
+  "n": 9,
+  "diff": -0.10900673400673401,
+  "negative_tasks": 3,
+  "p_resample_has_no_negative": 0.02601229487374891
+ },
+ "routing_prestart": [
+  {
+   "benchmark": "SWE-Bench Pro",
+   "cheap": "tstack-v4g",
+   "solved": 46.0,
+   "cost": 46.11279999999999,
+   "min_per_task": 15.80382978723404
+  },
+  {
+   "benchmark": "SWE-Bench Pro",
+   "cheap": "tstack-v4j",
+   "solved": 46.0,
+   "cost": 48.04609999999997,
+   "min_per_task": 19.89191489361702
+  },
+  {
+   "benchmark": "RoadmapBench",
+   "cheap": "tstack-v4g",
+   "solved": 17.0,
+   "cost": 68.4636,
+   "min_per_task": 31.221578947368418
+  },
+  {
+   "benchmark": "RoadmapBench",
+   "cheap": "tstack-v4j",
+   "solved": 17.0,
+   "cost": 73.18969999999999,
+   "min_per_task": 33.90157894736842
+  }
+ ]
+}

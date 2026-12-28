@@ -1,0 +1,8 @@
+config,cost_ratio_vs_plain,solved_plain_not,plain_solved_not,mcnemar_p,mcnemar_p_holm
+plain-parallel,2.6433176059073222,0,1,1.0,1
+pstack,1.978534706437979,0,2,0.5,1
+gstack,4.889830644809145,0,5,0.0625,0.4375
+tstack-v4g,0.5239783876209146,1,7,0.0703125,0.4375
+tstack-v4g-opus,1.3171037481528125,0,2,0.5,1
+tstack-v4j,0.5824150064005184,1,5,0.21875,1
+tstack-v4k,1.7425704574129954,0,1,1.0,1

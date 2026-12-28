@@ -1,0 +1,622 @@
+{
+ "method": "Cheap-first routing simulation from recorded runs (exploratory analysis, not part of the preregistered evaluation).\n\nUsage: python3 -I routing.py <res_dir> <out_dir>   (reads <out_dir>/data/runs_main.csv written by build_data.py and the\nraw runs rows in <res_dir> for each run's final report text). Writes <out_dir>/data/routing.json.\n\nStrategy simulated: run the cheap configuration; if the escalation signal fires, run plain Claude Code from scratch\n(sequential restart; the recorded plain run stands in for it). Time is serial (cheap + plain). Signals:\n  oracle      - the hidden tests say the cheap run failed (not available in practice; an upper bound)\n  cap         - the cheap run hit the time cap\n  cap_or_gaps - cap, or the cheap run's final report contains a phrase admitting unfinished work (REGEX below)\n  always / never - the two extremes\nSensitivity variants drop tasks whose grading is disputed (dsl-2.1.0: one feature-gate line decides the score; see the\ndsl report) or broken (plr-1.0.0: no patch can score).",
+ "regex": "\\b(not (yet )?(done|finished|complete|implemented|working)|incomplete|unfinished|could not|couldn't|unable to|(tests?|build) (still )?fail|failing tests?|remaining work|left to do|not (fully )?verified)\\b",
+ "cases": {
+  "SWE-Bench Pro | start tstack-v4g -> plain | all tasks": {
+   "tasks": 47,
+   "plain_alone": {
+    "solved": 46,
+    "cost": 48.1564,
+    "min_per_task": 14.5831914893617
+   },
+   "cheap_alone": {
+    "solved": 41,
+    "cost": 46.9197
+   },
+   "oracle": {
+    "escalated": 6,
+    "solved": 46,
+    "cost": 52.4522,
+    "cost_per_solve": 1.1402652173913044,
+    "min_per_task_serial": 17.12829787234043,
+    "true_pos": 6,
+    "false_pos": 0,
+    "false_neg": 0,
+    "true_neg": 41,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "never": {
+    "escalated": 0,
+    "solved": 41,
+    "cost": 46.919700000000006,
+    "cost_per_solve": 1.1443829268292685,
+    "min_per_task_serial": 16.465319148936167,
+    "true_pos": 0,
+    "false_pos": 0,
+    "false_neg": 6,
+    "true_neg": 41,
+    "precision": null,
+    "recall": 0.0
+   },
+   "always": {
+    "escalated": 47,
+    "solved": 46,
+    "cost": 95.07610000000004,
+    "cost_per_solve": 2.0668717391304354,
+    "min_per_task_serial": 31.048510638297866,
+    "true_pos": 6,
+    "false_pos": 41,
+    "false_neg": 0,
+    "true_neg": 0,
+    "precision": 0.1276595744680851,
+    "recall": 1.0
+   },
+   "cap": {
+    "escalated": 0,
+    "solved": 41,
+    "cost": 46.919700000000006,
+    "cost_per_solve": 1.1443829268292685,
+    "min_per_task_serial": 16.465319148936167,
+    "true_pos": 0,
+    "false_pos": 0,
+    "false_neg": 6,
+    "true_neg": 41,
+    "precision": null,
+    "recall": 0.0
+   },
+   "cap_or_gaps": {
+    "escalated": 4,
+    "solved": 41,
+    "cost": 51.415200000000006,
+    "cost_per_solve": 1.254029268292683,
+    "min_per_task_serial": 19.796595744680854,
+    "true_pos": 0,
+    "false_pos": 4,
+    "false_neg": 6,
+    "true_neg": 37,
+    "precision": 0.0,
+    "recall": 0.0
+   }
+  },
+  "SWE-Bench Pro | start tstack-v4j -> plain | all tasks": {
+   "tasks": 47,
+   "plain_alone": {
+    "solved": 46,
+    "cost": 48.1564,
+    "min_per_task": 14.5831914893617
+   },
+   "cheap_alone": {
+    "solved": 41,
+    "cost": 46.8077
+   },
+   "oracle": {
+    "escalated": 6,
+    "solved": 46,
+    "cost": 50.99729999999998,
+    "cost_per_solve": 1.1086369565217387,
+    "min_per_task_serial": 21.406595744680853,
+    "true_pos": 6,
+    "false_pos": 0,
+    "false_neg": 0,
+    "true_neg": 41,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "never": {
+    "escalated": 0,
+    "solved": 41,
+    "cost": 46.80769999999997,
+    "cost_per_solve": 1.1416512195121944,
+    "min_per_task_serial": 20.78404255319149,
+    "true_pos": 0,
+    "false_pos": 0,
+    "false_neg": 6,
+    "true_neg": 41,
+    "precision": null,
+    "recall": 0.0
+   },
+   "always": {
+    "escalated": 47,
+    "solved": 46,
+    "cost": 94.96410000000002,
+    "cost_per_solve": 2.0644369565217393,
+    "min_per_task_serial": 35.36723404255319,
+    "true_pos": 6,
+    "false_pos": 41,
+    "false_neg": 0,
+    "true_neg": 0,
+    "precision": 0.1276595744680851,
+    "recall": 1.0
+   },
+   "cap": {
+    "escalated": 0,
+    "solved": 41,
+    "cost": 46.80769999999997,
+    "cost_per_solve": 1.1416512195121944,
+    "min_per_task_serial": 20.78404255319149,
+    "true_pos": 0,
+    "false_pos": 0,
+    "false_neg": 6,
+    "true_neg": 41,
+    "precision": null,
+    "recall": 0.0
+   },
+   "cap_or_gaps": {
+    "escalated": 7,
+    "solved": 41,
+    "cost": 51.97989999999998,
+    "cost_per_solve": 1.2678024390243898,
+    "min_per_task_serial": 22.884680851063827,
+    "true_pos": 0,
+    "false_pos": 7,
+    "false_neg": 6,
+    "true_neg": 34,
+    "precision": 0.0,
+    "recall": 0.0
+   }
+  },
+  "RoadmapBench | start tstack-v4g -> plain | all tasks": {
+   "tasks": 19,
+   "plain_alone": {
+    "solved": 16,
+    "cost": 87.02420000000001,
+    "min_per_task": 36.322105263157894
+   },
+   "cheap_alone": {
+    "solved": 10,
+    "cost": 45.598800000000004
+   },
+   "oracle": {
+    "escalated": 9,
+    "solved": 17,
+    "cost": 92.18059999999998,
+    "cost_per_solve": 5.422388235294116,
+    "min_per_task_serial": 51.90368421052633,
+    "true_pos": 9,
+    "false_pos": 0,
+    "false_neg": 0,
+    "true_neg": 10,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "never": {
+    "escalated": 0,
+    "solved": 10,
+    "cost": 45.598800000000004,
+    "cost_per_solve": 4.559880000000001,
+    "min_per_task_serial": 36.33526315789474,
+    "true_pos": 0,
+    "false_pos": 0,
+    "false_neg": 9,
+    "true_neg": 10,
+    "precision": null,
+    "recall": 0.0
+   },
+   "always": {
+    "escalated": 19,
+    "solved": 17,
+    "cost": 132.623,
+    "cost_per_solve": 7.80135294117647,
+    "min_per_task_serial": 72.65736842105262,
+    "true_pos": 9,
+    "false_pos": 10,
+    "false_neg": 0,
+    "true_neg": 0,
+    "precision": 0.47368421052631576,
+    "recall": 1.0
+   },
+   "cap": {
+    "escalated": 1,
+    "solved": 10,
+    "cost": 54.755,
+    "cost_per_solve": 5.4755,
+    "min_per_task_serial": 41.957894736842114,
+    "true_pos": 1,
+    "false_pos": 0,
+    "false_neg": 8,
+    "true_neg": 10,
+    "precision": 1.0,
+    "recall": 0.1111111111111111
+   },
+   "cap_or_gaps": {
+    "escalated": 3,
+    "solved": 11,
+    "cost": 63.17980000000001,
+    "cost_per_solve": 5.743618181818182,
+    "min_per_task_serial": 44.304210526315806,
+    "true_pos": 2,
+    "false_pos": 1,
+    "false_neg": 7,
+    "true_neg": 9,
+    "precision": 0.6666666666666666,
+    "recall": 0.2222222222222222
+   }
+  },
+  "RoadmapBench | start tstack-v4g -> plain | without dsl-2.1.0": {
+   "tasks": 18,
+   "plain_alone": {
+    "solved": 16,
+    "cost": 79.8561,
+    "min_per_task": 32.21055555555555
+   },
+   "cheap_alone": {
+    "solved": 9,
+    "cost": 42.749900000000004
+   },
+   "oracle": {
+    "escalated": 9,
+    "solved": 16,
+    "cost": 89.33169999999998,
+    "cost_per_solve": 5.583231249999999,
+    "min_per_task_serial": 52.07333333333335,
+    "true_pos": 9,
+    "false_pos": 0,
+    "false_neg": 0,
+    "true_neg": 9,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "never": {
+    "escalated": 0,
+    "solved": 9,
+    "cost": 42.74990000000001,
+    "cost_per_solve": 4.74998888888889,
+    "min_per_task_serial": 35.64000000000001,
+    "true_pos": 0,
+    "false_pos": 0,
+    "false_neg": 9,
+    "true_neg": 9,
+    "precision": null,
+    "recall": 0.0
+   },
+   "always": {
+    "escalated": 18,
+    "solved": 16,
+    "cost": 122.60599999999998,
+    "cost_per_solve": 7.662874999999999,
+    "min_per_task_serial": 67.85055555555556,
+    "true_pos": 9,
+    "false_pos": 9,
+    "false_neg": 0,
+    "true_neg": 0,
+    "precision": 0.5,
+    "recall": 1.0
+   },
+   "cap": {
+    "escalated": 1,
+    "solved": 9,
+    "cost": 51.90610000000001,
+    "cost_per_solve": 5.767344444444445,
+    "min_per_task_serial": 41.57500000000002,
+    "true_pos": 1,
+    "false_pos": 0,
+    "false_neg": 8,
+    "true_neg": 9,
+    "precision": 1.0,
+    "recall": 0.1111111111111111
+   },
+   "cap_or_gaps": {
+    "escalated": 3,
+    "solved": 10,
+    "cost": 60.33090000000001,
+    "cost_per_solve": 6.0330900000000005,
+    "min_per_task_serial": 44.05166666666668,
+    "true_pos": 2,
+    "false_pos": 1,
+    "false_neg": 7,
+    "true_neg": 8,
+    "precision": 0.6666666666666666,
+    "recall": 0.2222222222222222
+   }
+  },
+  "RoadmapBench | start tstack-v4g -> plain | without dsl-2.1.0 and plr-1.0.0": {
+   "tasks": 17,
+   "plain_alone": {
+    "solved": 16,
+    "cost": 70.6999,
+    "min_per_task": 27.821176470588238
+   },
+   "cheap_alone": {
+    "solved": 9,
+    "cost": 42.3329
+   },
+   "oracle": {
+    "escalated": 8,
+    "solved": 16,
+    "cost": 79.75849999999998,
+    "cost_per_solve": 4.984906249999999,
+    "min_per_task_serial": 41.78764705882353,
+    "true_pos": 8,
+    "false_pos": 0,
+    "false_neg": 0,
+    "true_neg": 9,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "never": {
+    "escalated": 0,
+    "solved": 9,
+    "cost": 42.33290000000001,
+    "cost_per_solve": 4.703655555555557,
+    "min_per_task_serial": 30.671764705882357,
+    "true_pos": 0,
+    "false_pos": 0,
+    "false_neg": 8,
+    "true_neg": 9,
+    "precision": null,
+    "recall": 0.0
+   },
+   "always": {
+    "escalated": 17,
+    "solved": 16,
+    "cost": 113.03279999999998,
+    "cost_per_solve": 7.064549999999999,
+    "min_per_task_serial": 58.49294117647059,
+    "true_pos": 8,
+    "false_pos": 9,
+    "false_neg": 0,
+    "true_neg": 0,
+    "precision": 0.47058823529411764,
+    "recall": 1.0
+   },
+   "cap": {
+    "escalated": 0,
+    "solved": 9,
+    "cost": 42.33290000000001,
+    "cost_per_solve": 4.703655555555557,
+    "min_per_task_serial": 30.671764705882357,
+    "true_pos": 0,
+    "false_pos": 0,
+    "false_neg": 8,
+    "true_neg": 9,
+    "precision": null,
+    "recall": 0.0
+   },
+   "cap_or_gaps": {
+    "escalated": 2,
+    "solved": 10,
+    "cost": 50.75770000000001,
+    "cost_per_solve": 5.07577,
+    "min_per_task_serial": 33.294117647058826,
+    "true_pos": 1,
+    "false_pos": 1,
+    "false_neg": 7,
+    "true_neg": 8,
+    "precision": 0.5,
+    "recall": 0.125
+   }
+  },
+  "RoadmapBench | start tstack-v4j -> plain | all tasks": {
+   "tasks": 19,
+   "plain_alone": {
+    "solved": 16,
+    "cost": 87.02420000000001,
+    "min_per_task": 36.322105263157894
+   },
+   "cheap_alone": {
+    "solved": 12,
+    "cost": 50.6842
+   },
+   "oracle": {
+    "escalated": 7,
+    "solved": 17,
+    "cost": 86.1265,
+    "cost_per_solve": 5.066264705882353,
+    "min_per_task_serial": 47.94052631578948,
+    "true_pos": 7,
+    "false_pos": 0,
+    "false_neg": 0,
+    "true_neg": 12,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "never": {
+    "escalated": 0,
+    "solved": 12,
+    "cost": 50.6842,
+    "cost_per_solve": 4.223683333333333,
+    "min_per_task_serial": 35.112631578947365,
+    "true_pos": 0,
+    "false_pos": 0,
+    "false_neg": 7,
+    "true_neg": 12,
+    "precision": null,
+    "recall": 0.0
+   },
+   "always": {
+    "escalated": 19,
+    "solved": 17,
+    "cost": 137.70839999999998,
+    "cost_per_solve": 8.100494117647058,
+    "min_per_task_serial": 71.43473684210527,
+    "true_pos": 7,
+    "false_pos": 12,
+    "false_neg": 0,
+    "true_neg": 0,
+    "precision": 0.3684210526315789,
+    "recall": 1.0
+   },
+   "cap": {
+    "escalated": 1,
+    "solved": 12,
+    "cost": 59.8404,
+    "cost_per_solve": 4.9867,
+    "min_per_task_serial": 40.735263157894735,
+    "true_pos": 1,
+    "false_pos": 0,
+    "false_neg": 6,
+    "true_neg": 12,
+    "precision": 1.0,
+    "recall": 0.14285714285714285
+   },
+   "cap_or_gaps": {
+    "escalated": 1,
+    "solved": 12,
+    "cost": 59.8404,
+    "cost_per_solve": 4.9867,
+    "min_per_task_serial": 40.735263157894735,
+    "true_pos": 1,
+    "false_pos": 0,
+    "false_neg": 6,
+    "true_neg": 12,
+    "precision": 1.0,
+    "recall": 0.14285714285714285
+   }
+  },
+  "RoadmapBench | start tstack-v4j -> plain | without dsl-2.1.0": {
+   "tasks": 18,
+   "plain_alone": {
+    "solved": 16,
+    "cost": 79.8561,
+    "min_per_task": 32.21055555555555
+   },
+   "cheap_alone": {
+    "solved": 11,
+    "cost": 46.8187
+   },
+   "oracle": {
+    "escalated": 7,
+    "solved": 16,
+    "cost": 82.26099999999998,
+    "cost_per_solve": 5.141312499999999,
+    "min_per_task_serial": 48.03666666666667,
+    "true_pos": 7,
+    "false_pos": 0,
+    "false_neg": 0,
+    "true_neg": 11,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "never": {
+    "escalated": 0,
+    "solved": 11,
+    "cost": 46.8187,
+    "cost_per_solve": 4.256245454545454,
+    "min_per_task_serial": 34.496111111111105,
+    "true_pos": 0,
+    "false_pos": 0,
+    "false_neg": 7,
+    "true_neg": 11,
+    "precision": null,
+    "recall": 0.0
+   },
+   "always": {
+    "escalated": 18,
+    "solved": 16,
+    "cost": 126.67479999999998,
+    "cost_per_solve": 7.9171749999999985,
+    "min_per_task_serial": 66.70666666666666,
+    "true_pos": 7,
+    "false_pos": 11,
+    "false_neg": 0,
+    "true_neg": 0,
+    "precision": 0.3888888888888889,
+    "recall": 1.0
+   },
+   "cap": {
+    "escalated": 1,
+    "solved": 11,
+    "cost": 55.974900000000005,
+    "cost_per_solve": 5.088627272727273,
+    "min_per_task_serial": 40.43111111111111,
+    "true_pos": 1,
+    "false_pos": 0,
+    "false_neg": 6,
+    "true_neg": 11,
+    "precision": 1.0,
+    "recall": 0.14285714285714285
+   },
+   "cap_or_gaps": {
+    "escalated": 1,
+    "solved": 11,
+    "cost": 55.974900000000005,
+    "cost_per_solve": 5.088627272727273,
+    "min_per_task_serial": 40.43111111111111,
+    "true_pos": 1,
+    "false_pos": 0,
+    "false_neg": 6,
+    "true_neg": 11,
+    "precision": 1.0,
+    "recall": 0.14285714285714285
+   }
+  },
+  "RoadmapBench | start tstack-v4j -> plain | without dsl-2.1.0 and plr-1.0.0": {
+   "tasks": 17,
+   "plain_alone": {
+    "solved": 16,
+    "cost": 70.6999,
+    "min_per_task": 27.821176470588238
+   },
+   "cheap_alone": {
+    "solved": 11,
+    "cost": 46.7183
+   },
+   "oracle": {
+    "escalated": 6,
+    "solved": 16,
+    "cost": 73.00439999999999,
+    "cost_per_solve": 4.562774999999999,
+    "min_per_task_serial": 37.51529411764706,
+    "true_pos": 6,
+    "false_pos": 0,
+    "false_neg": 0,
+    "true_neg": 11,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "never": {
+    "escalated": 0,
+    "solved": 11,
+    "cost": 46.7183,
+    "cost_per_solve": 4.247118181818181,
+    "min_per_task_serial": 29.46235294117647,
+    "true_pos": 0,
+    "false_pos": 0,
+    "false_neg": 6,
+    "true_neg": 11,
+    "precision": null,
+    "recall": 0.0
+   },
+   "always": {
+    "escalated": 17,
+    "solved": 16,
+    "cost": 117.41819999999998,
+    "cost_per_solve": 7.338637499999999,
+    "min_per_task_serial": 57.283529411764704,
+    "true_pos": 6,
+    "false_pos": 11,
+    "false_neg": 0,
+    "true_neg": 0,
+    "precision": 0.35294117647058826,
+    "recall": 1.0
+   },
+   "cap": {
+    "escalated": 0,
+    "solved": 11,
+    "cost": 46.7183,
+    "cost_per_solve": 4.247118181818181,
+    "min_per_task_serial": 29.46235294117647,
+    "true_pos": 0,
+    "false_pos": 0,
+    "false_neg": 6,
+    "true_neg": 11,
+    "precision": null,
+    "recall": 0.0
+   },
+   "cap_or_gaps": {
+    "escalated": 0,
+    "solved": 11,
+    "cost": 46.7183,
+    "cost_per_solve": 4.247118181818181,
+    "min_per_task_serial": 29.46235294117647,
+    "true_pos": 0,
+    "false_pos": 0,
+    "false_neg": 6,
+    "true_neg": 11,
+    "precision": null,
+    "recall": 0.0
+   }
+  }
+ }
+}

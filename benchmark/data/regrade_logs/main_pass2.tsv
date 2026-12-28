@@ -1,0 +1,13 @@
+pc	rb-runs56/ktx-0.10.0-plain-parallel	regrade2=1	min=1	load=6.43
+pc	rb-runs56/ktx-0.10.0-gstack	regrade2=1	min=1	load=6.01
+pc	runs56/element-web-66d0b318-tstack-haiku	regrade2=1	min=0	load=3.95
+pc	runs56/element-web-772df302-tstack-haiku	regrade2=1	min=0	load=2.25
+pc	runs56/flipt-2ca5dfb3-gstack	regrade2=1	min=2	load=8.15
+pc	runs56/flipt-524f2773-plain-parallel	regrade2=1	min=3	load=2.12
+pc	runs56/flipt-524f2773-pstack-cc-haiku	regrade2=1	min=2	load=1.99
+pc	runs56/flipt-524f2773-tstack-sonnet	regrade2=1	min=2	load=1.72
+pc	runs56/flipt-524f2773-tstack-v4j	regrade2=1	min=2	load=1.69
+pc	runs56/flipt-524f2773-tstack-v4k	regrade2=1	min=2	load=1.97
+pc	runs56/webclients-715dbd4e-tstack-v4k	regrade2=1	min=2	load=1.88
+vm	rb-runs56/pyg-1.6.3-gstack-haiku	regrade2=0.6666666666666666	min=0	load=1.59
+DIAG-F2-DONE

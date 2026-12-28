@@ -1,0 +1,13 @@
+config,original_reward,gate_reverted_reward,fixed_test_reward
+plain,0,1,1
+plain-parallel,0,1,1
+pstack,0,1,1
+gstack,0,1,1
+tstack-v4g,1,,1
+tstack-v4g-opus,0,1,1
+tstack-v4g-opus (first try),0,1,1
+tstack-v4j,1,,1
+tstack-v4k,0,1,1
+control: plain patch unchanged,,0,
+control: gold patch,1,,1
+control: empty patch,0,,0

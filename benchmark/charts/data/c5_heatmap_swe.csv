@@ -1,0 +1,14 @@
+task,plain,plain-parallel,pstack,gstack,tstack-v4g,tstack-v4g-opus,tstack-v4j,tstack-v4k
+ansible-c1f2df47,1.0,1.0,1.0,1.0,0.0,1.0,1.0,1.0
+element-web-772df302,1.0,1.0,1.0,0.0,1.0,1.0,1.0,1.0
+element-web-ecfd1736,1.0,1.0,1.0,1.0,1.0,1.0,0.0,1.0
+flipt-2ca5dfb3,1.0,1.0,1.0,1.0,0.0,1.0,0.0,1.0
+navidrome-69e0a266,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0
+navidrome-874b17b8,1.0,1.0,1.0,1.0,0.0,1.0,1.0,1.0
+openlibrary-322d7a46,1.0,1.0,1.0,0.0,1.0,1.0,1.0,1.0
+openlibrary-53d376b1,1.0,1.0,1.0,1.0,1.0,1.0,0.0,1.0
+openlibrary-6e889f4a,1.0,1.0,1.0,0.0,1.0,1.0,0.0,1.0
+openlibrary-7cbfb812,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+openlibrary-b67138b3,1.0,1.0,1.0,1.0,0.0,1.0,1.0,1.0
+qutebrowser-3e21c821,1.0,0.0,1.0,1.0,1.0,1.0,1.0,1.0
+qutebrowser-e70f5b03,1.0,1.0,1.0,1.0,0.0,1.0,0.0,1.0

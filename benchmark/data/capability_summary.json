@@ -1,0 +1,1530 @@
+{
+ "note": "- Same model: Opus 5.6 = plain, tstack (v4g pinned to Opus, arm tstack-v4g-opus), pstack-cc, gstack, plus pstack\n  (Cursor source tree) and plain-parallel; Haiku 5.5 / Sonnet 5.6 = the *-haiku / *-sonnet arms (every role pinned).\n  tstack v4g/v4j/v4k (real-model mixes) have no same-model plain: shown against plain Opus as \"mixed\", outside pools.\n- Cross-model packs (the same pack at all three models): tstack (v4g), pstack-cc, gstack. Pools use only these.\n- solved = reward >= 1. Rescued = plain (same model) unsolved, pack solved; broken = plain solved, pack unsolved.\n  Conditional rescue rate = rescued / pairs where plain failed; conditional break rate = broken / pairs where plain solved.\n- Runs with a model-pin violation are dropped (primary view).\n- Uncertainty: task-cluster bootstrap (seed 20261226, 4000 resamples of tasks; all setups and models of a resampled task\n  move together, which accounts for the same task appearing in many comparisons). Exact McNemar per pack x model.\n- Costs are estimated API-equivalent costs (token counts at API list prices); times and rewards are measured.",
+ "status": "final, Dec 27, corrected grades; Haiku priced per request",
+ "pin_violations_excluded": [
+  [
+   "SWE-Bench Pro",
+   "element-web-ecfd1736",
+   "pstack-cc-haiku"
+  ],
+  [
+   "SWE-Bench Pro",
+   "navidrome-874b17b8",
+   "pstack-cc-haiku"
+  ]
+ ],
+ "pooled": [
+  {
+   "comparisons": 139,
+   "unique_tasks": 47,
+   "plain_failed": 14,
+   "plain_solved": 125,
+   "rescued": 4,
+   "broken": 7,
+   "net": -3,
+   "rescue_rate": 0.2857,
+   "break_rate": 0.056,
+   "mean_solved_diff": -0.0216,
+   "mean_reward_diff": -0.0216,
+   "rescue_rate_ci95": [
+    0.0,
+    0.6667
+   ],
+   "break_rate_ci95": [
+    0.015,
+    0.1101
+   ],
+   "mean_solved_diff_ci95": [
+    -0.0797,
+    0.0365
+   ],
+   "mean_reward_diff_ci95": [
+    -0.0851,
+    0.0362
+   ],
+   "benchmark": "SWE-Bench Pro",
+   "model": "Haiku 5.5",
+   "packs": [
+    "tstack",
+    "pstack-cc",
+    "gstack"
+   ]
+  },
+  {
+   "comparisons": 141,
+   "unique_tasks": 47,
+   "plain_failed": 3,
+   "plain_solved": 138,
+   "rescued": 0,
+   "broken": 10,
+   "net": -10,
+   "rescue_rate": 0.0,
+   "break_rate": 0.0725,
+   "mean_solved_diff": -0.0709,
+   "mean_reward_diff": -0.0709,
+   "rescue_rate_ci95": [
+    0.0,
+    0.0
+   ],
+   "break_rate_ci95": [
+    0.0217,
+    0.1348
+   ],
+   "mean_solved_diff_ci95": [
+    -0.1348,
+    -0.0213
+   ],
+   "mean_reward_diff_ci95": [
+    -0.1348,
+    -0.0213
+   ],
+   "benchmark": "SWE-Bench Pro",
+   "model": "Sonnet 5.6",
+   "packs": [
+    "tstack",
+    "pstack-cc",
+    "gstack"
+   ]
+  },
+  {
+   "comparisons": 141,
+   "unique_tasks": 47,
+   "plain_failed": 3,
+   "plain_solved": 138,
+   "rescued": 0,
+   "broken": 5,
+   "net": -5,
+   "rescue_rate": 0.0,
+   "break_rate": 0.0362,
+   "mean_solved_diff": -0.0355,
+   "mean_reward_diff": -0.0355,
+   "rescue_rate_ci95": [
+    0.0,
+    0.0
+   ],
+   "break_rate_ci95": [
+    0.0071,
+    0.078
+   ],
+   "mean_solved_diff_ci95": [
+    -0.078,
+    -0.0071
+   ],
+   "mean_reward_diff_ci95": [
+    -0.078,
+    -0.0071
+   ],
+   "benchmark": "SWE-Bench Pro",
+   "model": "Opus 5.6",
+   "packs": [
+    "tstack",
+    "pstack-cc",
+    "gstack"
+   ]
+  },
+  {
+   "comparisons": 57,
+   "unique_tasks": 19,
+   "plain_failed": 30,
+   "plain_solved": 27,
+   "rescued": 3,
+   "broken": 9,
+   "net": -6,
+   "rescue_rate": 0.1,
+   "break_rate": 0.3333,
+   "mean_solved_diff": -0.1053,
+   "mean_reward_diff": -0.1808,
+   "rescue_rate_ci95": [
+    0.0,
+    0.2051
+   ],
+   "break_rate_ci95": [
+    0.1667,
+    0.5333
+   ],
+   "mean_solved_diff_ci95": [
+    -0.2456,
+    0.0175
+   ],
+   "mean_reward_diff_ci95": [
+    -0.2965,
+    -0.0816
+   ],
+   "benchmark": "RoadmapBench",
+   "model": "Haiku 5.5",
+   "packs": [
+    "tstack",
+    "pstack-cc",
+    "gstack"
+   ]
+  },
+  {
+   "comparisons": 57,
+   "unique_tasks": 19,
+   "plain_failed": 15,
+   "plain_solved": 42,
+   "rescued": 4,
+   "broken": 11,
+   "net": -7,
+   "rescue_rate": 0.2667,
+   "break_rate": 0.2619,
+   "mean_solved_diff": -0.1228,
+   "mean_reward_diff": -0.0894,
+   "rescue_rate_ci95": [
+    0.0,
+    0.6667
+   ],
+   "break_rate_ci95": [
+    0.1042,
+    0.4359
+   ],
+   "mean_solved_diff_ci95": [
+    -0.2982,
+    0.0526
+   ],
+   "mean_reward_diff_ci95": [
+    -0.2178,
+    -0.0041
+   ],
+   "benchmark": "RoadmapBench",
+   "model": "Sonnet 5.6",
+   "packs": [
+    "tstack",
+    "pstack-cc",
+    "gstack"
+   ]
+  },
+  {
+   "comparisons": 57,
+   "unique_tasks": 19,
+   "plain_failed": 9,
+   "plain_solved": 48,
+   "rescued": 0,
+   "broken": 10,
+   "net": -10,
+   "rescue_rate": 0.0,
+   "break_rate": 0.2083,
+   "mean_solved_diff": -0.1754,
+   "mean_reward_diff": -0.0665,
+   "rescue_rate_ci95": [
+    0.0,
+    0.0
+   ],
+   "break_rate_ci95": [
+    0.0588,
+    0.3922
+   ],
+   "mean_solved_diff_ci95": [
+    -0.3333,
+    -0.0526
+   ],
+   "mean_reward_diff_ci95": [
+    -0.1258,
+    -0.0181
+   ],
+   "benchmark": "RoadmapBench",
+   "model": "Opus 5.6",
+   "packs": [
+    "tstack",
+    "pstack-cc",
+    "gstack"
+   ]
+  }
+ ],
+ "interaction": [
+  {
+   "benchmark": "SWE-Bench Pro",
+   "packs": [
+    "tstack"
+   ],
+   "matched_tasks": 47,
+   "effect_solved_haiku": 0,
+   "effect_solved_haiku_ci95": [
+    -0.0851,
+    0.0851
+   ],
+   "effect_solved_sonnet": -0.0213,
+   "effect_solved_sonnet_ci95": [
+    -0.0638,
+    0
+   ],
+   "effect_solved_opus": 0,
+   "effect_solved_opus_ci95": [
+    0,
+    0
+   ],
+   "interaction_solved_haiku_minus_opus": 0,
+   "interaction_solved_haiku_minus_opus_ci95": [
+    -0.0851,
+    0.0851
+   ],
+   "interaction_solved_sonnet_minus_opus": -0.0213,
+   "interaction_solved_sonnet_minus_opus_ci95": [
+    -0.0638,
+    0
+   ],
+   "plain_solved_by_model": {
+    "haiku": 0.8936,
+    "sonnet": 0.9787,
+    "opus": 0.9787
+   },
+   "effect_reward_haiku": 0.0,
+   "effect_reward_haiku_ci95": [
+    -0.0851,
+    0.0851
+   ],
+   "effect_reward_sonnet": -0.0213,
+   "effect_reward_sonnet_ci95": [
+    -0.0638,
+    0.0
+   ],
+   "effect_reward_opus": 0.0,
+   "effect_reward_opus_ci95": [
+    0.0,
+    0.0
+   ],
+   "interaction_reward_haiku_minus_opus": 0.0,
+   "interaction_reward_haiku_minus_opus_ci95": [
+    -0.0851,
+    0.0851
+   ],
+   "interaction_reward_sonnet_minus_opus": -0.0213,
+   "interaction_reward_sonnet_minus_opus_ci95": [
+    -0.0638,
+    0.0
+   ],
+   "plain_reward_by_model": {
+    "haiku": 0.8936,
+    "sonnet": 0.9787,
+    "opus": 0.9787
+   }
+  },
+  {
+   "benchmark": "SWE-Bench Pro",
+   "packs": [
+    "pstack-cc"
+   ],
+   "matched_tasks": 45,
+   "effect_solved_haiku": -0.0444,
+   "effect_solved_haiku_ci95": [
+    -0.1111,
+    0
+   ],
+   "effect_solved_sonnet": -0.0667,
+   "effect_solved_sonnet_ci95": [
+    -0.1556,
+    0
+   ],
+   "effect_solved_opus": -0.0444,
+   "effect_solved_opus_ci95": [
+    -0.1111,
+    0
+   ],
+   "interaction_solved_haiku_minus_opus": 0.0,
+   "interaction_solved_haiku_minus_opus_ci95": [
+    -0.0667,
+    0.0667
+   ],
+   "interaction_solved_sonnet_minus_opus": -0.0222,
+   "interaction_solved_sonnet_minus_opus_ci95": [
+    -0.1111,
+    0.0444
+   ],
+   "plain_solved_by_model": {
+    "haiku": 0.9111,
+    "sonnet": 0.9778,
+    "opus": 0.9778
+   },
+   "effect_reward_haiku": -0.0444,
+   "effect_reward_haiku_ci95": [
+    -0.1111,
+    0.0
+   ],
+   "effect_reward_sonnet": -0.0667,
+   "effect_reward_sonnet_ci95": [
+    -0.1333,
+    0.0
+   ],
+   "effect_reward_opus": -0.0444,
+   "effect_reward_opus_ci95": [
+    -0.1111,
+    0.0
+   ],
+   "interaction_reward_haiku_minus_opus": 0.0,
+   "interaction_reward_haiku_minus_opus_ci95": [
+    -0.0667,
+    0.0667
+   ],
+   "interaction_reward_sonnet_minus_opus": -0.0222,
+   "interaction_reward_sonnet_minus_opus_ci95": [
+    -0.0889,
+    0.0444
+   ],
+   "plain_reward_by_model": {
+    "haiku": 0.9111,
+    "sonnet": 0.9778,
+    "opus": 0.9778
+   }
+  },
+  {
+   "benchmark": "SWE-Bench Pro",
+   "packs": [
+    "gstack"
+   ],
+   "matched_tasks": 47,
+   "effect_solved_haiku": -0.0213,
+   "effect_solved_haiku_ci95": [
+    -0.1064,
+    0.0638
+   ],
+   "effect_solved_sonnet": -0.1277,
+   "effect_solved_sonnet_ci95": [
+    -0.234,
+    -0.0426
+   ],
+   "effect_solved_opus": -0.0638,
+   "effect_solved_opus_ci95": [
+    -0.1277,
+    0
+   ],
+   "interaction_solved_haiku_minus_opus": 0.0426,
+   "interaction_solved_haiku_minus_opus_ci95": [
+    -0.0638,
+    0.1702
+   ],
+   "interaction_solved_sonnet_minus_opus": -0.0638,
+   "interaction_solved_sonnet_minus_opus_ci95": [
+    -0.1915,
+    0.0426
+   ],
+   "plain_solved_by_model": {
+    "haiku": 0.8936,
+    "sonnet": 0.9787,
+    "opus": 0.9787
+   },
+   "effect_reward_haiku": -0.0213,
+   "effect_reward_haiku_ci95": [
+    -0.1064,
+    0.0638
+   ],
+   "effect_reward_sonnet": -0.1277,
+   "effect_reward_sonnet_ci95": [
+    -0.234,
+    -0.0426
+   ],
+   "effect_reward_opus": -0.0638,
+   "effect_reward_opus_ci95": [
+    -0.1489,
+    0.0
+   ],
+   "interaction_reward_haiku_minus_opus": 0.0426,
+   "interaction_reward_haiku_minus_opus_ci95": [
+    -0.0638,
+    0.1702
+   ],
+   "interaction_reward_sonnet_minus_opus": -0.0638,
+   "interaction_reward_sonnet_minus_opus_ci95": [
+    -0.1702,
+    0.0426
+   ],
+   "plain_reward_by_model": {
+    "haiku": 0.8936,
+    "sonnet": 0.9787,
+    "opus": 0.9787
+   }
+  },
+  {
+   "benchmark": "SWE-Bench Pro",
+   "packs": [
+    "tstack",
+    "pstack-cc",
+    "gstack"
+   ],
+   "matched_tasks": 45,
+   "effect_solved_haiku": -0.037,
+   "effect_solved_haiku_ci95": [
+    -0.0889,
+    0.0148
+   ],
+   "effect_solved_sonnet": -0.0741,
+   "effect_solved_sonnet_ci95": [
+    -0.1407,
+    -0.0222
+   ],
+   "effect_solved_opus": -0.037,
+   "effect_solved_opus_ci95": [
+    -0.0815,
+    -0.0074
+   ],
+   "interaction_solved_haiku_minus_opus": 0.0,
+   "interaction_solved_haiku_minus_opus_ci95": [
+    -0.0593,
+    0.0667
+   ],
+   "interaction_solved_sonnet_minus_opus": -0.037,
+   "interaction_solved_sonnet_minus_opus_ci95": [
+    -0.0889,
+    0.0148
+   ],
+   "plain_solved_by_model": {
+    "haiku": 0.9111,
+    "sonnet": 0.9778,
+    "opus": 0.9778
+   },
+   "effect_reward_haiku": -0.037,
+   "effect_reward_haiku_ci95": [
+    -0.0963,
+    0.0074
+   ],
+   "effect_reward_sonnet": -0.0741,
+   "effect_reward_sonnet_ci95": [
+    -0.1407,
+    -0.0222
+   ],
+   "effect_reward_opus": -0.037,
+   "effect_reward_opus_ci95": [
+    -0.0741,
+    -0.0074
+   ],
+   "interaction_reward_haiku_minus_opus": 0.0,
+   "interaction_reward_haiku_minus_opus_ci95": [
+    -0.0593,
+    0.0667
+   ],
+   "interaction_reward_sonnet_minus_opus": -0.037,
+   "interaction_reward_sonnet_minus_opus_ci95": [
+    -0.0889,
+    0.0148
+   ],
+   "plain_reward_by_model": {
+    "haiku": 0.9111,
+    "sonnet": 0.9778,
+    "opus": 0.9778
+   }
+  },
+  {
+   "benchmark": "RoadmapBench",
+   "packs": [
+    "tstack"
+   ],
+   "matched_tasks": 19,
+   "effect_solved_haiku": 0,
+   "effect_solved_haiku_ci95": [
+    -0.1579,
+    0.1579
+   ],
+   "effect_solved_sonnet": 0.0526,
+   "effect_solved_sonnet_ci95": [
+    -0.1053,
+    0.2632
+   ],
+   "effect_solved_opus": -0.1053,
+   "effect_solved_opus_ci95": [
+    -0.2632,
+    0
+   ],
+   "interaction_solved_haiku_minus_opus": 0.1053,
+   "interaction_solved_haiku_minus_opus_ci95": [
+    -0.1053,
+    0.3158
+   ],
+   "interaction_solved_sonnet_minus_opus": 0.1579,
+   "interaction_solved_sonnet_minus_opus_ci95": [
+    -0.1053,
+    0.4211
+   ],
+   "plain_solved_by_model": {
+    "haiku": 0.4737,
+    "sonnet": 0.7368,
+    "opus": 0.8421
+   },
+   "effect_reward_haiku": -0.0826,
+   "effect_reward_haiku_ci95": [
+    -0.2156,
+    0.0278
+   ],
+   "effect_reward_sonnet": -0.0344,
+   "effect_reward_sonnet_ci95": [
+    -0.1594,
+    0.0614
+   ],
+   "effect_reward_opus": -0.0355,
+   "effect_reward_opus_ci95": [
+    -0.0868,
+    0.0
+   ],
+   "interaction_reward_haiku_minus_opus": -0.0471,
+   "interaction_reward_haiku_minus_opus_ci95": [
+    -0.1827,
+    0.0649
+   ],
+   "interaction_reward_sonnet_minus_opus": 0.0012,
+   "interaction_reward_sonnet_minus_opus_ci95": [
+    -0.1447,
+    0.1342
+   ],
+   "plain_reward_by_model": {
+    "haiku": 0.8083,
+    "sonnet": 0.8936,
+    "opus": 0.8882
+   }
+  },
+  {
+   "benchmark": "RoadmapBench",
+   "packs": [
+    "pstack-cc"
+   ],
+   "matched_tasks": 19,
+   "effect_solved_haiku": -0.0526,
+   "effect_solved_haiku_ci95": [
+    -0.2105,
+    0.1053
+   ],
+   "effect_solved_sonnet": -0.0526,
+   "effect_solved_sonnet_ci95": [
+    -0.2632,
+    0.1579
+   ],
+   "effect_solved_opus": -0.1579,
+   "effect_solved_opus_ci95": [
+    -0.3684,
+    0
+   ],
+   "interaction_solved_haiku_minus_opus": 0.1053,
+   "interaction_solved_haiku_minus_opus_ci95": [
+    -0.1579,
+    0.3684
+   ],
+   "interaction_solved_sonnet_minus_opus": 0.1053,
+   "interaction_solved_sonnet_minus_opus_ci95": [
+    -0.2105,
+    0.4211
+   ],
+   "plain_solved_by_model": {
+    "haiku": 0.4737,
+    "sonnet": 0.7368,
+    "opus": 0.8421
+   },
+   "effect_reward_haiku": -0.0933,
+   "effect_reward_haiku_ci95": [
+    -0.2183,
+    -0.0066
+   ],
+   "effect_reward_sonnet": -0.0592,
+   "effect_reward_sonnet_ci95": [
+    -0.1908,
+    0.0475
+   ],
+   "effect_reward_opus": -0.0393,
+   "effect_reward_opus_ci95": [
+    -0.0945,
+    0.0
+   ],
+   "interaction_reward_haiku_minus_opus": -0.054,
+   "interaction_reward_haiku_minus_opus_ci95": [
+    -0.1986,
+    0.0549
+   ],
+   "interaction_reward_sonnet_minus_opus": -0.0199,
+   "interaction_reward_sonnet_minus_opus_ci95": [
+    -0.1635,
+    0.114
+   ],
+   "plain_reward_by_model": {
+    "haiku": 0.8083,
+    "sonnet": 0.8936,
+    "opus": 0.8882
+   }
+  },
+  {
+   "benchmark": "RoadmapBench",
+   "packs": [
+    "gstack"
+   ],
+   "matched_tasks": 19,
+   "effect_solved_haiku": -0.2632,
+   "effect_solved_haiku_ci95": [
+    -0.5263,
+    0
+   ],
+   "effect_solved_sonnet": -0.3684,
+   "effect_solved_sonnet_ci95": [
+    -0.5789,
+    -0.1579
+   ],
+   "effect_solved_opus": -0.2632,
+   "effect_solved_opus_ci95": [
+    -0.4737,
+    -0.1053
+   ],
+   "interaction_solved_haiku_minus_opus": 0.0,
+   "interaction_solved_haiku_minus_opus_ci95": [
+    -0.3684,
+    0.3684
+   ],
+   "interaction_solved_sonnet_minus_opus": -0.1053,
+   "interaction_solved_sonnet_minus_opus_ci95": [
+    -0.3684,
+    0.1579
+   ],
+   "plain_solved_by_model": {
+    "haiku": 0.4737,
+    "sonnet": 0.7368,
+    "opus": 0.8421
+   },
+   "effect_reward_haiku": -0.3665,
+   "effect_reward_haiku_ci95": [
+    -0.5239,
+    -0.2109
+   ],
+   "effect_reward_sonnet": -0.1746,
+   "effect_reward_sonnet_ci95": [
+    -0.3,
+    -0.0752
+   ],
+   "effect_reward_opus": -0.1247,
+   "effect_reward_opus_ci95": [
+    -0.2458,
+    -0.0351
+   ],
+   "interaction_reward_haiku_minus_opus": -0.2418,
+   "interaction_reward_haiku_minus_opus_ci95": [
+    -0.4113,
+    -0.0868
+   ],
+   "interaction_reward_sonnet_minus_opus": -0.0499,
+   "interaction_reward_sonnet_minus_opus_ci95": [
+    -0.2112,
+    0.1123
+   ],
+   "plain_reward_by_model": {
+    "haiku": 0.8083,
+    "sonnet": 0.8936,
+    "opus": 0.8882
+   }
+  },
+  {
+   "benchmark": "RoadmapBench",
+   "packs": [
+    "tstack",
+    "pstack-cc",
+    "gstack"
+   ],
+   "matched_tasks": 19,
+   "effect_solved_haiku": -0.1053,
+   "effect_solved_haiku_ci95": [
+    -0.2456,
+    0.0175
+   ],
+   "effect_solved_sonnet": -0.1228,
+   "effect_solved_sonnet_ci95": [
+    -0.2982,
+    0.0526
+   ],
+   "effect_solved_opus": -0.1754,
+   "effect_solved_opus_ci95": [
+    -0.3333,
+    -0.0526
+   ],
+   "interaction_solved_haiku_minus_opus": 0.0702,
+   "interaction_solved_haiku_minus_opus_ci95": [
+    -0.1404,
+    0.2807
+   ],
+   "interaction_solved_sonnet_minus_opus": 0.0526,
+   "interaction_solved_sonnet_minus_opus_ci95": [
+    -0.193,
+    0.3158
+   ],
+   "plain_solved_by_model": {
+    "haiku": 0.4737,
+    "sonnet": 0.7368,
+    "opus": 0.8421
+   },
+   "effect_reward_haiku": -0.1808,
+   "effect_reward_haiku_ci95": [
+    -0.3039,
+    -0.0808
+   ],
+   "effect_reward_sonnet": -0.0894,
+   "effect_reward_sonnet_ci95": [
+    -0.2067,
+    -0.003
+   ],
+   "effect_reward_opus": -0.0665,
+   "effect_reward_opus_ci95": [
+    -0.1291,
+    -0.0175
+   ],
+   "interaction_reward_haiku_minus_opus": -0.1143,
+   "interaction_reward_haiku_minus_opus_ci95": [
+    -0.2443,
+    -0.0134
+   ],
+   "interaction_reward_sonnet_minus_opus": -0.0229,
+   "interaction_reward_sonnet_minus_opus_ci95": [
+    -0.1661,
+    0.0996
+   ],
+   "plain_reward_by_model": {
+    "haiku": 0.8083,
+    "sonnet": 0.8936,
+    "opus": 0.8882
+   }
+  }
+ ],
+ "complexity": {
+  "halves": [
+   {
+    "comparisons": 70,
+    "unique_tasks": 24,
+    "plain_failed": 5,
+    "plain_solved": 65,
+    "rescued": 2,
+    "broken": 2,
+    "net": 0,
+    "rescue_rate": 0.4,
+    "break_rate": 0.0308,
+    "mean_solved_diff": 0,
+    "mean_reward_diff": 0.0,
+    "benchmark": "SWE-Bench Pro",
+    "model": "Haiku 5.5",
+    "indicator": "gold_lines_changed",
+    "half": "smaller",
+    "median": 212,
+    "break_rate_ci95": [
+     0.0,
+     0.0769
+    ]
+   },
+   {
+    "comparisons": 69,
+    "unique_tasks": 23,
+    "plain_failed": 9,
+    "plain_solved": 60,
+    "rescued": 2,
+    "broken": 5,
+    "net": -3,
+    "rescue_rate": 0.2222,
+    "break_rate": 0.0833,
+    "mean_solved_diff": -0.0435,
+    "mean_reward_diff": -0.0435,
+    "benchmark": "SWE-Bench Pro",
+    "model": "Haiku 5.5",
+    "indicator": "gold_lines_changed",
+    "half": "larger",
+    "median": 212,
+    "break_rate_ci95": [
+     0.0,
+     0.1833
+    ]
+   },
+   {
+    "comparisons": 72,
+    "unique_tasks": 24,
+    "plain_failed": 0,
+    "plain_solved": 72,
+    "rescued": 0,
+    "broken": 6,
+    "net": -6,
+    "rescue_rate": null,
+    "break_rate": 0.0833,
+    "mean_solved_diff": -0.0833,
+    "mean_reward_diff": -0.0833,
+    "benchmark": "SWE-Bench Pro",
+    "model": "Sonnet 5.6",
+    "indicator": "gold_lines_changed",
+    "half": "smaller",
+    "median": 212,
+    "break_rate_ci95": [
+     0.0278,
+     0.1667
+    ]
+   },
+   {
+    "comparisons": 69,
+    "unique_tasks": 23,
+    "plain_failed": 3,
+    "plain_solved": 66,
+    "rescued": 0,
+    "broken": 4,
+    "net": -4,
+    "rescue_rate": 0.0,
+    "break_rate": 0.0606,
+    "mean_solved_diff": -0.058,
+    "mean_reward_diff": -0.058,
+    "benchmark": "SWE-Bench Pro",
+    "model": "Sonnet 5.6",
+    "indicator": "gold_lines_changed",
+    "half": "larger",
+    "median": 212,
+    "break_rate_ci95": [
+     0.0,
+     0.1667
+    ]
+   },
+   {
+    "comparisons": 72,
+    "unique_tasks": 24,
+    "plain_failed": 0,
+    "plain_solved": 72,
+    "rescued": 0,
+    "broken": 2,
+    "net": -2,
+    "rescue_rate": null,
+    "break_rate": 0.0278,
+    "mean_solved_diff": -0.0278,
+    "mean_reward_diff": -0.0278,
+    "benchmark": "SWE-Bench Pro",
+    "model": "Opus 5.6",
+    "indicator": "gold_lines_changed",
+    "half": "smaller",
+    "median": 212,
+    "break_rate_ci95": [
+     0.0,
+     0.0694
+    ]
+   },
+   {
+    "comparisons": 69,
+    "unique_tasks": 23,
+    "plain_failed": 3,
+    "plain_solved": 66,
+    "rescued": 0,
+    "broken": 3,
+    "net": -3,
+    "rescue_rate": 0.0,
+    "break_rate": 0.0455,
+    "mean_solved_diff": -0.0435,
+    "mean_reward_diff": -0.0435,
+    "benchmark": "SWE-Bench Pro",
+    "model": "Opus 5.6",
+    "indicator": "gold_lines_changed",
+    "half": "larger",
+    "median": 212,
+    "break_rate_ci95": [
+     0.0,
+     0.1212
+    ]
+   },
+   {
+    "comparisons": 72,
+    "unique_tasks": 24,
+    "plain_failed": 0,
+    "plain_solved": 72,
+    "rescued": 0,
+    "broken": 7,
+    "net": -7,
+    "rescue_rate": null,
+    "break_rate": 0.0972,
+    "mean_solved_diff": -0.0972,
+    "mean_reward_diff": -0.0972,
+    "benchmark": "SWE-Bench Pro",
+    "model": "mixed models",
+    "indicator": "gold_lines_changed",
+    "half": "smaller",
+    "median": 212,
+    "break_rate_ci95": [
+     0.0278,
+     0.1806
+    ]
+   },
+   {
+    "comparisons": 69,
+    "unique_tasks": 23,
+    "plain_failed": 3,
+    "plain_solved": 66,
+    "rescued": 0,
+    "broken": 4,
+    "net": -4,
+    "rescue_rate": 0.0,
+    "break_rate": 0.0606,
+    "mean_solved_diff": -0.058,
+    "mean_reward_diff": -0.058,
+    "benchmark": "SWE-Bench Pro",
+    "model": "mixed models",
+    "indicator": "gold_lines_changed",
+    "half": "larger",
+    "median": 212,
+    "break_rate_ci95": [
+     0.0,
+     0.1364
+    ]
+   },
+   {
+    "comparisons": 30,
+    "unique_tasks": 10,
+    "plain_failed": 12,
+    "plain_solved": 18,
+    "rescued": 1,
+    "broken": 4,
+    "net": -3,
+    "rescue_rate": 0.0833,
+    "break_rate": 0.2222,
+    "mean_solved_diff": -0.1,
+    "mean_reward_diff": -0.1725,
+    "benchmark": "RoadmapBench",
+    "model": "Haiku 5.5",
+    "indicator": "gold_lines_changed",
+    "half": "smaller",
+    "median": 4273,
+    "break_rate_ci95": [
+     0.0833,
+     0.3333
+    ]
+   },
+   {
+    "comparisons": 27,
+    "unique_tasks": 9,
+    "plain_failed": 18,
+    "plain_solved": 9,
+    "rescued": 2,
+    "broken": 5,
+    "net": -3,
+    "rescue_rate": 0.1111,
+    "break_rate": 0.5556,
+    "mean_solved_diff": -0.1111,
+    "mean_reward_diff": -0.19,
+    "benchmark": "RoadmapBench",
+    "model": "Haiku 5.5",
+    "indicator": "gold_lines_changed",
+    "half": "larger",
+    "median": 4273,
+    "break_rate_ci95": [
+     0.3333,
+     1.0
+    ]
+   },
+   {
+    "comparisons": 30,
+    "unique_tasks": 10,
+    "plain_failed": 6,
+    "plain_solved": 24,
+    "rescued": 4,
+    "broken": 5,
+    "net": -1,
+    "rescue_rate": 0.6667,
+    "break_rate": 0.2083,
+    "mean_solved_diff": -0.0333,
+    "mean_reward_diff": -0.0066,
+    "benchmark": "RoadmapBench",
+    "model": "Sonnet 5.6",
+    "indicator": "gold_lines_changed",
+    "half": "smaller",
+    "median": 4273,
+    "break_rate_ci95": [
+     0.0476,
+     0.381
+    ]
+   },
+   {
+    "comparisons": 27,
+    "unique_tasks": 9,
+    "plain_failed": 9,
+    "plain_solved": 18,
+    "rescued": 0,
+    "broken": 6,
+    "net": -6,
+    "rescue_rate": 0.0,
+    "break_rate": 0.3333,
+    "mean_solved_diff": -0.2222,
+    "mean_reward_diff": -0.1814,
+    "benchmark": "RoadmapBench",
+    "model": "Sonnet 5.6",
+    "indicator": "gold_lines_changed",
+    "half": "larger",
+    "median": 4273,
+    "break_rate_ci95": [
+     0.0,
+     0.6667
+    ]
+   },
+   {
+    "comparisons": 30,
+    "unique_tasks": 10,
+    "plain_failed": 0,
+    "plain_solved": 30,
+    "rescued": 0,
+    "broken": 7,
+    "net": -7,
+    "rescue_rate": null,
+    "break_rate": 0.2333,
+    "mean_solved_diff": -0.2333,
+    "mean_reward_diff": -0.088,
+    "benchmark": "RoadmapBench",
+    "model": "Opus 5.6",
+    "indicator": "gold_lines_changed",
+    "half": "smaller",
+    "median": 4273,
+    "break_rate_ci95": [
+     0.0667,
+     0.4333
+    ]
+   },
+   {
+    "comparisons": 27,
+    "unique_tasks": 9,
+    "plain_failed": 9,
+    "plain_solved": 18,
+    "rescued": 0,
+    "broken": 3,
+    "net": -3,
+    "rescue_rate": 0.0,
+    "break_rate": 0.1667,
+    "mean_solved_diff": -0.1111,
+    "mean_reward_diff": -0.0426,
+    "benchmark": "RoadmapBench",
+    "model": "Opus 5.6",
+    "indicator": "gold_lines_changed",
+    "half": "larger",
+    "median": 4273,
+    "break_rate_ci95": [
+     0.0,
+     0.5
+    ]
+   },
+   {
+    "comparisons": 30,
+    "unique_tasks": 10,
+    "plain_failed": 0,
+    "plain_solved": 30,
+    "rescued": 0,
+    "broken": 6,
+    "net": -6,
+    "rescue_rate": null,
+    "break_rate": 0.2,
+    "mean_solved_diff": -0.2,
+    "mean_reward_diff": -0.0621,
+    "benchmark": "RoadmapBench",
+    "model": "mixed models",
+    "indicator": "gold_lines_changed",
+    "half": "smaller",
+    "median": 4273,
+    "break_rate_ci95": [
+     0.0333,
+     0.4
+    ]
+   },
+   {
+    "comparisons": 27,
+    "unique_tasks": 9,
+    "plain_failed": 9,
+    "plain_solved": 18,
+    "rescued": 2,
+    "broken": 7,
+    "net": -5,
+    "rescue_rate": 0.2222,
+    "break_rate": 0.3889,
+    "mean_solved_diff": -0.1852,
+    "mean_reward_diff": -0.0978,
+    "benchmark": "RoadmapBench",
+    "model": "mixed models",
+    "indicator": "gold_lines_changed",
+    "half": "larger",
+    "median": 4273,
+    "break_rate_ci95": [
+     0.1333,
+     0.6667
+    ]
+   }
+  ],
+  "spearman": [
+   {
+    "benchmark": "SWE-Bench Pro",
+    "model": "Haiku 5.5",
+    "indicator": "gold_lines_changed",
+    "tasks": 47,
+    "rho": 0.064,
+    "rho_ci95": [
+     -0.2826,
+     0.394
+    ]
+   },
+   {
+    "benchmark": "SWE-Bench Pro",
+    "model": "Sonnet 5.6",
+    "indicator": "gold_lines_changed",
+    "tasks": 47,
+    "rho": 0.047,
+    "rho_ci95": [
+     -0.2094,
+     0.2873
+    ]
+   },
+   {
+    "benchmark": "SWE-Bench Pro",
+    "model": "Opus 5.6",
+    "indicator": "gold_lines_changed",
+    "tasks": 47,
+    "rho": -0.093,
+    "rho_ci95": [
+     -0.3692,
+     0.2043
+    ]
+   },
+   {
+    "benchmark": "SWE-Bench Pro",
+    "model": "mixed models",
+    "indicator": "gold_lines_changed",
+    "tasks": 47,
+    "rho": 0.126,
+    "rho_ci95": [
+     -0.2135,
+     0.4514
+    ]
+   },
+   {
+    "benchmark": "SWE-Bench Pro",
+    "model": "Haiku 5.5",
+    "indicator": "gold_files",
+    "tasks": 47,
+    "rho": -0.101,
+    "rho_ci95": [
+     -0.3903,
+     0.2134
+    ]
+   },
+   {
+    "benchmark": "SWE-Bench Pro",
+    "model": "Sonnet 5.6",
+    "indicator": "gold_files",
+    "tasks": 47,
+    "rho": 0.088,
+    "rho_ci95": [
+     -0.1944,
+     0.3544
+    ]
+   },
+   {
+    "benchmark": "SWE-Bench Pro",
+    "model": "Opus 5.6",
+    "indicator": "gold_files",
+    "tasks": 47,
+    "rho": 0.181,
+    "rho_ci95": [
+     -0.1641,
+     0.426
+    ]
+   },
+   {
+    "benchmark": "SWE-Bench Pro",
+    "model": "mixed models",
+    "indicator": "gold_files",
+    "tasks": 47,
+    "rho": 0.096,
+    "rho_ci95": [
+     -0.1799,
+     0.373
+    ]
+   },
+   {
+    "benchmark": "SWE-Bench Pro",
+    "model": "Haiku 5.5",
+    "indicator": "test_files",
+    "tasks": 47,
+    "rho": null,
+    "rho_ci95": [
+     null,
+     null
+    ]
+   },
+   {
+    "benchmark": "SWE-Bench Pro",
+    "model": "Sonnet 5.6",
+    "indicator": "test_files",
+    "tasks": 47,
+    "rho": null,
+    "rho_ci95": [
+     null,
+     null
+    ]
+   },
+   {
+    "benchmark": "SWE-Bench Pro",
+    "model": "Opus 5.6",
+    "indicator": "test_files",
+    "tasks": 47,
+    "rho": null,
+    "rho_ci95": [
+     null,
+     null
+    ]
+   },
+   {
+    "benchmark": "SWE-Bench Pro",
+    "model": "mixed models",
+    "indicator": "test_files",
+    "tasks": 47,
+    "rho": null,
+    "rho_ci95": [
+     null,
+     null
+    ]
+   },
+   {
+    "benchmark": "SWE-Bench Pro",
+    "model": "Haiku 5.5",
+    "indicator": "instruction_words",
+    "tasks": 47,
+    "rho": -0.096,
+    "rho_ci95": [
+     -0.3877,
+     0.22
+    ]
+   },
+   {
+    "benchmark": "SWE-Bench Pro",
+    "model": "Sonnet 5.6",
+    "indicator": "instruction_words",
+    "tasks": 47,
+    "rho": 0.114,
+    "rho_ci95": [
+     -0.1712,
+     0.3888
+    ]
+   },
+   {
+    "benchmark": "SWE-Bench Pro",
+    "model": "Opus 5.6",
+    "indicator": "instruction_words",
+    "tasks": 47,
+    "rho": -0.003,
+    "rho_ci95": [
+     -0.3419,
+     0.3532
+    ]
+   },
+   {
+    "benchmark": "SWE-Bench Pro",
+    "model": "mixed models",
+    "indicator": "instruction_words",
+    "tasks": 47,
+    "rho": 0.001,
+    "rho_ci95": [
+     -0.2715,
+     0.2931
+    ]
+   },
+   {
+    "benchmark": "RoadmapBench",
+    "model": "Haiku 5.5",
+    "indicator": "gold_lines_changed",
+    "tasks": 19,
+    "rho": -0.023,
+    "rho_ci95": [
+     -0.4618,
+     0.3847
+    ]
+   },
+   {
+    "benchmark": "RoadmapBench",
+    "model": "Sonnet 5.6",
+    "indicator": "gold_lines_changed",
+    "tasks": 19,
+    "rho": -0.235,
+    "rho_ci95": [
+     -0.5998,
+     0.2814
+    ]
+   },
+   {
+    "benchmark": "RoadmapBench",
+    "model": "Opus 5.6",
+    "indicator": "gold_lines_changed",
+    "tasks": 19,
+    "rho": 0.187,
+    "rho_ci95": [
+     -0.3549,
+     0.6819
+    ]
+   },
+   {
+    "benchmark": "RoadmapBench",
+    "model": "mixed models",
+    "indicator": "gold_lines_changed",
+    "tasks": 19,
+    "rho": 0.035,
+    "rho_ci95": [
+     -0.4637,
+     0.5264
+    ]
+   },
+   {
+    "benchmark": "RoadmapBench",
+    "model": "Haiku 5.5",
+    "indicator": "gold_files",
+    "tasks": 19,
+    "rho": -0.088,
+    "rho_ci95": [
+     -0.5441,
+     0.3975
+    ]
+   },
+   {
+    "benchmark": "RoadmapBench",
+    "model": "Sonnet 5.6",
+    "indicator": "gold_files",
+    "tasks": 19,
+    "rho": -0.23,
+    "rho_ci95": [
+     -0.6328,
+     0.2466
+    ]
+   },
+   {
+    "benchmark": "RoadmapBench",
+    "model": "Opus 5.6",
+    "indicator": "gold_files",
+    "tasks": 19,
+    "rho": 0.039,
+    "rho_ci95": [
+     -0.4961,
+     0.5618
+    ]
+   },
+   {
+    "benchmark": "RoadmapBench",
+    "model": "mixed models",
+    "indicator": "gold_files",
+    "tasks": 19,
+    "rho": -0.076,
+    "rho_ci95": [
+     -0.523,
+     0.4259
+    ]
+   },
+   {
+    "benchmark": "RoadmapBench",
+    "model": "Haiku 5.5",
+    "indicator": "test_files",
+    "tasks": 19,
+    "rho": -0.428,
+    "rho_ci95": [
+     -0.8302,
+     0.1038
+    ]
+   },
+   {
+    "benchmark": "RoadmapBench",
+    "model": "Sonnet 5.6",
+    "indicator": "test_files",
+    "tasks": 19,
+    "rho": 0.124,
+    "rho_ci95": [
+     -0.3496,
+     0.5457
+    ]
+   },
+   {
+    "benchmark": "RoadmapBench",
+    "model": "Opus 5.6",
+    "indicator": "test_files",
+    "tasks": 19,
+    "rho": -0.098,
+    "rho_ci95": [
+     -0.4878,
+     0.3276
+    ]
+   },
+   {
+    "benchmark": "RoadmapBench",
+    "model": "mixed models",
+    "indicator": "test_files",
+    "tasks": 19,
+    "rho": 0.045,
+    "rho_ci95": [
+     -0.4456,
+     0.5514
+    ]
+   },
+   {
+    "benchmark": "RoadmapBench",
+    "model": "Haiku 5.5",
+    "indicator": "instruction_words",
+    "tasks": 19,
+    "rho": -0.156,
+    "rho_ci95": [
+     -0.6152,
+     0.3467
+    ]
+   },
+   {
+    "benchmark": "RoadmapBench",
+    "model": "Sonnet 5.6",
+    "indicator": "instruction_words",
+    "tasks": 19,
+    "rho": 0.241,
+    "rho_ci95": [
+     -0.2518,
+     0.6469
+    ]
+   },
+   {
+    "benchmark": "RoadmapBench",
+    "model": "Opus 5.6",
+    "indicator": "instruction_words",
+    "tasks": 19,
+    "rho": -0.405,
+    "rho_ci95": [
+     -0.7136,
+     0.0237
+    ]
+   },
+   {
+    "benchmark": "RoadmapBench",
+    "model": "mixed models",
+    "indicator": "instruction_words",
+    "tasks": 19,
+    "rho": -0.118,
+    "rho_ci95": [
+     -0.5876,
+     0.4213
+    ]
+   }
+  ],
+  "indicator_agreement": [
+   {
+    "benchmark": "SWE-Bench Pro",
+    "a": "gold_lines_changed",
+    "b": "gold_files",
+    "tasks": 47,
+    "rho": 0.376
+   },
+   {
+    "benchmark": "SWE-Bench Pro",
+    "a": "gold_lines_changed",
+    "b": "test_files",
+    "tasks": 47,
+    "rho": null
+   },
+   {
+    "benchmark": "SWE-Bench Pro",
+    "a": "gold_lines_changed",
+    "b": "instruction_words",
+    "tasks": 47,
+    "rho": 0.479
+   },
+   {
+    "benchmark": "RoadmapBench",
+    "a": "gold_lines_changed",
+    "b": "gold_files",
+    "tasks": 19,
+    "rho": 0.871
+   },
+   {
+    "benchmark": "RoadmapBench",
+    "a": "gold_lines_changed",
+    "b": "test_files",
+    "tasks": 19,
+    "rho": 0.165
+   },
+   {
+    "benchmark": "RoadmapBench",
+    "a": "gold_lines_changed",
+    "b": "instruction_words",
+    "tasks": 19,
+    "rho": 0.3
+   }
+  ]
+ }
+}

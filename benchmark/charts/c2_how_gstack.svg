@@ -1,0 +1,374 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1152pt" height="532.8pt" viewBox="0 0 1152 532.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.0, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 532.8 
+L 1152 532.8 
+L 1152 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 23.04 273.6 
+L 113.76 273.6 
+Q 122.4 273.6 122.4 264.96 
+L 122.4 210.24 
+Q 122.4 201.6 113.76 201.6 
+L 23.04 201.6 
+Q 14.4 201.6 14.4 210.24 
+L 14.4 264.96 
+Q 14.4 273.6 23.04 273.6 
+z
+" clip-path="url(#p431f72d8c4)" style="fill: #f5f5f5; stroke: #d0d0d0; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 167.04 288 
+L 344.16 288 
+Q 352.8 288 352.8 279.36 
+L 352.8 195.84 
+Q 352.8 187.2 344.16 187.2 
+L 167.04 187.2 
+Q 158.4 187.2 158.4 195.84 
+L 158.4 279.36 
+Q 158.4 288 167.04 288 
+z
+" clip-path="url(#p431f72d8c4)" style="fill: #ffffff; stroke: #191919; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 440.64 288 
+L 617.76 288 
+Q 626.4 288 626.4 279.36 
+L 626.4 195.84 
+Q 626.4 187.2 617.76 187.2 
+L 440.64 187.2 
+Q 432 187.2 432 195.84 
+L 432 279.36 
+Q 432 288 440.64 288 
+z
+" clip-path="url(#p431f72d8c4)" style="fill: #eaf3fd; stroke: #257de0; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 671.04 288 
+L 848.16 288 
+Q 856.8 288 856.8 279.36 
+L 856.8 195.84 
+Q 856.8 187.2 848.16 187.2 
+L 671.04 187.2 
+Q 662.4 187.2 662.4 195.84 
+L 662.4 279.36 
+Q 662.4 288 671.04 288 
+z
+" clip-path="url(#p431f72d8c4)" style="fill: #ffffff; stroke: #191919; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 901.44 288 
+L 1078.56 288 
+Q 1087.2 288 1087.2 279.36 
+L 1087.2 195.84 
+Q 1087.2 187.2 1078.56 187.2 
+L 901.44 187.2 
+Q 892.8 187.2 892.8 195.84 
+L 892.8 279.36 
+Q 892.8 288 901.44 288 
+z
+" clip-path="url(#p431f72d8c4)" style="fill: #ffffff; stroke: #191919; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 901.44 460.8 
+L 1078.56 460.8 
+Q 1087.2 460.8 1087.2 452.16 
+L 1087.2 404.64 
+Q 1087.2 396 1078.56 396 
+L 901.44 396 
+Q 892.8 396 892.8 404.64 
+L 892.8 452.16 
+Q 892.8 460.8 901.44 460.8 
+z
+" clip-path="url(#p431f72d8c4)" style="fill: #f5f5f5; stroke: #d0d0d0; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 152.64 475.2 
+L 358.56 475.2 
+Q 367.2 475.2 367.2 466.56 
+L 367.2 375.84 
+Q 367.2 367.2 358.56 367.2 
+L 152.64 367.2 
+Q 144 367.2 144 375.84 
+L 144 466.56 
+Q 144 475.2 152.64 475.2 
+z
+" clip-path="url(#p431f72d8c4)" style="fill: #ffffff; stroke: #191919; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 411.84 475.2 
+L 617.76 475.2 
+Q 626.4 475.2 626.4 466.56 
+L 626.4 375.84 
+Q 626.4 367.2 617.76 367.2 
+L 411.84 367.2 
+Q 403.2 367.2 403.2 375.84 
+L 403.2 466.56 
+Q 403.2 475.2 411.84 475.2 
+z
+" clip-path="url(#p431f72d8c4)" style="fill: #ffffff; stroke-dasharray: 5.2,3.9; stroke-dashoffset: 0; stroke: #9a9a9a; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 167.04 144 
+L 344.16 144 
+Q 352.8 144 352.8 135.36 
+L 352.8 80.64 
+Q 352.8 72 344.16 72 
+L 167.04 72 
+Q 158.4 72 158.4 80.64 
+L 158.4 135.36 
+Q 158.4 144 167.04 144 
+z
+" clip-path="url(#p431f72d8c4)" style="fill: #ffffff; stroke-dasharray: 5.2,3.9; stroke-dashoffset: 0; stroke: #9a9a9a; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 901.44 144 
+L 1078.56 144 
+Q 1087.2 144 1087.2 135.36 
+L 1087.2 80.64 
+Q 1087.2 72 1078.56 72 
+L 901.44 72 
+Q 892.8 72 892.8 80.64 
+L 892.8 135.36 
+Q 892.8 144 901.44 144 
+z
+" clip-path="url(#p431f72d8c4)" style="fill: #ffffff; stroke-dasharray: 5.2,3.9; stroke-dashoffset: 0; stroke: #9a9a9a; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 18 515.52 
+L 33.84 515.52 
+Q 37.44 515.52 37.44 511.92 
+L 37.44 506.16 
+Q 37.44 502.56 33.84 502.56 
+L 18 502.56 
+Q 14.4 502.56 14.4 506.16 
+L 14.4 511.92 
+Q 14.4 515.52 18 515.52 
+z
+" clip-path="url(#p431f72d8c4)" style="fill: #eaf3fd; stroke: #257de0; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 162 515.52 
+L 177.84 515.52 
+Q 181.44 515.52 181.44 511.92 
+L 181.44 506.16 
+Q 181.44 502.56 177.84 502.56 
+L 162 502.56 
+Q 158.4 502.56 158.4 506.16 
+L 158.4 511.92 
+Q 158.4 515.52 162 515.52 
+z
+" clip-path="url(#p431f72d8c4)" style="fill: #ffffff; stroke-dasharray: 5.2,3.9; stroke-dashoffset: 0; stroke: #9a9a9a; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 17px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #191919" x="14.4" y="34.575" transform="rotate(-0 14.4 34.575)">gstack: four scripted steps, all run by the same Opus session</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 12.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #666666" x="14.4" y="56.54" transform="rotate(-0 14.4 56.54)">The runner sent /autoplan, "Build it.", /review and /qa as four turns. Only the plan reviews used helpers; the lead wrote all the code.</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="68.4" y="242.527" transform="rotate(-0 68.4 242.527)">The task</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="255.6" y="214.275" transform="rotate(-0 255.6 214.275)">1  /autoplan</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #666666" transform="translate(214.581836 232.433273)">Lead · Opus 5.6</text>
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #666666" transform="translate(218.012969 250.422867)">writes the plan</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="529.2" y="214.275" transform="rotate(-0 529.2 214.275)">2  "Build it."</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #666666" transform="translate(488.181836 232.433273)">Lead · Opus 5.6</text>
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #666666" transform="translate(482.457891 251.492906)">writes all the code</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="759.6" y="214.275" transform="rotate(-0 759.6 214.275)">3  /review</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #666666" transform="translate(718.581836 232.433273)">Lead · Opus 5.6</text>
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #666666" transform="translate(715.417539 251.538727)">reviews and fixes</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="990" y="214.275" transform="rotate(-0 990 214.275)">4  /qa</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #666666" transform="translate(948.981836 232.433273)">Lead · Opus 5.6</text>
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #666666" transform="translate(952.729219 251.538727)">tests and fixes</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="990" y="433.327" transform="rotate(-0 990 433.327)">Patch</text>
+   </g>
+   <g id="patch_14">
+    <path d="M 124.399512 237.6 
+Q 140.401573 237.6 154.950189 237.6 
+" style="fill: none; stroke: #666666; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 149.350189 234.8 
+L 154.950189 237.6 
+L 149.350189 240.4 
+z
+" style="fill: #666666; stroke: #666666; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 354.796436 237.6 
+Q 392.39689 237.6 428.5439 237.6 
+" style="fill: none; stroke: #666666; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 422.9439 234.8 
+L 428.5439 237.6 
+L 422.9439 240.4 
+z
+" style="fill: #666666; stroke: #666666; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="text_13">
+    <text style="font-style: italic; font-size: 11px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #666666" transform="translate(357.655469 214.725)">approval gate:</text>
+    <text style="font-style: italic; font-size: 11px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #666666" transform="translate(367.342344 227.903)">fixed reply</text>
+   </g>
+   <g id="patch_16">
+    <path d="M 628.399512 237.6 
+Q 644.401573 237.6 658.950189 237.6 
+" style="fill: none; stroke: #666666; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 653.350189 234.8 
+L 658.950189 237.6 
+L 653.350189 240.4 
+z
+" style="fill: #666666; stroke: #666666; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 858.799512 237.6 
+Q 874.801573 237.6 889.350189 237.6 
+" style="fill: none; stroke: #666666; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 883.750189 234.8 
+L 889.350189 237.6 
+L 883.750189 240.4 
+z
+" style="fill: #666666; stroke: #666666; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 990 290.00061 
+Q 990 341.999121 990 392.544187 
+" style="fill: none; stroke: #666666; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 992.8 386.944187 
+L 990 392.544187 
+L 987.2 386.944187 
+z
+" style="fill: #666666; stroke: #666666; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="255.6" y="394.275" transform="rotate(-0 255.6 394.275)">Plan reviewers × 4-6</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #666666" transform="translate(184.030469 412.364094)">CEO, engineering, DX, spec</text>
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #666666" transform="translate(176.240117 430.450719)">Opus 5.6 subagents, read-only</text>
+   </g>
+   <g id="patch_19">
+    <path d="M 255.6 363.75012 
+Q 255.6 327.60311 255.6 291.4561 
+" style="fill: none; stroke: #666666; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 258.4 358.15012 
+L 255.6 363.75012 
+L 252.8 358.15012 
+z
+" style="fill: #666666; stroke: #666666; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 252.8 297.0561 
+L 255.6 291.4561 
+L 258.4 297.0561 
+z
+" style="fill: #666666; stroke: #666666; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="text_16">
+    <text style="font-style: italic; font-size: 11px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #666666" x="264.24" y="333.897" transform="rotate(-0 264.24 333.897)">review the plan</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #9a9a9a" x="514.8" y="394.275" transform="rotate(-0 514.8 394.275)">Codex "outside voice"</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #9a9a9a" transform="translate(452.722461 413.406281)">second-vendor reviewer</text>
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #9a9a9a" transform="translate(448.559102 430.462398)">not installed (Claude only)</text>
+   </g>
+   <g id="patch_20">
+    <path d="M 401.200488 421.2 
+Q 385.198427 421.2 370.649811 421.2 
+" style="fill: none; stroke-dasharray: 5.2,3.9; stroke-dashoffset: 0; stroke: #9a9a9a; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 376.249811 424 
+L 370.649811 421.2 
+L 376.249811 418.4 
+z
+" style="fill: #9a9a9a; stroke-dasharray: 5.2,3.9; stroke-dashoffset: 0; stroke: #9a9a9a; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #9a9a9a" x="255.6" y="99.075" transform="rotate(-0 255.6 99.075)">/office-hours</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #9a9a9a" x="255.6" y="117.182063" transform="rotate(-0 255.6 117.182063)">not part of the runner</text>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #9a9a9a" x="990" y="99.075" transform="rotate(-0 990 99.075)">/gstack-ship</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #9a9a9a" x="990" y="117.067063" transform="rotate(-0 990 117.067063)">no shipping step</text>
+   </g>
+   <g id="patch_21">
+    <path d="M 255.6 146.001401 
+Q 255.6 164.522338 255.6 181.589831 
+" style="fill: none; stroke-dasharray: 5.2,3.9; stroke-dashoffset: 0; stroke: #9a9a9a; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 258.4 175.989831 
+L 255.6 181.589831 
+L 252.8 175.989831 
+z
+" style="fill: #9a9a9a; stroke-dasharray: 5.2,3.9; stroke-dashoffset: 0; stroke: #9a9a9a; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 990 185.19873 
+Q 990 165.598907 990 147.452528 
+" style="fill: none; stroke-dasharray: 5.2,3.9; stroke-dashoffset: 0; stroke: #9a9a9a; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 987.2 153.052528 
+L 990 147.452528 
+L 992.8 153.052528 
+z
+" style="fill: #9a9a9a; stroke-dasharray: 5.2,3.9; stroke-dashoffset: 0; stroke: #9a9a9a; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #666666" transform="translate(662.4 386.848211)">On RoadmapBench the 2-hour</text>
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #666666" transform="translate(662.4 405.48432)">limit stopped gstack before</text>
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #666666" transform="translate(662.4 425.4025)">/review in 6 of 18 classified</text>
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #666666" transform="translate(662.4 443.117711)">runs, and before /qa in 7.</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #666666" x="43.2" y="513.28925" transform="rotate(-0 43.2 513.28925)">writes the code</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #666666" x="187.2" y="513.28925" transform="rotate(-0 187.2 513.28925)">designed, but did not run in this benchmark</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p431f72d8c4">
+   <rect x="0" y="0" width="1152" height="532.8"/>
+  </clipPath>
+ </defs>
+</svg>

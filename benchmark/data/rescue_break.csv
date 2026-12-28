@@ -1,0 +1,941 @@
+benchmark,task,model,config,arm,baseline,config_reward,baseline_reward,outcome,gold_lines_changed,size_half
+SWE-Bench Pro,NodeBB-8168c6c4,Opus 5.6,plain-parallel,plain-parallel,plain,1.0,1.0,same,84,smaller
+SWE-Bench Pro,ansible-b748edea,Opus 5.6,plain-parallel,plain-parallel,plain,1.0,1.0,same,269,larger
+SWE-Bench Pro,ansible-c1f2df47,Opus 5.6,plain-parallel,plain-parallel,plain,1.0,1.0,same,553,larger
+SWE-Bench Pro,ansible-d33bedc4,Opus 5.6,plain-parallel,plain-parallel,plain,1.0,1.0,same,285,larger
+SWE-Bench Pro,ansible-d62496fe,Opus 5.6,plain-parallel,plain-parallel,plain,1.0,1.0,same,35,smaller
+SWE-Bench Pro,ansible-de5858f4,Opus 5.6,plain-parallel,plain-parallel,plain,1.0,1.0,same,254,larger
+SWE-Bench Pro,ansible-e9e60012,Opus 5.6,plain-parallel,plain-parallel,plain,1.0,1.0,same,96,smaller
+SWE-Bench Pro,element-web-5dfde12c,Opus 5.6,plain-parallel,plain-parallel,plain,1.0,1.0,same,109,smaller
+SWE-Bench Pro,element-web-66d0b318,Opus 5.6,plain-parallel,plain-parallel,plain,1.0,1.0,same,259,larger
+SWE-Bench Pro,element-web-772df302,Opus 5.6,plain-parallel,plain-parallel,plain,1.0,1.0,same,137,smaller
+SWE-Bench Pro,element-web-ecfd1736,Opus 5.6,plain-parallel,plain-parallel,plain,1.0,1.0,same,61,smaller
+SWE-Bench Pro,flipt-2ca5dfb3,Opus 5.6,plain-parallel,plain-parallel,plain,1.0,1.0,same,272,larger
+SWE-Bench Pro,flipt-3d5a345f,Opus 5.6,plain-parallel,plain-parallel,plain,1.0,1.0,same,199,smaller
+SWE-Bench Pro,flipt-524f2773,Opus 5.6,plain-parallel,plain-parallel,plain,1.0,1.0,same,177,smaller
+SWE-Bench Pro,flipt-c188284f,Opus 5.6,plain-parallel,plain-parallel,plain,1.0,1.0,same,346,larger
+SWE-Bench Pro,flipt-cd18e54a,Opus 5.6,plain-parallel,plain-parallel,plain,1.0,1.0,same,239,larger
+SWE-Bench Pro,flipt-e2bd19da,Opus 5.6,plain-parallel,plain-parallel,plain,1.0,1.0,same,212,smaller
+SWE-Bench Pro,navidrome-69e0a266,Opus 5.6,plain-parallel,plain-parallel,plain,1.0,1.0,same,147,smaller
+SWE-Bench Pro,navidrome-874b17b8,Opus 5.6,plain-parallel,plain-parallel,plain,1.0,1.0,same,113,smaller
+SWE-Bench Pro,navidrome-bf2bcb12,Opus 5.6,plain-parallel,plain-parallel,plain,1.0,1.0,same,753,larger
+SWE-Bench Pro,openlibrary-0dc5b20f,Opus 5.6,plain-parallel,plain-parallel,plain,1.0,1.0,same,62,smaller
+SWE-Bench Pro,openlibrary-322d7a46,Opus 5.6,plain-parallel,plain-parallel,plain,1.0,1.0,same,483,larger
+SWE-Bench Pro,openlibrary-53d376b1,Opus 5.6,plain-parallel,plain-parallel,plain,1.0,1.0,same,59,smaller
+SWE-Bench Pro,openlibrary-6e889f4a,Opus 5.6,plain-parallel,plain-parallel,plain,1.0,1.0,same,104,smaller
+SWE-Bench Pro,openlibrary-7cbfb812,Opus 5.6,plain-parallel,plain-parallel,plain,0.0,0.0,same,553,larger
+SWE-Bench Pro,openlibrary-a48fd6ba,Opus 5.6,plain-parallel,plain-parallel,plain,1.0,1.0,same,228,larger
+SWE-Bench Pro,openlibrary-b67138b3,Opus 5.6,plain-parallel,plain-parallel,plain,1.0,1.0,same,888,larger
+SWE-Bench Pro,qutebrowser-3e21c821,Opus 5.6,plain-parallel,plain-parallel,plain,0.0,1.0,broken,59,smaller
+SWE-Bench Pro,qutebrowser-c09e1439,Opus 5.6,plain-parallel,plain-parallel,plain,1.0,1.0,same,45,smaller
+SWE-Bench Pro,qutebrowser-deeb15d6,Opus 5.6,plain-parallel,plain-parallel,plain,1.0,1.0,same,53,smaller
+SWE-Bench Pro,qutebrowser-e70f5b03,Opus 5.6,plain-parallel,plain-parallel,plain,1.0,1.0,same,46,smaller
+SWE-Bench Pro,teleport-1316e672,Opus 5.6,plain-parallel,plain-parallel,plain,1.0,1.0,same,544,larger
+SWE-Bench Pro,teleport-2b15263e,Opus 5.6,plain-parallel,plain-parallel,plain,1.0,1.0,same,414,larger
+SWE-Bench Pro,teleport-65438e6e,Opus 5.6,plain-parallel,plain-parallel,plain,1.0,1.0,same,171,smaller
+SWE-Bench Pro,teleport-7744f72c,Opus 5.6,plain-parallel,plain-parallel,plain,1.0,1.0,same,572,larger
+SWE-Bench Pro,teleport-eda668c3,Opus 5.6,plain-parallel,plain-parallel,plain,1.0,1.0,same,187,smaller
+SWE-Bench Pro,teleport-f432a71a,Opus 5.6,plain-parallel,plain-parallel,plain,1.0,1.0,same,167,smaller
+SWE-Bench Pro,tutanota-f373ac38,Opus 5.6,plain-parallel,plain-parallel,plain,1.0,1.0,same,204,smaller
+SWE-Bench Pro,vuls-5af1a227,Opus 5.6,plain-parallel,plain-parallel,plain,1.0,1.0,same,248,larger
+SWE-Bench Pro,vuls-ca3f6b1d,Opus 5.6,plain-parallel,plain-parallel,plain,1.0,1.0,same,242,larger
+SWE-Bench Pro,vuls-e1fab805,Opus 5.6,plain-parallel,plain-parallel,plain,1.0,1.0,same,547,larger
+SWE-Bench Pro,vuls-ef2be3d6,Opus 5.6,plain-parallel,plain-parallel,plain,1.0,1.0,same,339,larger
+SWE-Bench Pro,webclients-08bb0991,Opus 5.6,plain-parallel,plain-parallel,plain,1.0,1.0,same,321,larger
+SWE-Bench Pro,webclients-5f0745dd,Opus 5.6,plain-parallel,plain-parallel,plain,1.0,1.0,same,422,larger
+SWE-Bench Pro,webclients-715dbd4e,Opus 5.6,plain-parallel,plain-parallel,plain,1.0,1.0,same,241,larger
+SWE-Bench Pro,webclients-c5a2089c,Opus 5.6,plain-parallel,plain-parallel,plain,1.0,1.0,same,33,smaller
+SWE-Bench Pro,webclients-e65cc5f3,Opus 5.6,plain-parallel,plain-parallel,plain,1.0,1.0,same,114,smaller
+RoadmapBench,dsl-2.1.0,Opus 5.6,plain-parallel,plain-parallel,plain,0.0,0.0,same,9148,larger
+RoadmapBench,dsl-2.2.0,Opus 5.6,plain-parallel,plain-parallel,plain,0.3,1.0,broken,9233,larger
+RoadmapBench,fal-1.3.0,Opus 5.6,plain-parallel,plain-parallel,plain,1.0,1.0,same,2664,smaller
+RoadmapBench,fal-2.0.0,Opus 5.6,plain-parallel,plain-parallel,plain,1.0,1.0,same,3311,smaller
+RoadmapBench,fbr-2.27.0,Opus 5.6,plain-parallel,plain-parallel,plain,1.0,1.0,same,2245,smaller
+RoadmapBench,fbr-2.37.0,Opus 5.6,plain-parallel,plain-parallel,plain,1.0,1.0,same,1776,smaller
+RoadmapBench,fyn-2.1.0,Opus 5.6,plain-parallel,plain-parallel,plain,1.0,1.0,same,140786,larger
+RoadmapBench,glz-3.0.0,Opus 5.6,plain-parallel,plain-parallel,plain,1.0,1.0,same,4378,larger
+RoadmapBench,ktx-0.10.0,Opus 5.6,plain-parallel,plain-parallel,plain,1.0,1.0,same,6089,larger
+RoadmapBench,mko-3.0.0,Opus 5.6,plain-parallel,plain-parallel,plain,0.875,0.875,same,8970,larger
+RoadmapBench,opt-2.0.0,Opus 5.6,plain-parallel,plain-parallel,plain,1.0,1.0,same,5443,larger
+RoadmapBench,plr-1.0.0,Opus 5.6,plain-parallel,plain-parallel,plain,0.0,0.0,same,15412,larger
+RoadmapBench,prm-5.0.0,Opus 5.6,plain-parallel,plain-parallel,plain,1.0,1.0,same,3118,smaller
+RoadmapBench,pyg-1.6.3,Opus 5.6,plain-parallel,plain-parallel,plain,1.0,1.0,same,7705,larger
+RoadmapBench,rat-0.21.0,Opus 5.6,plain-parallel,plain-parallel,plain,1.0,1.0,same,4273,smaller
+RoadmapBench,slt-1.0.0,Opus 5.6,plain-parallel,plain-parallel,plain,1.0,1.0,same,1656,smaller
+RoadmapBench,spc-3.1.0,Opus 5.6,plain-parallel,plain-parallel,plain,1.0,1.0,same,3764,smaller
+RoadmapBench,tpl-3.0.0,Opus 5.6,plain-parallel,plain-parallel,plain,1.0,1.0,same,1060,smaller
+RoadmapBench,vbt-1.1.0,Opus 5.6,plain-parallel,plain-parallel,plain,1.0,1.0,same,3341,smaller
+SWE-Bench Pro,NodeBB-8168c6c4,Opus 5.6,pstack,pstack,plain,1.0,1.0,same,84,smaller
+SWE-Bench Pro,ansible-b748edea,Opus 5.6,pstack,pstack,plain,1.0,1.0,same,269,larger
+SWE-Bench Pro,ansible-c1f2df47,Opus 5.6,pstack,pstack,plain,1.0,1.0,same,553,larger
+SWE-Bench Pro,ansible-d33bedc4,Opus 5.6,pstack,pstack,plain,1.0,1.0,same,285,larger
+SWE-Bench Pro,ansible-d62496fe,Opus 5.6,pstack,pstack,plain,1.0,1.0,same,35,smaller
+SWE-Bench Pro,ansible-de5858f4,Opus 5.6,pstack,pstack,plain,1.0,1.0,same,254,larger
+SWE-Bench Pro,ansible-e9e60012,Opus 5.6,pstack,pstack,plain,1.0,1.0,same,96,smaller
+SWE-Bench Pro,element-web-5dfde12c,Opus 5.6,pstack,pstack,plain,1.0,1.0,same,109,smaller
+SWE-Bench Pro,element-web-66d0b318,Opus 5.6,pstack,pstack,plain,1.0,1.0,same,259,larger
+SWE-Bench Pro,element-web-772df302,Opus 5.6,pstack,pstack,plain,1.0,1.0,same,137,smaller
+SWE-Bench Pro,element-web-ecfd1736,Opus 5.6,pstack,pstack,plain,1.0,1.0,same,61,smaller
+SWE-Bench Pro,flipt-2ca5dfb3,Opus 5.6,pstack,pstack,plain,1.0,1.0,same,272,larger
+SWE-Bench Pro,flipt-3d5a345f,Opus 5.6,pstack,pstack,plain,1.0,1.0,same,199,smaller
+SWE-Bench Pro,flipt-524f2773,Opus 5.6,pstack,pstack,plain,1.0,1.0,same,177,smaller
+SWE-Bench Pro,flipt-c188284f,Opus 5.6,pstack,pstack,plain,1.0,1.0,same,346,larger
+SWE-Bench Pro,flipt-cd18e54a,Opus 5.6,pstack,pstack,plain,1.0,1.0,same,239,larger
+SWE-Bench Pro,flipt-e2bd19da,Opus 5.6,pstack,pstack,plain,1.0,1.0,same,212,smaller
+SWE-Bench Pro,navidrome-69e0a266,Opus 5.6,pstack,pstack,plain,1.0,1.0,same,147,smaller
+SWE-Bench Pro,navidrome-874b17b8,Opus 5.6,pstack,pstack,plain,1.0,1.0,same,113,smaller
+SWE-Bench Pro,navidrome-bf2bcb12,Opus 5.6,pstack,pstack,plain,1.0,1.0,same,753,larger
+SWE-Bench Pro,openlibrary-0dc5b20f,Opus 5.6,pstack,pstack,plain,1.0,1.0,same,62,smaller
+SWE-Bench Pro,openlibrary-322d7a46,Opus 5.6,pstack,pstack,plain,1.0,1.0,same,483,larger
+SWE-Bench Pro,openlibrary-53d376b1,Opus 5.6,pstack,pstack,plain,1.0,1.0,same,59,smaller
+SWE-Bench Pro,openlibrary-6e889f4a,Opus 5.6,pstack,pstack,plain,1.0,1.0,same,104,smaller
+SWE-Bench Pro,openlibrary-7cbfb812,Opus 5.6,pstack,pstack,plain,0.0,0.0,same,553,larger
+SWE-Bench Pro,openlibrary-a48fd6ba,Opus 5.6,pstack,pstack,plain,1.0,1.0,same,228,larger
+SWE-Bench Pro,openlibrary-b67138b3,Opus 5.6,pstack,pstack,plain,1.0,1.0,same,888,larger
+SWE-Bench Pro,qutebrowser-3e21c821,Opus 5.6,pstack,pstack,plain,1.0,1.0,same,59,smaller
+SWE-Bench Pro,qutebrowser-c09e1439,Opus 5.6,pstack,pstack,plain,1.0,1.0,same,45,smaller
+SWE-Bench Pro,qutebrowser-deeb15d6,Opus 5.6,pstack,pstack,plain,1.0,1.0,same,53,smaller
+SWE-Bench Pro,qutebrowser-e70f5b03,Opus 5.6,pstack,pstack,plain,1.0,1.0,same,46,smaller
+SWE-Bench Pro,teleport-1316e672,Opus 5.6,pstack,pstack,plain,1.0,1.0,same,544,larger
+SWE-Bench Pro,teleport-2b15263e,Opus 5.6,pstack,pstack,plain,1.0,1.0,same,414,larger
+SWE-Bench Pro,teleport-65438e6e,Opus 5.6,pstack,pstack,plain,1.0,1.0,same,171,smaller
+SWE-Bench Pro,teleport-7744f72c,Opus 5.6,pstack,pstack,plain,1.0,1.0,same,572,larger
+SWE-Bench Pro,teleport-eda668c3,Opus 5.6,pstack,pstack,plain,1.0,1.0,same,187,smaller
+SWE-Bench Pro,teleport-f432a71a,Opus 5.6,pstack,pstack,plain,1.0,1.0,same,167,smaller
+SWE-Bench Pro,tutanota-f373ac38,Opus 5.6,pstack,pstack,plain,1.0,1.0,same,204,smaller
+SWE-Bench Pro,vuls-5af1a227,Opus 5.6,pstack,pstack,plain,1.0,1.0,same,248,larger
+SWE-Bench Pro,vuls-ca3f6b1d,Opus 5.6,pstack,pstack,plain,1.0,1.0,same,242,larger
+SWE-Bench Pro,vuls-e1fab805,Opus 5.6,pstack,pstack,plain,1.0,1.0,same,547,larger
+SWE-Bench Pro,vuls-ef2be3d6,Opus 5.6,pstack,pstack,plain,1.0,1.0,same,339,larger
+SWE-Bench Pro,webclients-08bb0991,Opus 5.6,pstack,pstack,plain,1.0,1.0,same,321,larger
+SWE-Bench Pro,webclients-5f0745dd,Opus 5.6,pstack,pstack,plain,1.0,1.0,same,422,larger
+SWE-Bench Pro,webclients-715dbd4e,Opus 5.6,pstack,pstack,plain,1.0,1.0,same,241,larger
+SWE-Bench Pro,webclients-c5a2089c,Opus 5.6,pstack,pstack,plain,1.0,1.0,same,33,smaller
+SWE-Bench Pro,webclients-e65cc5f3,Opus 5.6,pstack,pstack,plain,1.0,1.0,same,114,smaller
+RoadmapBench,dsl-2.1.0,Opus 5.6,pstack,pstack,plain,0.0,0.0,same,9148,larger
+RoadmapBench,dsl-2.2.0,Opus 5.6,pstack,pstack,plain,1.0,1.0,same,9233,larger
+RoadmapBench,fal-1.3.0,Opus 5.6,pstack,pstack,plain,0.7777777777777778,1.0,broken,2664,smaller
+RoadmapBench,fal-2.0.0,Opus 5.6,pstack,pstack,plain,1.0,1.0,same,3311,smaller
+RoadmapBench,fbr-2.27.0,Opus 5.6,pstack,pstack,plain,1.0,1.0,same,2245,smaller
+RoadmapBench,fbr-2.37.0,Opus 5.6,pstack,pstack,plain,1.0,1.0,same,1776,smaller
+RoadmapBench,fyn-2.1.0,Opus 5.6,pstack,pstack,plain,0.7,1.0,broken,140786,larger
+RoadmapBench,glz-3.0.0,Opus 5.6,pstack,pstack,plain,1.0,1.0,same,4378,larger
+RoadmapBench,ktx-0.10.0,Opus 5.6,pstack,pstack,plain,1.0,1.0,same,6089,larger
+RoadmapBench,mko-3.0.0,Opus 5.6,pstack,pstack,plain,0.875,0.875,same,8970,larger
+RoadmapBench,opt-2.0.0,Opus 5.6,pstack,pstack,plain,1.0,1.0,same,5443,larger
+RoadmapBench,plr-1.0.0,Opus 5.6,pstack,pstack,plain,0.0,0.0,same,15412,larger
+RoadmapBench,prm-5.0.0,Opus 5.6,pstack,pstack,plain,1.0,1.0,same,3118,smaller
+RoadmapBench,pyg-1.6.3,Opus 5.6,pstack,pstack,plain,1.0,1.0,same,7705,larger
+RoadmapBench,rat-0.21.0,Opus 5.6,pstack,pstack,plain,1.0,1.0,same,4273,smaller
+RoadmapBench,slt-1.0.0,Opus 5.6,pstack,pstack,plain,1.0,1.0,same,1656,smaller
+RoadmapBench,spc-3.1.0,Opus 5.6,pstack,pstack,plain,1.0,1.0,same,3764,smaller
+RoadmapBench,tpl-3.0.0,Opus 5.6,pstack,pstack,plain,1.0,1.0,same,1060,smaller
+RoadmapBench,vbt-1.1.0,Opus 5.6,pstack,pstack,plain,1.0,1.0,same,3341,smaller
+SWE-Bench Pro,NodeBB-8168c6c4,Opus 5.6,pstack-cc,pstack-cc,plain,1.0,1.0,same,84,smaller
+SWE-Bench Pro,ansible-b748edea,Opus 5.6,pstack-cc,pstack-cc,plain,1.0,1.0,same,269,larger
+SWE-Bench Pro,ansible-c1f2df47,Opus 5.6,pstack-cc,pstack-cc,plain,0.0,1.0,broken,553,larger
+SWE-Bench Pro,ansible-d33bedc4,Opus 5.6,pstack-cc,pstack-cc,plain,1.0,1.0,same,285,larger
+SWE-Bench Pro,ansible-d62496fe,Opus 5.6,pstack-cc,pstack-cc,plain,1.0,1.0,same,35,smaller
+SWE-Bench Pro,ansible-de5858f4,Opus 5.6,pstack-cc,pstack-cc,plain,1.0,1.0,same,254,larger
+SWE-Bench Pro,ansible-e9e60012,Opus 5.6,pstack-cc,pstack-cc,plain,1.0,1.0,same,96,smaller
+SWE-Bench Pro,element-web-5dfde12c,Opus 5.6,pstack-cc,pstack-cc,plain,1.0,1.0,same,109,smaller
+SWE-Bench Pro,element-web-66d0b318,Opus 5.6,pstack-cc,pstack-cc,plain,1.0,1.0,same,259,larger
+SWE-Bench Pro,element-web-772df302,Opus 5.6,pstack-cc,pstack-cc,plain,1.0,1.0,same,137,smaller
+SWE-Bench Pro,element-web-ecfd1736,Opus 5.6,pstack-cc,pstack-cc,plain,1.0,1.0,same,61,smaller
+SWE-Bench Pro,flipt-2ca5dfb3,Opus 5.6,pstack-cc,pstack-cc,plain,1.0,1.0,same,272,larger
+SWE-Bench Pro,flipt-3d5a345f,Opus 5.6,pstack-cc,pstack-cc,plain,1.0,1.0,same,199,smaller
+SWE-Bench Pro,flipt-524f2773,Opus 5.6,pstack-cc,pstack-cc,plain,1.0,1.0,same,177,smaller
+SWE-Bench Pro,flipt-c188284f,Opus 5.6,pstack-cc,pstack-cc,plain,1.0,1.0,same,346,larger
+SWE-Bench Pro,flipt-cd18e54a,Opus 5.6,pstack-cc,pstack-cc,plain,1.0,1.0,same,239,larger
+SWE-Bench Pro,flipt-e2bd19da,Opus 5.6,pstack-cc,pstack-cc,plain,1.0,1.0,same,212,smaller
+SWE-Bench Pro,navidrome-69e0a266,Opus 5.6,pstack-cc,pstack-cc,plain,1.0,1.0,same,147,smaller
+SWE-Bench Pro,navidrome-874b17b8,Opus 5.6,pstack-cc,pstack-cc,plain,1.0,1.0,same,113,smaller
+SWE-Bench Pro,navidrome-bf2bcb12,Opus 5.6,pstack-cc,pstack-cc,plain,1.0,1.0,same,753,larger
+SWE-Bench Pro,openlibrary-0dc5b20f,Opus 5.6,pstack-cc,pstack-cc,plain,1.0,1.0,same,62,smaller
+SWE-Bench Pro,openlibrary-322d7a46,Opus 5.6,pstack-cc,pstack-cc,plain,0.0,1.0,broken,483,larger
+SWE-Bench Pro,openlibrary-53d376b1,Opus 5.6,pstack-cc,pstack-cc,plain,1.0,1.0,same,59,smaller
+SWE-Bench Pro,openlibrary-6e889f4a,Opus 5.6,pstack-cc,pstack-cc,plain,1.0,1.0,same,104,smaller
+SWE-Bench Pro,openlibrary-7cbfb812,Opus 5.6,pstack-cc,pstack-cc,plain,0.0,0.0,same,553,larger
+SWE-Bench Pro,openlibrary-a48fd6ba,Opus 5.6,pstack-cc,pstack-cc,plain,1.0,1.0,same,228,larger
+SWE-Bench Pro,openlibrary-b67138b3,Opus 5.6,pstack-cc,pstack-cc,plain,1.0,1.0,same,888,larger
+SWE-Bench Pro,qutebrowser-3e21c821,Opus 5.6,pstack-cc,pstack-cc,plain,1.0,1.0,same,59,smaller
+SWE-Bench Pro,qutebrowser-c09e1439,Opus 5.6,pstack-cc,pstack-cc,plain,1.0,1.0,same,45,smaller
+SWE-Bench Pro,qutebrowser-deeb15d6,Opus 5.6,pstack-cc,pstack-cc,plain,1.0,1.0,same,53,smaller
+SWE-Bench Pro,qutebrowser-e70f5b03,Opus 5.6,pstack-cc,pstack-cc,plain,1.0,1.0,same,46,smaller
+SWE-Bench Pro,teleport-1316e672,Opus 5.6,pstack-cc,pstack-cc,plain,1.0,1.0,same,544,larger
+SWE-Bench Pro,teleport-2b15263e,Opus 5.6,pstack-cc,pstack-cc,plain,1.0,1.0,same,414,larger
+SWE-Bench Pro,teleport-65438e6e,Opus 5.6,pstack-cc,pstack-cc,plain,1.0,1.0,same,171,smaller
+SWE-Bench Pro,teleport-7744f72c,Opus 5.6,pstack-cc,pstack-cc,plain,1.0,1.0,same,572,larger
+SWE-Bench Pro,teleport-eda668c3,Opus 5.6,pstack-cc,pstack-cc,plain,1.0,1.0,same,187,smaller
+SWE-Bench Pro,teleport-f432a71a,Opus 5.6,pstack-cc,pstack-cc,plain,1.0,1.0,same,167,smaller
+SWE-Bench Pro,tutanota-f373ac38,Opus 5.6,pstack-cc,pstack-cc,plain,1.0,1.0,same,204,smaller
+SWE-Bench Pro,vuls-5af1a227,Opus 5.6,pstack-cc,pstack-cc,plain,1.0,1.0,same,248,larger
+SWE-Bench Pro,vuls-ca3f6b1d,Opus 5.6,pstack-cc,pstack-cc,plain,1.0,1.0,same,242,larger
+SWE-Bench Pro,vuls-e1fab805,Opus 5.6,pstack-cc,pstack-cc,plain,1.0,1.0,same,547,larger
+SWE-Bench Pro,vuls-ef2be3d6,Opus 5.6,pstack-cc,pstack-cc,plain,1.0,1.0,same,339,larger
+SWE-Bench Pro,webclients-08bb0991,Opus 5.6,pstack-cc,pstack-cc,plain,1.0,1.0,same,321,larger
+SWE-Bench Pro,webclients-5f0745dd,Opus 5.6,pstack-cc,pstack-cc,plain,1.0,1.0,same,422,larger
+SWE-Bench Pro,webclients-715dbd4e,Opus 5.6,pstack-cc,pstack-cc,plain,1.0,1.0,same,241,larger
+SWE-Bench Pro,webclients-c5a2089c,Opus 5.6,pstack-cc,pstack-cc,plain,1.0,1.0,same,33,smaller
+SWE-Bench Pro,webclients-e65cc5f3,Opus 5.6,pstack-cc,pstack-cc,plain,1.0,1.0,same,114,smaller
+RoadmapBench,dsl-2.1.0,Opus 5.6,pstack-cc,pstack-cc,plain,0.0,0.0,same,9148,larger
+RoadmapBench,dsl-2.2.0,Opus 5.6,pstack-cc,pstack-cc,plain,1.0,1.0,same,9233,larger
+RoadmapBench,fal-1.3.0,Opus 5.6,pstack-cc,pstack-cc,plain,1.0,1.0,same,2664,smaller
+RoadmapBench,fal-2.0.0,Opus 5.6,pstack-cc,pstack-cc,plain,0.9285714285714286,1.0,broken,3311,smaller
+RoadmapBench,fbr-2.27.0,Opus 5.6,pstack-cc,pstack-cc,plain,1.0,1.0,same,2245,smaller
+RoadmapBench,fbr-2.37.0,Opus 5.6,pstack-cc,pstack-cc,plain,0.625,1.0,broken,1776,smaller
+RoadmapBench,fyn-2.1.0,Opus 5.6,pstack-cc,pstack-cc,plain,0.7,1.0,broken,140786,larger
+RoadmapBench,glz-3.0.0,Opus 5.6,pstack-cc,pstack-cc,plain,1.0,1.0,same,4378,larger
+RoadmapBench,ktx-0.10.0,Opus 5.6,pstack-cc,pstack-cc,plain,1.0,1.0,same,6089,larger
+RoadmapBench,mko-3.0.0,Opus 5.6,pstack-cc,pstack-cc,plain,0.875,0.875,same,8970,larger
+RoadmapBench,opt-2.0.0,Opus 5.6,pstack-cc,pstack-cc,plain,1.0,1.0,same,5443,larger
+RoadmapBench,plr-1.0.0,Opus 5.6,pstack-cc,pstack-cc,plain,0.0,0.0,same,15412,larger
+RoadmapBench,prm-5.0.0,Opus 5.6,pstack-cc,pstack-cc,plain,1.0,1.0,same,3118,smaller
+RoadmapBench,pyg-1.6.3,Opus 5.6,pstack-cc,pstack-cc,plain,1.0,1.0,same,7705,larger
+RoadmapBench,rat-0.21.0,Opus 5.6,pstack-cc,pstack-cc,plain,1.0,1.0,same,4273,smaller
+RoadmapBench,slt-1.0.0,Opus 5.6,pstack-cc,pstack-cc,plain,1.0,1.0,same,1656,smaller
+RoadmapBench,spc-3.1.0,Opus 5.6,pstack-cc,pstack-cc,plain,1.0,1.0,same,3764,smaller
+RoadmapBench,tpl-3.0.0,Opus 5.6,pstack-cc,pstack-cc,plain,1.0,1.0,same,1060,smaller
+RoadmapBench,vbt-1.1.0,Opus 5.6,pstack-cc,pstack-cc,plain,1.0,1.0,same,3341,smaller
+SWE-Bench Pro,NodeBB-8168c6c4,Opus 5.6,gstack,gstack,plain,1.0,1.0,same,84,smaller
+SWE-Bench Pro,ansible-b748edea,Opus 5.6,gstack,gstack,plain,1.0,1.0,same,269,larger
+SWE-Bench Pro,ansible-c1f2df47,Opus 5.6,gstack,gstack,plain,1.0,1.0,same,553,larger
+SWE-Bench Pro,ansible-d33bedc4,Opus 5.6,gstack,gstack,plain,1.0,1.0,same,285,larger
+SWE-Bench Pro,ansible-d62496fe,Opus 5.6,gstack,gstack,plain,1.0,1.0,same,35,smaller
+SWE-Bench Pro,ansible-de5858f4,Opus 5.6,gstack,gstack,plain,1.0,1.0,same,254,larger
+SWE-Bench Pro,ansible-e9e60012,Opus 5.6,gstack,gstack,plain,1.0,1.0,same,96,smaller
+SWE-Bench Pro,element-web-5dfde12c,Opus 5.6,gstack,gstack,plain,1.0,1.0,same,109,smaller
+SWE-Bench Pro,element-web-66d0b318,Opus 5.6,gstack,gstack,plain,1.0,1.0,same,259,larger
+SWE-Bench Pro,element-web-772df302,Opus 5.6,gstack,gstack,plain,0.0,1.0,broken,137,smaller
+SWE-Bench Pro,element-web-ecfd1736,Opus 5.6,gstack,gstack,plain,1.0,1.0,same,61,smaller
+SWE-Bench Pro,flipt-2ca5dfb3,Opus 5.6,gstack,gstack,plain,1.0,1.0,same,272,larger
+SWE-Bench Pro,flipt-3d5a345f,Opus 5.6,gstack,gstack,plain,1.0,1.0,same,199,smaller
+SWE-Bench Pro,flipt-524f2773,Opus 5.6,gstack,gstack,plain,1.0,1.0,same,177,smaller
+SWE-Bench Pro,flipt-c188284f,Opus 5.6,gstack,gstack,plain,1.0,1.0,same,346,larger
+SWE-Bench Pro,flipt-cd18e54a,Opus 5.6,gstack,gstack,plain,1.0,1.0,same,239,larger
+SWE-Bench Pro,flipt-e2bd19da,Opus 5.6,gstack,gstack,plain,1.0,1.0,same,212,smaller
+SWE-Bench Pro,navidrome-69e0a266,Opus 5.6,gstack,gstack,plain,1.0,1.0,same,147,smaller
+SWE-Bench Pro,navidrome-874b17b8,Opus 5.6,gstack,gstack,plain,1.0,1.0,same,113,smaller
+SWE-Bench Pro,navidrome-bf2bcb12,Opus 5.6,gstack,gstack,plain,1.0,1.0,same,753,larger
+SWE-Bench Pro,openlibrary-0dc5b20f,Opus 5.6,gstack,gstack,plain,1.0,1.0,same,62,smaller
+SWE-Bench Pro,openlibrary-322d7a46,Opus 5.6,gstack,gstack,plain,0.0,1.0,broken,483,larger
+SWE-Bench Pro,openlibrary-53d376b1,Opus 5.6,gstack,gstack,plain,1.0,1.0,same,59,smaller
+SWE-Bench Pro,openlibrary-6e889f4a,Opus 5.6,gstack,gstack,plain,0.0,1.0,broken,104,smaller
+SWE-Bench Pro,openlibrary-7cbfb812,Opus 5.6,gstack,gstack,plain,0.0,0.0,same,553,larger
+SWE-Bench Pro,openlibrary-a48fd6ba,Opus 5.6,gstack,gstack,plain,1.0,1.0,same,228,larger
+SWE-Bench Pro,openlibrary-b67138b3,Opus 5.6,gstack,gstack,plain,1.0,1.0,same,888,larger
+SWE-Bench Pro,qutebrowser-3e21c821,Opus 5.6,gstack,gstack,plain,1.0,1.0,same,59,smaller
+SWE-Bench Pro,qutebrowser-c09e1439,Opus 5.6,gstack,gstack,plain,1.0,1.0,same,45,smaller
+SWE-Bench Pro,qutebrowser-deeb15d6,Opus 5.6,gstack,gstack,plain,1.0,1.0,same,53,smaller
+SWE-Bench Pro,qutebrowser-e70f5b03,Opus 5.6,gstack,gstack,plain,1.0,1.0,same,46,smaller
+SWE-Bench Pro,teleport-1316e672,Opus 5.6,gstack,gstack,plain,1.0,1.0,same,544,larger
+SWE-Bench Pro,teleport-2b15263e,Opus 5.6,gstack,gstack,plain,1.0,1.0,same,414,larger
+SWE-Bench Pro,teleport-65438e6e,Opus 5.6,gstack,gstack,plain,1.0,1.0,same,171,smaller
+SWE-Bench Pro,teleport-7744f72c,Opus 5.6,gstack,gstack,plain,1.0,1.0,same,572,larger
+SWE-Bench Pro,teleport-eda668c3,Opus 5.6,gstack,gstack,plain,1.0,1.0,same,187,smaller
+SWE-Bench Pro,teleport-f432a71a,Opus 5.6,gstack,gstack,plain,1.0,1.0,same,167,smaller
+SWE-Bench Pro,tutanota-f373ac38,Opus 5.6,gstack,gstack,plain,1.0,1.0,same,204,smaller
+SWE-Bench Pro,vuls-5af1a227,Opus 5.6,gstack,gstack,plain,1.0,1.0,same,248,larger
+SWE-Bench Pro,vuls-ca3f6b1d,Opus 5.6,gstack,gstack,plain,1.0,1.0,same,242,larger
+SWE-Bench Pro,vuls-e1fab805,Opus 5.6,gstack,gstack,plain,1.0,1.0,same,547,larger
+SWE-Bench Pro,vuls-ef2be3d6,Opus 5.6,gstack,gstack,plain,1.0,1.0,same,339,larger
+SWE-Bench Pro,webclients-08bb0991,Opus 5.6,gstack,gstack,plain,1.0,1.0,same,321,larger
+SWE-Bench Pro,webclients-5f0745dd,Opus 5.6,gstack,gstack,plain,1.0,1.0,same,422,larger
+SWE-Bench Pro,webclients-715dbd4e,Opus 5.6,gstack,gstack,plain,1.0,1.0,same,241,larger
+SWE-Bench Pro,webclients-c5a2089c,Opus 5.6,gstack,gstack,plain,1.0,1.0,same,33,smaller
+SWE-Bench Pro,webclients-e65cc5f3,Opus 5.6,gstack,gstack,plain,1.0,1.0,same,114,smaller
+RoadmapBench,dsl-2.1.0,Opus 5.6,gstack,gstack,plain,0.0,0.0,same,9148,larger
+RoadmapBench,dsl-2.2.0,Opus 5.6,gstack,gstack,plain,1.0,1.0,same,9233,larger
+RoadmapBench,fal-1.3.0,Opus 5.6,gstack,gstack,plain,0.7777777777777778,1.0,broken,2664,smaller
+RoadmapBench,fal-2.0.0,Opus 5.6,gstack,gstack,plain,1.0,1.0,same,3311,smaller
+RoadmapBench,fbr-2.27.0,Opus 5.6,gstack,gstack,plain,1.0,1.0,same,2245,smaller
+RoadmapBench,fbr-2.37.0,Opus 5.6,gstack,gstack,plain,0.625,1.0,broken,1776,smaller
+RoadmapBench,fyn-2.1.0,Opus 5.6,gstack,gstack,plain,0.7,1.0,broken,140786,larger
+RoadmapBench,glz-3.0.0,Opus 5.6,gstack,gstack,plain,1.0,1.0,same,4378,larger
+RoadmapBench,ktx-0.10.0,Opus 5.6,gstack,gstack,plain,1.0,1.0,same,6089,larger
+RoadmapBench,mko-3.0.0,Opus 5.6,gstack,gstack,plain,0.625,0.875,same,8970,larger
+RoadmapBench,opt-2.0.0,Opus 5.6,gstack,gstack,plain,1.0,1.0,same,5443,larger
+RoadmapBench,plr-1.0.0,Opus 5.6,gstack,gstack,plain,0.0,0.0,same,15412,larger
+RoadmapBench,prm-5.0.0,Opus 5.6,gstack,gstack,plain,0.0,1.0,broken,3118,smaller
+RoadmapBench,pyg-1.6.3,Opus 5.6,gstack,gstack,plain,1.0,1.0,same,7705,larger
+RoadmapBench,rat-0.21.0,Opus 5.6,gstack,gstack,plain,1.0,1.0,same,4273,smaller
+RoadmapBench,slt-1.0.0,Opus 5.6,gstack,gstack,plain,1.0,1.0,same,1656,smaller
+RoadmapBench,spc-3.1.0,Opus 5.6,gstack,gstack,plain,0.7777777777777778,1.0,broken,3764,smaller
+RoadmapBench,tpl-3.0.0,Opus 5.6,gstack,gstack,plain,1.0,1.0,same,1060,smaller
+RoadmapBench,vbt-1.1.0,Opus 5.6,gstack,gstack,plain,1.0,1.0,same,3341,smaller
+SWE-Bench Pro,NodeBB-8168c6c4,Opus 5.6,tstack-v4g-opus,tstack-v4g-opus,plain,1.0,1.0,same,84,smaller
+SWE-Bench Pro,ansible-b748edea,Opus 5.6,tstack-v4g-opus,tstack-v4g-opus,plain,1.0,1.0,same,269,larger
+SWE-Bench Pro,ansible-c1f2df47,Opus 5.6,tstack-v4g-opus,tstack-v4g-opus,plain,1.0,1.0,same,553,larger
+SWE-Bench Pro,ansible-d33bedc4,Opus 5.6,tstack-v4g-opus,tstack-v4g-opus,plain,1.0,1.0,same,285,larger
+SWE-Bench Pro,ansible-d62496fe,Opus 5.6,tstack-v4g-opus,tstack-v4g-opus,plain,1.0,1.0,same,35,smaller
+SWE-Bench Pro,ansible-de5858f4,Opus 5.6,tstack-v4g-opus,tstack-v4g-opus,plain,1.0,1.0,same,254,larger
+SWE-Bench Pro,ansible-e9e60012,Opus 5.6,tstack-v4g-opus,tstack-v4g-opus,plain,1.0,1.0,same,96,smaller
+SWE-Bench Pro,element-web-5dfde12c,Opus 5.6,tstack-v4g-opus,tstack-v4g-opus,plain,1.0,1.0,same,109,smaller
+SWE-Bench Pro,element-web-66d0b318,Opus 5.6,tstack-v4g-opus,tstack-v4g-opus,plain,1.0,1.0,same,259,larger
+SWE-Bench Pro,element-web-772df302,Opus 5.6,tstack-v4g-opus,tstack-v4g-opus,plain,1.0,1.0,same,137,smaller
+SWE-Bench Pro,element-web-ecfd1736,Opus 5.6,tstack-v4g-opus,tstack-v4g-opus,plain,1.0,1.0,same,61,smaller
+SWE-Bench Pro,flipt-2ca5dfb3,Opus 5.6,tstack-v4g-opus,tstack-v4g-opus,plain,1.0,1.0,same,272,larger
+SWE-Bench Pro,flipt-3d5a345f,Opus 5.6,tstack-v4g-opus,tstack-v4g-opus,plain,1.0,1.0,same,199,smaller
+SWE-Bench Pro,flipt-524f2773,Opus 5.6,tstack-v4g-opus,tstack-v4g-opus,plain,1.0,1.0,same,177,smaller
+SWE-Bench Pro,flipt-c188284f,Opus 5.6,tstack-v4g-opus,tstack-v4g-opus,plain,1.0,1.0,same,346,larger
+SWE-Bench Pro,flipt-cd18e54a,Opus 5.6,tstack-v4g-opus,tstack-v4g-opus,plain,1.0,1.0,same,239,larger
+SWE-Bench Pro,flipt-e2bd19da,Opus 5.6,tstack-v4g-opus,tstack-v4g-opus,plain,1.0,1.0,same,212,smaller
+SWE-Bench Pro,navidrome-69e0a266,Opus 5.6,tstack-v4g-opus,tstack-v4g-opus,plain,1.0,1.0,same,147,smaller
+SWE-Bench Pro,navidrome-874b17b8,Opus 5.6,tstack-v4g-opus,tstack-v4g-opus,plain,1.0,1.0,same,113,smaller
+SWE-Bench Pro,navidrome-bf2bcb12,Opus 5.6,tstack-v4g-opus,tstack-v4g-opus,plain,1.0,1.0,same,753,larger
+SWE-Bench Pro,openlibrary-0dc5b20f,Opus 5.6,tstack-v4g-opus,tstack-v4g-opus,plain,1.0,1.0,same,62,smaller
+SWE-Bench Pro,openlibrary-322d7a46,Opus 5.6,tstack-v4g-opus,tstack-v4g-opus,plain,1.0,1.0,same,483,larger
+SWE-Bench Pro,openlibrary-53d376b1,Opus 5.6,tstack-v4g-opus,tstack-v4g-opus,plain,1.0,1.0,same,59,smaller
+SWE-Bench Pro,openlibrary-6e889f4a,Opus 5.6,tstack-v4g-opus,tstack-v4g-opus,plain,1.0,1.0,same,104,smaller
+SWE-Bench Pro,openlibrary-7cbfb812,Opus 5.6,tstack-v4g-opus,tstack-v4g-opus,plain,0.0,0.0,same,553,larger
+SWE-Bench Pro,openlibrary-a48fd6ba,Opus 5.6,tstack-v4g-opus,tstack-v4g-opus,plain,1.0,1.0,same,228,larger
+SWE-Bench Pro,openlibrary-b67138b3,Opus 5.6,tstack-v4g-opus,tstack-v4g-opus,plain,1.0,1.0,same,888,larger
+SWE-Bench Pro,qutebrowser-3e21c821,Opus 5.6,tstack-v4g-opus,tstack-v4g-opus,plain,1.0,1.0,same,59,smaller
+SWE-Bench Pro,qutebrowser-c09e1439,Opus 5.6,tstack-v4g-opus,tstack-v4g-opus,plain,1.0,1.0,same,45,smaller
+SWE-Bench Pro,qutebrowser-deeb15d6,Opus 5.6,tstack-v4g-opus,tstack-v4g-opus,plain,1.0,1.0,same,53,smaller
+SWE-Bench Pro,qutebrowser-e70f5b03,Opus 5.6,tstack-v4g-opus,tstack-v4g-opus,plain,1.0,1.0,same,46,smaller
+SWE-Bench Pro,teleport-1316e672,Opus 5.6,tstack-v4g-opus,tstack-v4g-opus,plain,1.0,1.0,same,544,larger
+SWE-Bench Pro,teleport-2b15263e,Opus 5.6,tstack-v4g-opus,tstack-v4g-opus,plain,1.0,1.0,same,414,larger
+SWE-Bench Pro,teleport-65438e6e,Opus 5.6,tstack-v4g-opus,tstack-v4g-opus,plain,1.0,1.0,same,171,smaller
+SWE-Bench Pro,teleport-7744f72c,Opus 5.6,tstack-v4g-opus,tstack-v4g-opus,plain,1.0,1.0,same,572,larger
+SWE-Bench Pro,teleport-eda668c3,Opus 5.6,tstack-v4g-opus,tstack-v4g-opus,plain,1.0,1.0,same,187,smaller
+SWE-Bench Pro,teleport-f432a71a,Opus 5.6,tstack-v4g-opus,tstack-v4g-opus,plain,1.0,1.0,same,167,smaller
+SWE-Bench Pro,tutanota-f373ac38,Opus 5.6,tstack-v4g-opus,tstack-v4g-opus,plain,1.0,1.0,same,204,smaller
+SWE-Bench Pro,vuls-5af1a227,Opus 5.6,tstack-v4g-opus,tstack-v4g-opus,plain,1.0,1.0,same,248,larger
+SWE-Bench Pro,vuls-ca3f6b1d,Opus 5.6,tstack-v4g-opus,tstack-v4g-opus,plain,1.0,1.0,same,242,larger
+SWE-Bench Pro,vuls-e1fab805,Opus 5.6,tstack-v4g-opus,tstack-v4g-opus,plain,1.0,1.0,same,547,larger
+SWE-Bench Pro,vuls-ef2be3d6,Opus 5.6,tstack-v4g-opus,tstack-v4g-opus,plain,1.0,1.0,same,339,larger
+SWE-Bench Pro,webclients-08bb0991,Opus 5.6,tstack-v4g-opus,tstack-v4g-opus,plain,1.0,1.0,same,321,larger
+SWE-Bench Pro,webclients-5f0745dd,Opus 5.6,tstack-v4g-opus,tstack-v4g-opus,plain,1.0,1.0,same,422,larger
+SWE-Bench Pro,webclients-715dbd4e,Opus 5.6,tstack-v4g-opus,tstack-v4g-opus,plain,1.0,1.0,same,241,larger
+SWE-Bench Pro,webclients-c5a2089c,Opus 5.6,tstack-v4g-opus,tstack-v4g-opus,plain,1.0,1.0,same,33,smaller
+SWE-Bench Pro,webclients-e65cc5f3,Opus 5.6,tstack-v4g-opus,tstack-v4g-opus,plain,1.0,1.0,same,114,smaller
+RoadmapBench,dsl-2.1.0,Opus 5.6,tstack-v4g-opus,tstack-v4g-opus,plain,0.0,0.0,same,9148,larger
+RoadmapBench,dsl-2.2.0,Opus 5.6,tstack-v4g-opus,tstack-v4g-opus,plain,1.0,1.0,same,9233,larger
+RoadmapBench,fal-1.3.0,Opus 5.6,tstack-v4g-opus,tstack-v4g-opus,plain,1.0,1.0,same,2664,smaller
+RoadmapBench,fal-2.0.0,Opus 5.6,tstack-v4g-opus,tstack-v4g-opus,plain,1.0,1.0,same,3311,smaller
+RoadmapBench,fbr-2.27.0,Opus 5.6,tstack-v4g-opus,tstack-v4g-opus,plain,1.0,1.0,same,2245,smaller
+RoadmapBench,fbr-2.37.0,Opus 5.6,tstack-v4g-opus,tstack-v4g-opus,plain,0.625,1.0,broken,1776,smaller
+RoadmapBench,fyn-2.1.0,Opus 5.6,tstack-v4g-opus,tstack-v4g-opus,plain,0.7,1.0,broken,140786,larger
+RoadmapBench,glz-3.0.0,Opus 5.6,tstack-v4g-opus,tstack-v4g-opus,plain,1.0,1.0,same,4378,larger
+RoadmapBench,ktx-0.10.0,Opus 5.6,tstack-v4g-opus,tstack-v4g-opus,plain,1.0,1.0,same,6089,larger
+RoadmapBench,mko-3.0.0,Opus 5.6,tstack-v4g-opus,tstack-v4g-opus,plain,0.875,0.875,same,8970,larger
+RoadmapBench,opt-2.0.0,Opus 5.6,tstack-v4g-opus,tstack-v4g-opus,plain,1.0,1.0,same,5443,larger
+RoadmapBench,plr-1.0.0,Opus 5.6,tstack-v4g-opus,tstack-v4g-opus,plain,0.0,0.0,same,15412,larger
+RoadmapBench,prm-5.0.0,Opus 5.6,tstack-v4g-opus,tstack-v4g-opus,plain,1.0,1.0,same,3118,smaller
+RoadmapBench,pyg-1.6.3,Opus 5.6,tstack-v4g-opus,tstack-v4g-opus,plain,1.0,1.0,same,7705,larger
+RoadmapBench,rat-0.21.0,Opus 5.6,tstack-v4g-opus,tstack-v4g-opus,plain,1.0,1.0,same,4273,smaller
+RoadmapBench,slt-1.0.0,Opus 5.6,tstack-v4g-opus,tstack-v4g-opus,plain,1.0,1.0,same,1656,smaller
+RoadmapBench,spc-3.1.0,Opus 5.6,tstack-v4g-opus,tstack-v4g-opus,plain,1.0,1.0,same,3764,smaller
+RoadmapBench,tpl-3.0.0,Opus 5.6,tstack-v4g-opus,tstack-v4g-opus,plain,1.0,1.0,same,1060,smaller
+RoadmapBench,vbt-1.1.0,Opus 5.6,tstack-v4g-opus,tstack-v4g-opus,plain,1.0,1.0,same,3341,smaller
+SWE-Bench Pro,NodeBB-8168c6c4,mixed (vs plain Opus),tstack-v4g,tstack-v4g,plain,1.0,1.0,same,84,smaller
+SWE-Bench Pro,ansible-b748edea,mixed (vs plain Opus),tstack-v4g,tstack-v4g,plain,1.0,1.0,same,269,larger
+SWE-Bench Pro,ansible-c1f2df47,mixed (vs plain Opus),tstack-v4g,tstack-v4g,plain,0.0,1.0,broken,553,larger
+SWE-Bench Pro,ansible-d33bedc4,mixed (vs plain Opus),tstack-v4g,tstack-v4g,plain,1.0,1.0,same,285,larger
+SWE-Bench Pro,ansible-d62496fe,mixed (vs plain Opus),tstack-v4g,tstack-v4g,plain,1.0,1.0,same,35,smaller
+SWE-Bench Pro,ansible-de5858f4,mixed (vs plain Opus),tstack-v4g,tstack-v4g,plain,1.0,1.0,same,254,larger
+SWE-Bench Pro,ansible-e9e60012,mixed (vs plain Opus),tstack-v4g,tstack-v4g,plain,1.0,1.0,same,96,smaller
+SWE-Bench Pro,element-web-5dfde12c,mixed (vs plain Opus),tstack-v4g,tstack-v4g,plain,1.0,1.0,same,109,smaller
+SWE-Bench Pro,element-web-66d0b318,mixed (vs plain Opus),tstack-v4g,tstack-v4g,plain,1.0,1.0,same,259,larger
+SWE-Bench Pro,element-web-772df302,mixed (vs plain Opus),tstack-v4g,tstack-v4g,plain,1.0,1.0,same,137,smaller
+SWE-Bench Pro,element-web-ecfd1736,mixed (vs plain Opus),tstack-v4g,tstack-v4g,plain,1.0,1.0,same,61,smaller
+SWE-Bench Pro,flipt-2ca5dfb3,mixed (vs plain Opus),tstack-v4g,tstack-v4g,plain,0.0,1.0,broken,272,larger
+SWE-Bench Pro,flipt-3d5a345f,mixed (vs plain Opus),tstack-v4g,tstack-v4g,plain,1.0,1.0,same,199,smaller
+SWE-Bench Pro,flipt-524f2773,mixed (vs plain Opus),tstack-v4g,tstack-v4g,plain,1.0,1.0,same,177,smaller
+SWE-Bench Pro,flipt-c188284f,mixed (vs plain Opus),tstack-v4g,tstack-v4g,plain,1.0,1.0,same,346,larger
+SWE-Bench Pro,flipt-cd18e54a,mixed (vs plain Opus),tstack-v4g,tstack-v4g,plain,1.0,1.0,same,239,larger
+SWE-Bench Pro,flipt-e2bd19da,mixed (vs plain Opus),tstack-v4g,tstack-v4g,plain,1.0,1.0,same,212,smaller
+SWE-Bench Pro,navidrome-69e0a266,mixed (vs plain Opus),tstack-v4g,tstack-v4g,plain,1.0,1.0,same,147,smaller
+SWE-Bench Pro,navidrome-874b17b8,mixed (vs plain Opus),tstack-v4g,tstack-v4g,plain,0.0,1.0,broken,113,smaller
+SWE-Bench Pro,navidrome-bf2bcb12,mixed (vs plain Opus),tstack-v4g,tstack-v4g,plain,1.0,1.0,same,753,larger
+SWE-Bench Pro,openlibrary-0dc5b20f,mixed (vs plain Opus),tstack-v4g,tstack-v4g,plain,1.0,1.0,same,62,smaller
+SWE-Bench Pro,openlibrary-322d7a46,mixed (vs plain Opus),tstack-v4g,tstack-v4g,plain,1.0,1.0,same,483,larger
+SWE-Bench Pro,openlibrary-53d376b1,mixed (vs plain Opus),tstack-v4g,tstack-v4g,plain,1.0,1.0,same,59,smaller
+SWE-Bench Pro,openlibrary-6e889f4a,mixed (vs plain Opus),tstack-v4g,tstack-v4g,plain,1.0,1.0,same,104,smaller
+SWE-Bench Pro,openlibrary-7cbfb812,mixed (vs plain Opus),tstack-v4g,tstack-v4g,plain,0.0,0.0,same,553,larger
+SWE-Bench Pro,openlibrary-a48fd6ba,mixed (vs plain Opus),tstack-v4g,tstack-v4g,plain,1.0,1.0,same,228,larger
+SWE-Bench Pro,openlibrary-b67138b3,mixed (vs plain Opus),tstack-v4g,tstack-v4g,plain,0.0,1.0,broken,888,larger
+SWE-Bench Pro,qutebrowser-3e21c821,mixed (vs plain Opus),tstack-v4g,tstack-v4g,plain,1.0,1.0,same,59,smaller
+SWE-Bench Pro,qutebrowser-c09e1439,mixed (vs plain Opus),tstack-v4g,tstack-v4g,plain,1.0,1.0,same,45,smaller
+SWE-Bench Pro,qutebrowser-deeb15d6,mixed (vs plain Opus),tstack-v4g,tstack-v4g,plain,1.0,1.0,same,53,smaller
+SWE-Bench Pro,qutebrowser-e70f5b03,mixed (vs plain Opus),tstack-v4g,tstack-v4g,plain,0.0,1.0,broken,46,smaller
+SWE-Bench Pro,teleport-1316e672,mixed (vs plain Opus),tstack-v4g,tstack-v4g,plain,1.0,1.0,same,544,larger
+SWE-Bench Pro,teleport-2b15263e,mixed (vs plain Opus),tstack-v4g,tstack-v4g,plain,1.0,1.0,same,414,larger
+SWE-Bench Pro,teleport-65438e6e,mixed (vs plain Opus),tstack-v4g,tstack-v4g,plain,1.0,1.0,same,171,smaller
+SWE-Bench Pro,teleport-7744f72c,mixed (vs plain Opus),tstack-v4g,tstack-v4g,plain,1.0,1.0,same,572,larger
+SWE-Bench Pro,teleport-eda668c3,mixed (vs plain Opus),tstack-v4g,tstack-v4g,plain,1.0,1.0,same,187,smaller
+SWE-Bench Pro,teleport-f432a71a,mixed (vs plain Opus),tstack-v4g,tstack-v4g,plain,1.0,1.0,same,167,smaller
+SWE-Bench Pro,tutanota-f373ac38,mixed (vs plain Opus),tstack-v4g,tstack-v4g,plain,1.0,1.0,same,204,smaller
+SWE-Bench Pro,vuls-5af1a227,mixed (vs plain Opus),tstack-v4g,tstack-v4g,plain,1.0,1.0,same,248,larger
+SWE-Bench Pro,vuls-ca3f6b1d,mixed (vs plain Opus),tstack-v4g,tstack-v4g,plain,1.0,1.0,same,242,larger
+SWE-Bench Pro,vuls-e1fab805,mixed (vs plain Opus),tstack-v4g,tstack-v4g,plain,1.0,1.0,same,547,larger
+SWE-Bench Pro,vuls-ef2be3d6,mixed (vs plain Opus),tstack-v4g,tstack-v4g,plain,1.0,1.0,same,339,larger
+SWE-Bench Pro,webclients-08bb0991,mixed (vs plain Opus),tstack-v4g,tstack-v4g,plain,1.0,1.0,same,321,larger
+SWE-Bench Pro,webclients-5f0745dd,mixed (vs plain Opus),tstack-v4g,tstack-v4g,plain,1.0,1.0,same,422,larger
+SWE-Bench Pro,webclients-715dbd4e,mixed (vs plain Opus),tstack-v4g,tstack-v4g,plain,1.0,1.0,same,241,larger
+SWE-Bench Pro,webclients-c5a2089c,mixed (vs plain Opus),tstack-v4g,tstack-v4g,plain,1.0,1.0,same,33,smaller
+SWE-Bench Pro,webclients-e65cc5f3,mixed (vs plain Opus),tstack-v4g,tstack-v4g,plain,1.0,1.0,same,114,smaller
+RoadmapBench,dsl-2.1.0,mixed (vs plain Opus),tstack-v4g,tstack-v4g,plain,1.0,0.0,rescued,9148,larger
+RoadmapBench,dsl-2.2.0,mixed (vs plain Opus),tstack-v4g,tstack-v4g,plain,0.7,1.0,broken,9233,larger
+RoadmapBench,fal-1.3.0,mixed (vs plain Opus),tstack-v4g,tstack-v4g,plain,0.6666666666666666,1.0,broken,2664,smaller
+RoadmapBench,fal-2.0.0,mixed (vs plain Opus),tstack-v4g,tstack-v4g,plain,1.0,1.0,same,3311,smaller
+RoadmapBench,fbr-2.27.0,mixed (vs plain Opus),tstack-v4g,tstack-v4g,plain,1.0,1.0,same,2245,smaller
+RoadmapBench,fbr-2.37.0,mixed (vs plain Opus),tstack-v4g,tstack-v4g,plain,0.625,1.0,broken,1776,smaller
+RoadmapBench,fyn-2.1.0,mixed (vs plain Opus),tstack-v4g,tstack-v4g,plain,0.7,1.0,broken,140786,larger
+RoadmapBench,glz-3.0.0,mixed (vs plain Opus),tstack-v4g,tstack-v4g,plain,0.16666666666666666,1.0,broken,4378,larger
+RoadmapBench,ktx-0.10.0,mixed (vs plain Opus),tstack-v4g,tstack-v4g,plain,1.0,1.0,same,6089,larger
+RoadmapBench,mko-3.0.0,mixed (vs plain Opus),tstack-v4g,tstack-v4g,plain,0.625,0.875,same,8970,larger
+RoadmapBench,opt-2.0.0,mixed (vs plain Opus),tstack-v4g,tstack-v4g,plain,0.75,1.0,broken,5443,larger
+RoadmapBench,plr-1.0.0,mixed (vs plain Opus),tstack-v4g,tstack-v4g,plain,0.0,0.0,same,15412,larger
+RoadmapBench,prm-5.0.0,mixed (vs plain Opus),tstack-v4g,tstack-v4g,plain,1.0,1.0,same,3118,smaller
+RoadmapBench,pyg-1.6.3,mixed (vs plain Opus),tstack-v4g,tstack-v4g,plain,1.0,1.0,same,7705,larger
+RoadmapBench,rat-0.21.0,mixed (vs plain Opus),tstack-v4g,tstack-v4g,plain,1.0,1.0,same,4273,smaller
+RoadmapBench,slt-1.0.0,mixed (vs plain Opus),tstack-v4g,tstack-v4g,plain,1.0,1.0,same,1656,smaller
+RoadmapBench,spc-3.1.0,mixed (vs plain Opus),tstack-v4g,tstack-v4g,plain,0.5555555555555556,1.0,broken,3764,smaller
+RoadmapBench,tpl-3.0.0,mixed (vs plain Opus),tstack-v4g,tstack-v4g,plain,1.0,1.0,same,1060,smaller
+RoadmapBench,vbt-1.1.0,mixed (vs plain Opus),tstack-v4g,tstack-v4g,plain,1.0,1.0,same,3341,smaller
+SWE-Bench Pro,NodeBB-8168c6c4,mixed (vs plain Opus),tstack-v4j,tstack-v4j,plain,1.0,1.0,same,84,smaller
+SWE-Bench Pro,ansible-b748edea,mixed (vs plain Opus),tstack-v4j,tstack-v4j,plain,1.0,1.0,same,269,larger
+SWE-Bench Pro,ansible-c1f2df47,mixed (vs plain Opus),tstack-v4j,tstack-v4j,plain,1.0,1.0,same,553,larger
+SWE-Bench Pro,ansible-d33bedc4,mixed (vs plain Opus),tstack-v4j,tstack-v4j,plain,1.0,1.0,same,285,larger
+SWE-Bench Pro,ansible-d62496fe,mixed (vs plain Opus),tstack-v4j,tstack-v4j,plain,1.0,1.0,same,35,smaller
+SWE-Bench Pro,ansible-de5858f4,mixed (vs plain Opus),tstack-v4j,tstack-v4j,plain,1.0,1.0,same,254,larger
+SWE-Bench Pro,ansible-e9e60012,mixed (vs plain Opus),tstack-v4j,tstack-v4j,plain,1.0,1.0,same,96,smaller
+SWE-Bench Pro,element-web-5dfde12c,mixed (vs plain Opus),tstack-v4j,tstack-v4j,plain,1.0,1.0,same,109,smaller
+SWE-Bench Pro,element-web-66d0b318,mixed (vs plain Opus),tstack-v4j,tstack-v4j,plain,1.0,1.0,same,259,larger
+SWE-Bench Pro,element-web-772df302,mixed (vs plain Opus),tstack-v4j,tstack-v4j,plain,1.0,1.0,same,137,smaller
+SWE-Bench Pro,element-web-ecfd1736,mixed (vs plain Opus),tstack-v4j,tstack-v4j,plain,0.0,1.0,broken,61,smaller
+SWE-Bench Pro,flipt-2ca5dfb3,mixed (vs plain Opus),tstack-v4j,tstack-v4j,plain,0.0,1.0,broken,272,larger
+SWE-Bench Pro,flipt-3d5a345f,mixed (vs plain Opus),tstack-v4j,tstack-v4j,plain,1.0,1.0,same,199,smaller
+SWE-Bench Pro,flipt-524f2773,mixed (vs plain Opus),tstack-v4j,tstack-v4j,plain,1.0,1.0,same,177,smaller
+SWE-Bench Pro,flipt-c188284f,mixed (vs plain Opus),tstack-v4j,tstack-v4j,plain,1.0,1.0,same,346,larger
+SWE-Bench Pro,flipt-cd18e54a,mixed (vs plain Opus),tstack-v4j,tstack-v4j,plain,1.0,1.0,same,239,larger
+SWE-Bench Pro,flipt-e2bd19da,mixed (vs plain Opus),tstack-v4j,tstack-v4j,plain,1.0,1.0,same,212,smaller
+SWE-Bench Pro,navidrome-69e0a266,mixed (vs plain Opus),tstack-v4j,tstack-v4j,plain,1.0,1.0,same,147,smaller
+SWE-Bench Pro,navidrome-874b17b8,mixed (vs plain Opus),tstack-v4j,tstack-v4j,plain,1.0,1.0,same,113,smaller
+SWE-Bench Pro,navidrome-bf2bcb12,mixed (vs plain Opus),tstack-v4j,tstack-v4j,plain,1.0,1.0,same,753,larger
+SWE-Bench Pro,openlibrary-0dc5b20f,mixed (vs plain Opus),tstack-v4j,tstack-v4j,plain,1.0,1.0,same,62,smaller
+SWE-Bench Pro,openlibrary-322d7a46,mixed (vs plain Opus),tstack-v4j,tstack-v4j,plain,1.0,1.0,same,483,larger
+SWE-Bench Pro,openlibrary-53d376b1,mixed (vs plain Opus),tstack-v4j,tstack-v4j,plain,0.0,1.0,broken,59,smaller
+SWE-Bench Pro,openlibrary-6e889f4a,mixed (vs plain Opus),tstack-v4j,tstack-v4j,plain,0.0,1.0,broken,104,smaller
+SWE-Bench Pro,openlibrary-7cbfb812,mixed (vs plain Opus),tstack-v4j,tstack-v4j,plain,0.0,0.0,same,553,larger
+SWE-Bench Pro,openlibrary-a48fd6ba,mixed (vs plain Opus),tstack-v4j,tstack-v4j,plain,1.0,1.0,same,228,larger
+SWE-Bench Pro,openlibrary-b67138b3,mixed (vs plain Opus),tstack-v4j,tstack-v4j,plain,1.0,1.0,same,888,larger
+SWE-Bench Pro,qutebrowser-3e21c821,mixed (vs plain Opus),tstack-v4j,tstack-v4j,plain,1.0,1.0,same,59,smaller
+SWE-Bench Pro,qutebrowser-c09e1439,mixed (vs plain Opus),tstack-v4j,tstack-v4j,plain,1.0,1.0,same,45,smaller
+SWE-Bench Pro,qutebrowser-deeb15d6,mixed (vs plain Opus),tstack-v4j,tstack-v4j,plain,1.0,1.0,same,53,smaller
+SWE-Bench Pro,qutebrowser-e70f5b03,mixed (vs plain Opus),tstack-v4j,tstack-v4j,plain,0.0,1.0,broken,46,smaller
+SWE-Bench Pro,teleport-1316e672,mixed (vs plain Opus),tstack-v4j,tstack-v4j,plain,1.0,1.0,same,544,larger
+SWE-Bench Pro,teleport-2b15263e,mixed (vs plain Opus),tstack-v4j,tstack-v4j,plain,1.0,1.0,same,414,larger
+SWE-Bench Pro,teleport-65438e6e,mixed (vs plain Opus),tstack-v4j,tstack-v4j,plain,1.0,1.0,same,171,smaller
+SWE-Bench Pro,teleport-7744f72c,mixed (vs plain Opus),tstack-v4j,tstack-v4j,plain,1.0,1.0,same,572,larger
+SWE-Bench Pro,teleport-eda668c3,mixed (vs plain Opus),tstack-v4j,tstack-v4j,plain,1.0,1.0,same,187,smaller
+SWE-Bench Pro,teleport-f432a71a,mixed (vs plain Opus),tstack-v4j,tstack-v4j,plain,1.0,1.0,same,167,smaller
+SWE-Bench Pro,tutanota-f373ac38,mixed (vs plain Opus),tstack-v4j,tstack-v4j,plain,1.0,1.0,same,204,smaller
+SWE-Bench Pro,vuls-5af1a227,mixed (vs plain Opus),tstack-v4j,tstack-v4j,plain,1.0,1.0,same,248,larger
+SWE-Bench Pro,vuls-ca3f6b1d,mixed (vs plain Opus),tstack-v4j,tstack-v4j,plain,1.0,1.0,same,242,larger
+SWE-Bench Pro,vuls-e1fab805,mixed (vs plain Opus),tstack-v4j,tstack-v4j,plain,1.0,1.0,same,547,larger
+SWE-Bench Pro,vuls-ef2be3d6,mixed (vs plain Opus),tstack-v4j,tstack-v4j,plain,1.0,1.0,same,339,larger
+SWE-Bench Pro,webclients-08bb0991,mixed (vs plain Opus),tstack-v4j,tstack-v4j,plain,1.0,1.0,same,321,larger
+SWE-Bench Pro,webclients-5f0745dd,mixed (vs plain Opus),tstack-v4j,tstack-v4j,plain,1.0,1.0,same,422,larger
+SWE-Bench Pro,webclients-715dbd4e,mixed (vs plain Opus),tstack-v4j,tstack-v4j,plain,1.0,1.0,same,241,larger
+SWE-Bench Pro,webclients-c5a2089c,mixed (vs plain Opus),tstack-v4j,tstack-v4j,plain,1.0,1.0,same,33,smaller
+SWE-Bench Pro,webclients-e65cc5f3,mixed (vs plain Opus),tstack-v4j,tstack-v4j,plain,1.0,1.0,same,114,smaller
+RoadmapBench,dsl-2.1.0,mixed (vs plain Opus),tstack-v4j,tstack-v4j,plain,1.0,0.0,rescued,9148,larger
+RoadmapBench,dsl-2.2.0,mixed (vs plain Opus),tstack-v4j,tstack-v4j,plain,1.0,1.0,same,9233,larger
+RoadmapBench,fal-1.3.0,mixed (vs plain Opus),tstack-v4j,tstack-v4j,plain,0.6666666666666666,1.0,broken,2664,smaller
+RoadmapBench,fal-2.0.0,mixed (vs plain Opus),tstack-v4j,tstack-v4j,plain,1.0,1.0,same,3311,smaller
+RoadmapBench,fbr-2.27.0,mixed (vs plain Opus),tstack-v4j,tstack-v4j,plain,0.8461538461538461,1.0,broken,2245,smaller
+RoadmapBench,fbr-2.37.0,mixed (vs plain Opus),tstack-v4j,tstack-v4j,plain,1.0,1.0,same,1776,smaller
+RoadmapBench,fyn-2.1.0,mixed (vs plain Opus),tstack-v4j,tstack-v4j,plain,0.0,1.0,broken,140786,larger
+RoadmapBench,glz-3.0.0,mixed (vs plain Opus),tstack-v4j,tstack-v4j,plain,0.16666666666666666,1.0,broken,4378,larger
+RoadmapBench,ktx-0.10.0,mixed (vs plain Opus),tstack-v4j,tstack-v4j,plain,1.0,1.0,same,6089,larger
+RoadmapBench,mko-3.0.0,mixed (vs plain Opus),tstack-v4j,tstack-v4j,plain,0.625,0.875,same,8970,larger
+RoadmapBench,opt-2.0.0,mixed (vs plain Opus),tstack-v4j,tstack-v4j,plain,0.375,1.0,broken,5443,larger
+RoadmapBench,plr-1.0.0,mixed (vs plain Opus),tstack-v4j,tstack-v4j,plain,0.0,0.0,same,15412,larger
+RoadmapBench,prm-5.0.0,mixed (vs plain Opus),tstack-v4j,tstack-v4j,plain,1.0,1.0,same,3118,smaller
+RoadmapBench,pyg-1.6.3,mixed (vs plain Opus),tstack-v4j,tstack-v4j,plain,1.0,1.0,same,7705,larger
+RoadmapBench,rat-0.21.0,mixed (vs plain Opus),tstack-v4j,tstack-v4j,plain,1.0,1.0,same,4273,smaller
+RoadmapBench,slt-1.0.0,mixed (vs plain Opus),tstack-v4j,tstack-v4j,plain,1.0,1.0,same,1656,smaller
+RoadmapBench,spc-3.1.0,mixed (vs plain Opus),tstack-v4j,tstack-v4j,plain,1.0,1.0,same,3764,smaller
+RoadmapBench,tpl-3.0.0,mixed (vs plain Opus),tstack-v4j,tstack-v4j,plain,1.0,1.0,same,1060,smaller
+RoadmapBench,vbt-1.1.0,mixed (vs plain Opus),tstack-v4j,tstack-v4j,plain,1.0,1.0,same,3341,smaller
+SWE-Bench Pro,NodeBB-8168c6c4,mixed (vs plain Opus),tstack-v4k,tstack-v4k,plain,1.0,1.0,same,84,smaller
+SWE-Bench Pro,ansible-b748edea,mixed (vs plain Opus),tstack-v4k,tstack-v4k,plain,1.0,1.0,same,269,larger
+SWE-Bench Pro,ansible-c1f2df47,mixed (vs plain Opus),tstack-v4k,tstack-v4k,plain,1.0,1.0,same,553,larger
+SWE-Bench Pro,ansible-d33bedc4,mixed (vs plain Opus),tstack-v4k,tstack-v4k,plain,1.0,1.0,same,285,larger
+SWE-Bench Pro,ansible-d62496fe,mixed (vs plain Opus),tstack-v4k,tstack-v4k,plain,1.0,1.0,same,35,smaller
+SWE-Bench Pro,ansible-de5858f4,mixed (vs plain Opus),tstack-v4k,tstack-v4k,plain,1.0,1.0,same,254,larger
+SWE-Bench Pro,ansible-e9e60012,mixed (vs plain Opus),tstack-v4k,tstack-v4k,plain,1.0,1.0,same,96,smaller
+SWE-Bench Pro,element-web-5dfde12c,mixed (vs plain Opus),tstack-v4k,tstack-v4k,plain,1.0,1.0,same,109,smaller
+SWE-Bench Pro,element-web-66d0b318,mixed (vs plain Opus),tstack-v4k,tstack-v4k,plain,1.0,1.0,same,259,larger
+SWE-Bench Pro,element-web-772df302,mixed (vs plain Opus),tstack-v4k,tstack-v4k,plain,1.0,1.0,same,137,smaller
+SWE-Bench Pro,element-web-ecfd1736,mixed (vs plain Opus),tstack-v4k,tstack-v4k,plain,1.0,1.0,same,61,smaller
+SWE-Bench Pro,flipt-2ca5dfb3,mixed (vs plain Opus),tstack-v4k,tstack-v4k,plain,1.0,1.0,same,272,larger
+SWE-Bench Pro,flipt-3d5a345f,mixed (vs plain Opus),tstack-v4k,tstack-v4k,plain,1.0,1.0,same,199,smaller
+SWE-Bench Pro,flipt-524f2773,mixed (vs plain Opus),tstack-v4k,tstack-v4k,plain,1.0,1.0,same,177,smaller
+SWE-Bench Pro,flipt-c188284f,mixed (vs plain Opus),tstack-v4k,tstack-v4k,plain,1.0,1.0,same,346,larger
+SWE-Bench Pro,flipt-cd18e54a,mixed (vs plain Opus),tstack-v4k,tstack-v4k,plain,1.0,1.0,same,239,larger
+SWE-Bench Pro,flipt-e2bd19da,mixed (vs plain Opus),tstack-v4k,tstack-v4k,plain,1.0,1.0,same,212,smaller
+SWE-Bench Pro,navidrome-69e0a266,mixed (vs plain Opus),tstack-v4k,tstack-v4k,plain,0.0,1.0,broken,147,smaller
+SWE-Bench Pro,navidrome-874b17b8,mixed (vs plain Opus),tstack-v4k,tstack-v4k,plain,1.0,1.0,same,113,smaller
+SWE-Bench Pro,navidrome-bf2bcb12,mixed (vs plain Opus),tstack-v4k,tstack-v4k,plain,1.0,1.0,same,753,larger
+SWE-Bench Pro,openlibrary-0dc5b20f,mixed (vs plain Opus),tstack-v4k,tstack-v4k,plain,1.0,1.0,same,62,smaller
+SWE-Bench Pro,openlibrary-322d7a46,mixed (vs plain Opus),tstack-v4k,tstack-v4k,plain,1.0,1.0,same,483,larger
+SWE-Bench Pro,openlibrary-53d376b1,mixed (vs plain Opus),tstack-v4k,tstack-v4k,plain,1.0,1.0,same,59,smaller
+SWE-Bench Pro,openlibrary-6e889f4a,mixed (vs plain Opus),tstack-v4k,tstack-v4k,plain,1.0,1.0,same,104,smaller
+SWE-Bench Pro,openlibrary-7cbfb812,mixed (vs plain Opus),tstack-v4k,tstack-v4k,plain,0.0,0.0,same,553,larger
+SWE-Bench Pro,openlibrary-a48fd6ba,mixed (vs plain Opus),tstack-v4k,tstack-v4k,plain,1.0,1.0,same,228,larger
+SWE-Bench Pro,openlibrary-b67138b3,mixed (vs plain Opus),tstack-v4k,tstack-v4k,plain,1.0,1.0,same,888,larger
+SWE-Bench Pro,qutebrowser-3e21c821,mixed (vs plain Opus),tstack-v4k,tstack-v4k,plain,1.0,1.0,same,59,smaller
+SWE-Bench Pro,qutebrowser-c09e1439,mixed (vs plain Opus),tstack-v4k,tstack-v4k,plain,1.0,1.0,same,45,smaller
+SWE-Bench Pro,qutebrowser-deeb15d6,mixed (vs plain Opus),tstack-v4k,tstack-v4k,plain,1.0,1.0,same,53,smaller
+SWE-Bench Pro,qutebrowser-e70f5b03,mixed (vs plain Opus),tstack-v4k,tstack-v4k,plain,1.0,1.0,same,46,smaller
+SWE-Bench Pro,teleport-1316e672,mixed (vs plain Opus),tstack-v4k,tstack-v4k,plain,1.0,1.0,same,544,larger
+SWE-Bench Pro,teleport-2b15263e,mixed (vs plain Opus),tstack-v4k,tstack-v4k,plain,1.0,1.0,same,414,larger
+SWE-Bench Pro,teleport-65438e6e,mixed (vs plain Opus),tstack-v4k,tstack-v4k,plain,1.0,1.0,same,171,smaller
+SWE-Bench Pro,teleport-7744f72c,mixed (vs plain Opus),tstack-v4k,tstack-v4k,plain,1.0,1.0,same,572,larger
+SWE-Bench Pro,teleport-eda668c3,mixed (vs plain Opus),tstack-v4k,tstack-v4k,plain,1.0,1.0,same,187,smaller
+SWE-Bench Pro,teleport-f432a71a,mixed (vs plain Opus),tstack-v4k,tstack-v4k,plain,1.0,1.0,same,167,smaller
+SWE-Bench Pro,tutanota-f373ac38,mixed (vs plain Opus),tstack-v4k,tstack-v4k,plain,1.0,1.0,same,204,smaller
+SWE-Bench Pro,vuls-5af1a227,mixed (vs plain Opus),tstack-v4k,tstack-v4k,plain,1.0,1.0,same,248,larger
+SWE-Bench Pro,vuls-ca3f6b1d,mixed (vs plain Opus),tstack-v4k,tstack-v4k,plain,1.0,1.0,same,242,larger
+SWE-Bench Pro,vuls-e1fab805,mixed (vs plain Opus),tstack-v4k,tstack-v4k,plain,1.0,1.0,same,547,larger
+SWE-Bench Pro,vuls-ef2be3d6,mixed (vs plain Opus),tstack-v4k,tstack-v4k,plain,1.0,1.0,same,339,larger
+SWE-Bench Pro,webclients-08bb0991,mixed (vs plain Opus),tstack-v4k,tstack-v4k,plain,1.0,1.0,same,321,larger
+SWE-Bench Pro,webclients-5f0745dd,mixed (vs plain Opus),tstack-v4k,tstack-v4k,plain,1.0,1.0,same,422,larger
+SWE-Bench Pro,webclients-715dbd4e,mixed (vs plain Opus),tstack-v4k,tstack-v4k,plain,1.0,1.0,same,241,larger
+SWE-Bench Pro,webclients-c5a2089c,mixed (vs plain Opus),tstack-v4k,tstack-v4k,plain,1.0,1.0,same,33,smaller
+SWE-Bench Pro,webclients-e65cc5f3,mixed (vs plain Opus),tstack-v4k,tstack-v4k,plain,1.0,1.0,same,114,smaller
+RoadmapBench,dsl-2.1.0,mixed (vs plain Opus),tstack-v4k,tstack-v4k,plain,0.0,0.0,same,9148,larger
+RoadmapBench,dsl-2.2.0,mixed (vs plain Opus),tstack-v4k,tstack-v4k,plain,1.0,1.0,same,9233,larger
+RoadmapBench,fal-1.3.0,mixed (vs plain Opus),tstack-v4k,tstack-v4k,plain,0.7777777777777778,1.0,broken,2664,smaller
+RoadmapBench,fal-2.0.0,mixed (vs plain Opus),tstack-v4k,tstack-v4k,plain,1.0,1.0,same,3311,smaller
+RoadmapBench,fbr-2.27.0,mixed (vs plain Opus),tstack-v4k,tstack-v4k,plain,1.0,1.0,same,2245,smaller
+RoadmapBench,fbr-2.37.0,mixed (vs plain Opus),tstack-v4k,tstack-v4k,plain,1.0,1.0,same,1776,smaller
+RoadmapBench,fyn-2.1.0,mixed (vs plain Opus),tstack-v4k,tstack-v4k,plain,1.0,1.0,same,140786,larger
+RoadmapBench,glz-3.0.0,mixed (vs plain Opus),tstack-v4k,tstack-v4k,plain,1.0,1.0,same,4378,larger
+RoadmapBench,ktx-0.10.0,mixed (vs plain Opus),tstack-v4k,tstack-v4k,plain,1.0,1.0,same,6089,larger
+RoadmapBench,mko-3.0.0,mixed (vs plain Opus),tstack-v4k,tstack-v4k,plain,0.875,0.875,same,8970,larger
+RoadmapBench,opt-2.0.0,mixed (vs plain Opus),tstack-v4k,tstack-v4k,plain,1.0,1.0,same,5443,larger
+RoadmapBench,plr-1.0.0,mixed (vs plain Opus),tstack-v4k,tstack-v4k,plain,0.0,0.0,same,15412,larger
+RoadmapBench,prm-5.0.0,mixed (vs plain Opus),tstack-v4k,tstack-v4k,plain,1.0,1.0,same,3118,smaller
+RoadmapBench,pyg-1.6.3,mixed (vs plain Opus),tstack-v4k,tstack-v4k,plain,1.0,1.0,same,7705,larger
+RoadmapBench,rat-0.21.0,mixed (vs plain Opus),tstack-v4k,tstack-v4k,plain,1.0,1.0,same,4273,smaller
+RoadmapBench,slt-1.0.0,mixed (vs plain Opus),tstack-v4k,tstack-v4k,plain,1.0,1.0,same,1656,smaller
+RoadmapBench,spc-3.1.0,mixed (vs plain Opus),tstack-v4k,tstack-v4k,plain,1.0,1.0,same,3764,smaller
+RoadmapBench,tpl-3.0.0,mixed (vs plain Opus),tstack-v4k,tstack-v4k,plain,1.0,1.0,same,1060,smaller
+RoadmapBench,vbt-1.1.0,mixed (vs plain Opus),tstack-v4k,tstack-v4k,plain,1.0,1.0,same,3341,smaller
+SWE-Bench Pro,NodeBB-8168c6c4,Haiku 5.5,tstack,tstack-haiku,plain-haiku,1.0,1.0,same,84,smaller
+SWE-Bench Pro,ansible-b748edea,Haiku 5.5,tstack,tstack-haiku,plain-haiku,1.0,1.0,same,269,larger
+SWE-Bench Pro,ansible-c1f2df47,Haiku 5.5,tstack,tstack-haiku,plain-haiku,1.0,1.0,same,553,larger
+SWE-Bench Pro,ansible-d33bedc4,Haiku 5.5,tstack,tstack-haiku,plain-haiku,1.0,1.0,same,285,larger
+SWE-Bench Pro,ansible-d62496fe,Haiku 5.5,tstack,tstack-haiku,plain-haiku,1.0,1.0,same,35,smaller
+SWE-Bench Pro,ansible-de5858f4,Haiku 5.5,tstack,tstack-haiku,plain-haiku,1.0,1.0,same,254,larger
+SWE-Bench Pro,ansible-e9e60012,Haiku 5.5,tstack,tstack-haiku,plain-haiku,1.0,1.0,same,96,smaller
+SWE-Bench Pro,element-web-5dfde12c,Haiku 5.5,tstack,tstack-haiku,plain-haiku,1.0,1.0,same,109,smaller
+SWE-Bench Pro,element-web-66d0b318,Haiku 5.5,tstack,tstack-haiku,plain-haiku,1.0,1.0,same,259,larger
+SWE-Bench Pro,element-web-772df302,Haiku 5.5,tstack,tstack-haiku,plain-haiku,1.0,1.0,same,137,smaller
+SWE-Bench Pro,element-web-ecfd1736,Haiku 5.5,tstack,tstack-haiku,plain-haiku,1.0,0.0,rescued,61,smaller
+SWE-Bench Pro,flipt-2ca5dfb3,Haiku 5.5,tstack,tstack-haiku,plain-haiku,1.0,1.0,same,272,larger
+SWE-Bench Pro,flipt-3d5a345f,Haiku 5.5,tstack,tstack-haiku,plain-haiku,1.0,1.0,same,199,smaller
+SWE-Bench Pro,flipt-524f2773,Haiku 5.5,tstack,tstack-haiku,plain-haiku,1.0,1.0,same,177,smaller
+SWE-Bench Pro,flipt-c188284f,Haiku 5.5,tstack,tstack-haiku,plain-haiku,1.0,1.0,same,346,larger
+SWE-Bench Pro,flipt-cd18e54a,Haiku 5.5,tstack,tstack-haiku,plain-haiku,1.0,1.0,same,239,larger
+SWE-Bench Pro,flipt-e2bd19da,Haiku 5.5,tstack,tstack-haiku,plain-haiku,1.0,1.0,same,212,smaller
+SWE-Bench Pro,navidrome-69e0a266,Haiku 5.5,tstack,tstack-haiku,plain-haiku,1.0,1.0,same,147,smaller
+SWE-Bench Pro,navidrome-874b17b8,Haiku 5.5,tstack,tstack-haiku,plain-haiku,1.0,1.0,same,113,smaller
+SWE-Bench Pro,navidrome-bf2bcb12,Haiku 5.5,tstack,tstack-haiku,plain-haiku,1.0,1.0,same,753,larger
+SWE-Bench Pro,openlibrary-0dc5b20f,Haiku 5.5,tstack,tstack-haiku,plain-haiku,1.0,1.0,same,62,smaller
+SWE-Bench Pro,openlibrary-322d7a46,Haiku 5.5,tstack,tstack-haiku,plain-haiku,1.0,0.0,rescued,483,larger
+SWE-Bench Pro,openlibrary-53d376b1,Haiku 5.5,tstack,tstack-haiku,plain-haiku,1.0,1.0,same,59,smaller
+SWE-Bench Pro,openlibrary-6e889f4a,Haiku 5.5,tstack,tstack-haiku,plain-haiku,0.0,0.0,same,104,smaller
+SWE-Bench Pro,openlibrary-7cbfb812,Haiku 5.5,tstack,tstack-haiku,plain-haiku,0.0,0.0,same,553,larger
+SWE-Bench Pro,openlibrary-a48fd6ba,Haiku 5.5,tstack,tstack-haiku,plain-haiku,1.0,1.0,same,228,larger
+SWE-Bench Pro,openlibrary-b67138b3,Haiku 5.5,tstack,tstack-haiku,plain-haiku,0.0,0.0,same,888,larger
+SWE-Bench Pro,qutebrowser-3e21c821,Haiku 5.5,tstack,tstack-haiku,plain-haiku,1.0,1.0,same,59,smaller
+SWE-Bench Pro,qutebrowser-c09e1439,Haiku 5.5,tstack,tstack-haiku,plain-haiku,1.0,1.0,same,45,smaller
+SWE-Bench Pro,qutebrowser-deeb15d6,Haiku 5.5,tstack,tstack-haiku,plain-haiku,1.0,1.0,same,53,smaller
+SWE-Bench Pro,qutebrowser-e70f5b03,Haiku 5.5,tstack,tstack-haiku,plain-haiku,0.0,1.0,broken,46,smaller
+SWE-Bench Pro,teleport-1316e672,Haiku 5.5,tstack,tstack-haiku,plain-haiku,1.0,1.0,same,544,larger
+SWE-Bench Pro,teleport-2b15263e,Haiku 5.5,tstack,tstack-haiku,plain-haiku,1.0,1.0,same,414,larger
+SWE-Bench Pro,teleport-65438e6e,Haiku 5.5,tstack,tstack-haiku,plain-haiku,1.0,1.0,same,171,smaller
+SWE-Bench Pro,teleport-7744f72c,Haiku 5.5,tstack,tstack-haiku,plain-haiku,1.0,1.0,same,572,larger
+SWE-Bench Pro,teleport-eda668c3,Haiku 5.5,tstack,tstack-haiku,plain-haiku,1.0,1.0,same,187,smaller
+SWE-Bench Pro,teleport-f432a71a,Haiku 5.5,tstack,tstack-haiku,plain-haiku,1.0,1.0,same,167,smaller
+SWE-Bench Pro,tutanota-f373ac38,Haiku 5.5,tstack,tstack-haiku,plain-haiku,1.0,1.0,same,204,smaller
+SWE-Bench Pro,vuls-5af1a227,Haiku 5.5,tstack,tstack-haiku,plain-haiku,1.0,1.0,same,248,larger
+SWE-Bench Pro,vuls-ca3f6b1d,Haiku 5.5,tstack,tstack-haiku,plain-haiku,1.0,1.0,same,242,larger
+SWE-Bench Pro,vuls-e1fab805,Haiku 5.5,tstack,tstack-haiku,plain-haiku,1.0,1.0,same,547,larger
+SWE-Bench Pro,vuls-ef2be3d6,Haiku 5.5,tstack,tstack-haiku,plain-haiku,1.0,1.0,same,339,larger
+SWE-Bench Pro,webclients-08bb0991,Haiku 5.5,tstack,tstack-haiku,plain-haiku,1.0,1.0,same,321,larger
+SWE-Bench Pro,webclients-5f0745dd,Haiku 5.5,tstack,tstack-haiku,plain-haiku,1.0,1.0,same,422,larger
+SWE-Bench Pro,webclients-715dbd4e,Haiku 5.5,tstack,tstack-haiku,plain-haiku,1.0,1.0,same,241,larger
+SWE-Bench Pro,webclients-c5a2089c,Haiku 5.5,tstack,tstack-haiku,plain-haiku,1.0,1.0,same,33,smaller
+SWE-Bench Pro,webclients-e65cc5f3,Haiku 5.5,tstack,tstack-haiku,plain-haiku,0.0,1.0,broken,114,smaller
+RoadmapBench,dsl-2.1.0,Haiku 5.5,tstack,tstack-haiku,plain-haiku,0.0,1.0,broken,9148,larger
+RoadmapBench,dsl-2.2.0,Haiku 5.5,tstack,tstack-haiku,plain-haiku,0.8,0.7,same,9233,larger
+RoadmapBench,fal-1.3.0,Haiku 5.5,tstack,tstack-haiku,plain-haiku,0.4444444444444444,0.6666666666666666,same,2664,smaller
+RoadmapBench,fal-2.0.0,Haiku 5.5,tstack,tstack-haiku,plain-haiku,1.0,1.0,same,3311,smaller
+RoadmapBench,fbr-2.27.0,Haiku 5.5,tstack,tstack-haiku,plain-haiku,1.0,1.0,same,2245,smaller
+RoadmapBench,fbr-2.37.0,Haiku 5.5,tstack,tstack-haiku,plain-haiku,0.25,0.625,same,1776,smaller
+RoadmapBench,fyn-2.1.0,Haiku 5.5,tstack,tstack-haiku,plain-haiku,0.6,0.7,same,140786,larger
+RoadmapBench,glz-3.0.0,Haiku 5.5,tstack,tstack-haiku,plain-haiku,1.0,0.5,rescued,4378,larger
+RoadmapBench,ktx-0.10.0,Haiku 5.5,tstack,tstack-haiku,plain-haiku,1.0,1.0,same,6089,larger
+RoadmapBench,mko-3.0.0,Haiku 5.5,tstack,tstack-haiku,plain-haiku,0.625,0.875,same,8970,larger
+RoadmapBench,opt-2.0.0,Haiku 5.5,tstack,tstack-haiku,plain-haiku,0.75,0.75,same,5443,larger
+RoadmapBench,plr-1.0.0,Haiku 5.5,tstack,tstack-haiku,plain-haiku,0.0,0.0,same,15412,larger
+RoadmapBench,prm-5.0.0,Haiku 5.5,tstack,tstack-haiku,plain-haiku,0.875,0.875,same,3118,smaller
+RoadmapBench,pyg-1.6.3,Haiku 5.5,tstack,tstack-haiku,plain-haiku,1.0,1.0,same,7705,larger
+RoadmapBench,rat-0.21.0,Haiku 5.5,tstack,tstack-haiku,plain-haiku,1.0,1.0,same,4273,smaller
+RoadmapBench,slt-1.0.0,Haiku 5.5,tstack,tstack-haiku,plain-haiku,1.0,1.0,same,1656,smaller
+RoadmapBench,spc-3.1.0,Haiku 5.5,tstack,tstack-haiku,plain-haiku,0.4444444444444444,0.6666666666666666,same,3764,smaller
+RoadmapBench,tpl-3.0.0,Haiku 5.5,tstack,tstack-haiku,plain-haiku,1.0,1.0,same,1060,smaller
+RoadmapBench,vbt-1.1.0,Haiku 5.5,tstack,tstack-haiku,plain-haiku,1.0,1.0,same,3341,smaller
+SWE-Bench Pro,NodeBB-8168c6c4,Haiku 5.5,pstack-cc,pstack-cc-haiku,plain-haiku,1.0,1.0,same,84,smaller
+SWE-Bench Pro,ansible-b748edea,Haiku 5.5,pstack-cc,pstack-cc-haiku,plain-haiku,1.0,1.0,same,269,larger
+SWE-Bench Pro,ansible-c1f2df47,Haiku 5.5,pstack-cc,pstack-cc-haiku,plain-haiku,0.0,1.0,broken,553,larger
+SWE-Bench Pro,ansible-d33bedc4,Haiku 5.5,pstack-cc,pstack-cc-haiku,plain-haiku,1.0,1.0,same,285,larger
+SWE-Bench Pro,ansible-d62496fe,Haiku 5.5,pstack-cc,pstack-cc-haiku,plain-haiku,1.0,1.0,same,35,smaller
+SWE-Bench Pro,ansible-de5858f4,Haiku 5.5,pstack-cc,pstack-cc-haiku,plain-haiku,1.0,1.0,same,254,larger
+SWE-Bench Pro,ansible-e9e60012,Haiku 5.5,pstack-cc,pstack-cc-haiku,plain-haiku,1.0,1.0,same,96,smaller
+SWE-Bench Pro,element-web-5dfde12c,Haiku 5.5,pstack-cc,pstack-cc-haiku,plain-haiku,1.0,1.0,same,109,smaller
+SWE-Bench Pro,element-web-66d0b318,Haiku 5.5,pstack-cc,pstack-cc-haiku,plain-haiku,1.0,1.0,same,259,larger
+SWE-Bench Pro,element-web-772df302,Haiku 5.5,pstack-cc,pstack-cc-haiku,plain-haiku,1.0,1.0,same,137,smaller
+SWE-Bench Pro,flipt-2ca5dfb3,Haiku 5.5,pstack-cc,pstack-cc-haiku,plain-haiku,1.0,1.0,same,272,larger
+SWE-Bench Pro,flipt-3d5a345f,Haiku 5.5,pstack-cc,pstack-cc-haiku,plain-haiku,1.0,1.0,same,199,smaller
+SWE-Bench Pro,flipt-524f2773,Haiku 5.5,pstack-cc,pstack-cc-haiku,plain-haiku,1.0,1.0,same,177,smaller
+SWE-Bench Pro,flipt-c188284f,Haiku 5.5,pstack-cc,pstack-cc-haiku,plain-haiku,1.0,1.0,same,346,larger
+SWE-Bench Pro,flipt-cd18e54a,Haiku 5.5,pstack-cc,pstack-cc-haiku,plain-haiku,0.0,1.0,broken,239,larger
+SWE-Bench Pro,flipt-e2bd19da,Haiku 5.5,pstack-cc,pstack-cc-haiku,plain-haiku,1.0,1.0,same,212,smaller
+SWE-Bench Pro,navidrome-69e0a266,Haiku 5.5,pstack-cc,pstack-cc-haiku,plain-haiku,1.0,1.0,same,147,smaller
+SWE-Bench Pro,navidrome-bf2bcb12,Haiku 5.5,pstack-cc,pstack-cc-haiku,plain-haiku,1.0,1.0,same,753,larger
+SWE-Bench Pro,openlibrary-0dc5b20f,Haiku 5.5,pstack-cc,pstack-cc-haiku,plain-haiku,1.0,1.0,same,62,smaller
+SWE-Bench Pro,openlibrary-322d7a46,Haiku 5.5,pstack-cc,pstack-cc-haiku,plain-haiku,0.0,0.0,same,483,larger
+SWE-Bench Pro,openlibrary-53d376b1,Haiku 5.5,pstack-cc,pstack-cc-haiku,plain-haiku,1.0,1.0,same,59,smaller
+SWE-Bench Pro,openlibrary-6e889f4a,Haiku 5.5,pstack-cc,pstack-cc-haiku,plain-haiku,0.0,0.0,same,104,smaller
+SWE-Bench Pro,openlibrary-7cbfb812,Haiku 5.5,pstack-cc,pstack-cc-haiku,plain-haiku,0.0,0.0,same,553,larger
+SWE-Bench Pro,openlibrary-a48fd6ba,Haiku 5.5,pstack-cc,pstack-cc-haiku,plain-haiku,1.0,1.0,same,228,larger
+SWE-Bench Pro,openlibrary-b67138b3,Haiku 5.5,pstack-cc,pstack-cc-haiku,plain-haiku,0.0,0.0,same,888,larger
+SWE-Bench Pro,qutebrowser-3e21c821,Haiku 5.5,pstack-cc,pstack-cc-haiku,plain-haiku,1.0,1.0,same,59,smaller
+SWE-Bench Pro,qutebrowser-c09e1439,Haiku 5.5,pstack-cc,pstack-cc-haiku,plain-haiku,1.0,1.0,same,45,smaller
+SWE-Bench Pro,qutebrowser-deeb15d6,Haiku 5.5,pstack-cc,pstack-cc-haiku,plain-haiku,1.0,1.0,same,53,smaller
+SWE-Bench Pro,qutebrowser-e70f5b03,Haiku 5.5,pstack-cc,pstack-cc-haiku,plain-haiku,1.0,1.0,same,46,smaller
+SWE-Bench Pro,teleport-1316e672,Haiku 5.5,pstack-cc,pstack-cc-haiku,plain-haiku,1.0,1.0,same,544,larger
+SWE-Bench Pro,teleport-2b15263e,Haiku 5.5,pstack-cc,pstack-cc-haiku,plain-haiku,1.0,1.0,same,414,larger
+SWE-Bench Pro,teleport-65438e6e,Haiku 5.5,pstack-cc,pstack-cc-haiku,plain-haiku,1.0,1.0,same,171,smaller
+SWE-Bench Pro,teleport-7744f72c,Haiku 5.5,pstack-cc,pstack-cc-haiku,plain-haiku,1.0,1.0,same,572,larger
+SWE-Bench Pro,teleport-eda668c3,Haiku 5.5,pstack-cc,pstack-cc-haiku,plain-haiku,1.0,1.0,same,187,smaller
+SWE-Bench Pro,teleport-f432a71a,Haiku 5.5,pstack-cc,pstack-cc-haiku,plain-haiku,1.0,1.0,same,167,smaller
+SWE-Bench Pro,tutanota-f373ac38,Haiku 5.5,pstack-cc,pstack-cc-haiku,plain-haiku,1.0,1.0,same,204,smaller
+SWE-Bench Pro,vuls-5af1a227,Haiku 5.5,pstack-cc,pstack-cc-haiku,plain-haiku,1.0,1.0,same,248,larger
+SWE-Bench Pro,vuls-ca3f6b1d,Haiku 5.5,pstack-cc,pstack-cc-haiku,plain-haiku,1.0,1.0,same,242,larger
+SWE-Bench Pro,vuls-e1fab805,Haiku 5.5,pstack-cc,pstack-cc-haiku,plain-haiku,1.0,1.0,same,547,larger
+SWE-Bench Pro,vuls-ef2be3d6,Haiku 5.5,pstack-cc,pstack-cc-haiku,plain-haiku,1.0,1.0,same,339,larger
+SWE-Bench Pro,webclients-08bb0991,Haiku 5.5,pstack-cc,pstack-cc-haiku,plain-haiku,1.0,1.0,same,321,larger
+SWE-Bench Pro,webclients-5f0745dd,Haiku 5.5,pstack-cc,pstack-cc-haiku,plain-haiku,1.0,1.0,same,422,larger
+SWE-Bench Pro,webclients-715dbd4e,Haiku 5.5,pstack-cc,pstack-cc-haiku,plain-haiku,1.0,1.0,same,241,larger
+SWE-Bench Pro,webclients-c5a2089c,Haiku 5.5,pstack-cc,pstack-cc-haiku,plain-haiku,1.0,1.0,same,33,smaller
+SWE-Bench Pro,webclients-e65cc5f3,Haiku 5.5,pstack-cc,pstack-cc-haiku,plain-haiku,1.0,1.0,same,114,smaller
+RoadmapBench,dsl-2.1.0,Haiku 5.5,pstack-cc,pstack-cc-haiku,plain-haiku,0.0,1.0,broken,9148,larger
+RoadmapBench,dsl-2.2.0,Haiku 5.5,pstack-cc,pstack-cc-haiku,plain-haiku,0.7,0.7,same,9233,larger
+RoadmapBench,fal-1.3.0,Haiku 5.5,pstack-cc,pstack-cc-haiku,plain-haiku,0.6666666666666666,0.6666666666666666,same,2664,smaller
+RoadmapBench,fal-2.0.0,Haiku 5.5,pstack-cc,pstack-cc-haiku,plain-haiku,1.0,1.0,same,3311,smaller
+RoadmapBench,fbr-2.27.0,Haiku 5.5,pstack-cc,pstack-cc-haiku,plain-haiku,1.0,1.0,same,2245,smaller
+RoadmapBench,fbr-2.37.0,Haiku 5.5,pstack-cc,pstack-cc-haiku,plain-haiku,0.625,0.625,same,1776,smaller
+RoadmapBench,fyn-2.1.0,Haiku 5.5,pstack-cc,pstack-cc-haiku,plain-haiku,0.7,0.7,same,140786,larger
+RoadmapBench,glz-3.0.0,Haiku 5.5,pstack-cc,pstack-cc-haiku,plain-haiku,0.5,0.5,same,4378,larger
+RoadmapBench,ktx-0.10.0,Haiku 5.5,pstack-cc,pstack-cc-haiku,plain-haiku,0.7272727272727273,1.0,broken,6089,larger
+RoadmapBench,mko-3.0.0,Haiku 5.5,pstack-cc,pstack-cc-haiku,plain-haiku,0.625,0.875,same,8970,larger
+RoadmapBench,opt-2.0.0,Haiku 5.5,pstack-cc,pstack-cc-haiku,plain-haiku,0.375,0.75,same,5443,larger
+RoadmapBench,plr-1.0.0,Haiku 5.5,pstack-cc,pstack-cc-haiku,plain-haiku,0.0,0.0,same,15412,larger
+RoadmapBench,prm-5.0.0,Haiku 5.5,pstack-cc,pstack-cc-haiku,plain-haiku,1.0,0.875,rescued,3118,smaller
+RoadmapBench,pyg-1.6.3,Haiku 5.5,pstack-cc,pstack-cc-haiku,plain-haiku,1.0,1.0,same,7705,larger
+RoadmapBench,rat-0.21.0,Haiku 5.5,pstack-cc,pstack-cc-haiku,plain-haiku,1.0,1.0,same,4273,smaller
+RoadmapBench,slt-1.0.0,Haiku 5.5,pstack-cc,pstack-cc-haiku,plain-haiku,1.0,1.0,same,1656,smaller
+RoadmapBench,spc-3.1.0,Haiku 5.5,pstack-cc,pstack-cc-haiku,plain-haiku,0.6666666666666666,0.6666666666666666,same,3764,smaller
+RoadmapBench,tpl-3.0.0,Haiku 5.5,pstack-cc,pstack-cc-haiku,plain-haiku,1.0,1.0,same,1060,smaller
+RoadmapBench,vbt-1.1.0,Haiku 5.5,pstack-cc,pstack-cc-haiku,plain-haiku,1.0,1.0,same,3341,smaller
+SWE-Bench Pro,ansible-d62496fe,Haiku 5.5,pstack-cursor-tree,pstack-haiku,plain-haiku,1.0,1.0,same,35,smaller
+SWE-Bench Pro,ansible-e9e60012,Haiku 5.5,pstack-cursor-tree,pstack-haiku,plain-haiku,1.0,1.0,same,96,smaller
+SWE-Bench Pro,element-web-772df302,Haiku 5.5,pstack-cursor-tree,pstack-haiku,plain-haiku,1.0,1.0,same,137,smaller
+SWE-Bench Pro,element-web-ecfd1736,Haiku 5.5,pstack-cursor-tree,pstack-haiku,plain-haiku,0.0,0.0,same,61,smaller
+SWE-Bench Pro,flipt-524f2773,Haiku 5.5,pstack-cursor-tree,pstack-haiku,plain-haiku,1.0,1.0,same,177,smaller
+SWE-Bench Pro,flipt-e2bd19da,Haiku 5.5,pstack-cursor-tree,pstack-haiku,plain-haiku,1.0,1.0,same,212,smaller
+SWE-Bench Pro,navidrome-69e0a266,Haiku 5.5,pstack-cursor-tree,pstack-haiku,plain-haiku,1.0,1.0,same,147,smaller
+SWE-Bench Pro,teleport-65438e6e,Haiku 5.5,pstack-cursor-tree,pstack-haiku,plain-haiku,1.0,1.0,same,171,smaller
+SWE-Bench Pro,vuls-5af1a227,Haiku 5.5,pstack-cursor-tree,pstack-haiku,plain-haiku,1.0,1.0,same,248,larger
+SWE-Bench Pro,NodeBB-8168c6c4,Haiku 5.5,gstack,gstack-haiku,plain-haiku,1.0,1.0,same,84,smaller
+SWE-Bench Pro,ansible-b748edea,Haiku 5.5,gstack,gstack-haiku,plain-haiku,1.0,1.0,same,269,larger
+SWE-Bench Pro,ansible-c1f2df47,Haiku 5.5,gstack,gstack-haiku,plain-haiku,0.0,1.0,broken,553,larger
+SWE-Bench Pro,ansible-d33bedc4,Haiku 5.5,gstack,gstack-haiku,plain-haiku,1.0,1.0,same,285,larger
+SWE-Bench Pro,ansible-d62496fe,Haiku 5.5,gstack,gstack-haiku,plain-haiku,1.0,1.0,same,35,smaller
+SWE-Bench Pro,ansible-de5858f4,Haiku 5.5,gstack,gstack-haiku,plain-haiku,1.0,1.0,same,254,larger
+SWE-Bench Pro,ansible-e9e60012,Haiku 5.5,gstack,gstack-haiku,plain-haiku,1.0,1.0,same,96,smaller
+SWE-Bench Pro,element-web-5dfde12c,Haiku 5.5,gstack,gstack-haiku,plain-haiku,1.0,1.0,same,109,smaller
+SWE-Bench Pro,element-web-66d0b318,Haiku 5.5,gstack,gstack-haiku,plain-haiku,1.0,1.0,same,259,larger
+SWE-Bench Pro,element-web-772df302,Haiku 5.5,gstack,gstack-haiku,plain-haiku,1.0,1.0,same,137,smaller
+SWE-Bench Pro,element-web-ecfd1736,Haiku 5.5,gstack,gstack-haiku,plain-haiku,1.0,0.0,rescued,61,smaller
+SWE-Bench Pro,flipt-2ca5dfb3,Haiku 5.5,gstack,gstack-haiku,plain-haiku,0.0,1.0,broken,272,larger
+SWE-Bench Pro,flipt-3d5a345f,Haiku 5.5,gstack,gstack-haiku,plain-haiku,1.0,1.0,same,199,smaller
+SWE-Bench Pro,flipt-524f2773,Haiku 5.5,gstack,gstack-haiku,plain-haiku,1.0,1.0,same,177,smaller
+SWE-Bench Pro,flipt-c188284f,Haiku 5.5,gstack,gstack-haiku,plain-haiku,1.0,1.0,same,346,larger
+SWE-Bench Pro,flipt-cd18e54a,Haiku 5.5,gstack,gstack-haiku,plain-haiku,0.0,1.0,broken,239,larger
+SWE-Bench Pro,flipt-e2bd19da,Haiku 5.5,gstack,gstack-haiku,plain-haiku,1.0,1.0,same,212,smaller
+SWE-Bench Pro,navidrome-69e0a266,Haiku 5.5,gstack,gstack-haiku,plain-haiku,1.0,1.0,same,147,smaller
+SWE-Bench Pro,navidrome-874b17b8,Haiku 5.5,gstack,gstack-haiku,plain-haiku,1.0,1.0,same,113,smaller
+SWE-Bench Pro,navidrome-bf2bcb12,Haiku 5.5,gstack,gstack-haiku,plain-haiku,1.0,1.0,same,753,larger
+SWE-Bench Pro,openlibrary-0dc5b20f,Haiku 5.5,gstack,gstack-haiku,plain-haiku,1.0,1.0,same,62,smaller
+SWE-Bench Pro,openlibrary-322d7a46,Haiku 5.5,gstack,gstack-haiku,plain-haiku,0.0,0.0,same,483,larger
+SWE-Bench Pro,openlibrary-53d376b1,Haiku 5.5,gstack,gstack-haiku,plain-haiku,1.0,1.0,same,59,smaller
+SWE-Bench Pro,openlibrary-6e889f4a,Haiku 5.5,gstack,gstack-haiku,plain-haiku,0.0,0.0,same,104,smaller
+SWE-Bench Pro,openlibrary-7cbfb812,Haiku 5.5,gstack,gstack-haiku,plain-haiku,0.0,0.0,same,553,larger
+SWE-Bench Pro,openlibrary-a48fd6ba,Haiku 5.5,gstack,gstack-haiku,plain-haiku,1.0,1.0,same,228,larger
+SWE-Bench Pro,openlibrary-b67138b3,Haiku 5.5,gstack,gstack-haiku,plain-haiku,1.0,0.0,rescued,888,larger
+SWE-Bench Pro,qutebrowser-3e21c821,Haiku 5.5,gstack,gstack-haiku,plain-haiku,1.0,1.0,same,59,smaller
+SWE-Bench Pro,qutebrowser-c09e1439,Haiku 5.5,gstack,gstack-haiku,plain-haiku,1.0,1.0,same,45,smaller
+SWE-Bench Pro,qutebrowser-deeb15d6,Haiku 5.5,gstack,gstack-haiku,plain-haiku,1.0,1.0,same,53,smaller
+SWE-Bench Pro,qutebrowser-e70f5b03,Haiku 5.5,gstack,gstack-haiku,plain-haiku,1.0,1.0,same,46,smaller
+SWE-Bench Pro,teleport-1316e672,Haiku 5.5,gstack,gstack-haiku,plain-haiku,1.0,1.0,same,544,larger
+SWE-Bench Pro,teleport-2b15263e,Haiku 5.5,gstack,gstack-haiku,plain-haiku,1.0,1.0,same,414,larger
+SWE-Bench Pro,teleport-65438e6e,Haiku 5.5,gstack,gstack-haiku,plain-haiku,1.0,1.0,same,171,smaller
+SWE-Bench Pro,teleport-7744f72c,Haiku 5.5,gstack,gstack-haiku,plain-haiku,1.0,1.0,same,572,larger
+SWE-Bench Pro,teleport-eda668c3,Haiku 5.5,gstack,gstack-haiku,plain-haiku,1.0,1.0,same,187,smaller
+SWE-Bench Pro,teleport-f432a71a,Haiku 5.5,gstack,gstack-haiku,plain-haiku,1.0,1.0,same,167,smaller
+SWE-Bench Pro,tutanota-f373ac38,Haiku 5.5,gstack,gstack-haiku,plain-haiku,1.0,1.0,same,204,smaller
+SWE-Bench Pro,vuls-5af1a227,Haiku 5.5,gstack,gstack-haiku,plain-haiku,1.0,1.0,same,248,larger
+SWE-Bench Pro,vuls-ca3f6b1d,Haiku 5.5,gstack,gstack-haiku,plain-haiku,1.0,1.0,same,242,larger
+SWE-Bench Pro,vuls-e1fab805,Haiku 5.5,gstack,gstack-haiku,plain-haiku,1.0,1.0,same,547,larger
+SWE-Bench Pro,vuls-ef2be3d6,Haiku 5.5,gstack,gstack-haiku,plain-haiku,1.0,1.0,same,339,larger
+SWE-Bench Pro,webclients-08bb0991,Haiku 5.5,gstack,gstack-haiku,plain-haiku,1.0,1.0,same,321,larger
+SWE-Bench Pro,webclients-5f0745dd,Haiku 5.5,gstack,gstack-haiku,plain-haiku,1.0,1.0,same,422,larger
+SWE-Bench Pro,webclients-715dbd4e,Haiku 5.5,gstack,gstack-haiku,plain-haiku,1.0,1.0,same,241,larger
+SWE-Bench Pro,webclients-c5a2089c,Haiku 5.5,gstack,gstack-haiku,plain-haiku,1.0,1.0,same,33,smaller
+SWE-Bench Pro,webclients-e65cc5f3,Haiku 5.5,gstack,gstack-haiku,plain-haiku,1.0,1.0,same,114,smaller
+RoadmapBench,dsl-2.1.0,Haiku 5.5,gstack,gstack-haiku,plain-haiku,0.0,1.0,broken,9148,larger
+RoadmapBench,dsl-2.2.0,Haiku 5.5,gstack,gstack-haiku,plain-haiku,1.0,0.7,rescued,9233,larger
+RoadmapBench,fal-1.3.0,Haiku 5.5,gstack,gstack-haiku,plain-haiku,0.1111111111111111,0.6666666666666666,same,2664,smaller
+RoadmapBench,fal-2.0.0,Haiku 5.5,gstack,gstack-haiku,plain-haiku,0.5714285714285714,1.0,broken,3311,smaller
+RoadmapBench,fbr-2.27.0,Haiku 5.5,gstack,gstack-haiku,plain-haiku,0.0,1.0,broken,2245,smaller
+RoadmapBench,fbr-2.37.0,Haiku 5.5,gstack,gstack-haiku,plain-haiku,0.0,0.625,same,1776,smaller
+RoadmapBench,fyn-2.1.0,Haiku 5.5,gstack,gstack-haiku,plain-haiku,0.0,0.7,same,140786,larger
+RoadmapBench,glz-3.0.0,Haiku 5.5,gstack,gstack-haiku,plain-haiku,0.5,0.5,same,4378,larger
+RoadmapBench,ktx-0.10.0,Haiku 5.5,gstack,gstack-haiku,plain-haiku,1.0,1.0,same,6089,larger
+RoadmapBench,mko-3.0.0,Haiku 5.5,gstack,gstack-haiku,plain-haiku,0.375,0.875,same,8970,larger
+RoadmapBench,opt-2.0.0,Haiku 5.5,gstack,gstack-haiku,plain-haiku,0.5,0.75,same,5443,larger
+RoadmapBench,plr-1.0.0,Haiku 5.5,gstack,gstack-haiku,plain-haiku,0.0,0.0,same,15412,larger
+RoadmapBench,prm-5.0.0,Haiku 5.5,gstack,gstack-haiku,plain-haiku,0.375,0.875,same,3118,smaller
+RoadmapBench,pyg-1.6.3,Haiku 5.5,gstack,gstack-haiku,plain-haiku,0.6667,1.0,broken,7705,larger
+RoadmapBench,rat-0.21.0,Haiku 5.5,gstack,gstack-haiku,plain-haiku,0.5454545454545454,1.0,broken,4273,smaller
+RoadmapBench,slt-1.0.0,Haiku 5.5,gstack,gstack-haiku,plain-haiku,1.0,1.0,same,1656,smaller
+RoadmapBench,spc-3.1.0,Haiku 5.5,gstack,gstack-haiku,plain-haiku,0.0,0.6666666666666666,same,3764,smaller
+RoadmapBench,tpl-3.0.0,Haiku 5.5,gstack,gstack-haiku,plain-haiku,1.0,1.0,same,1060,smaller
+RoadmapBench,vbt-1.1.0,Haiku 5.5,gstack,gstack-haiku,plain-haiku,0.75,1.0,broken,3341,smaller
+SWE-Bench Pro,NodeBB-8168c6c4,Sonnet 5.6,tstack,tstack-sonnet,plain-sonnet,1.0,1.0,same,84,smaller
+SWE-Bench Pro,ansible-b748edea,Sonnet 5.6,tstack,tstack-sonnet,plain-sonnet,1.0,1.0,same,269,larger
+SWE-Bench Pro,ansible-c1f2df47,Sonnet 5.6,tstack,tstack-sonnet,plain-sonnet,1.0,1.0,same,553,larger
+SWE-Bench Pro,ansible-d33bedc4,Sonnet 5.6,tstack,tstack-sonnet,plain-sonnet,1.0,1.0,same,285,larger
+SWE-Bench Pro,ansible-d62496fe,Sonnet 5.6,tstack,tstack-sonnet,plain-sonnet,1.0,1.0,same,35,smaller
+SWE-Bench Pro,ansible-de5858f4,Sonnet 5.6,tstack,tstack-sonnet,plain-sonnet,1.0,1.0,same,254,larger
+SWE-Bench Pro,ansible-e9e60012,Sonnet 5.6,tstack,tstack-sonnet,plain-sonnet,1.0,1.0,same,96,smaller
+SWE-Bench Pro,element-web-5dfde12c,Sonnet 5.6,tstack,tstack-sonnet,plain-sonnet,1.0,1.0,same,109,smaller
+SWE-Bench Pro,element-web-66d0b318,Sonnet 5.6,tstack,tstack-sonnet,plain-sonnet,1.0,1.0,same,259,larger
+SWE-Bench Pro,element-web-772df302,Sonnet 5.6,tstack,tstack-sonnet,plain-sonnet,1.0,1.0,same,137,smaller
+SWE-Bench Pro,element-web-ecfd1736,Sonnet 5.6,tstack,tstack-sonnet,plain-sonnet,1.0,1.0,same,61,smaller
+SWE-Bench Pro,flipt-2ca5dfb3,Sonnet 5.6,tstack,tstack-sonnet,plain-sonnet,1.0,1.0,same,272,larger
+SWE-Bench Pro,flipt-3d5a345f,Sonnet 5.6,tstack,tstack-sonnet,plain-sonnet,1.0,1.0,same,199,smaller
+SWE-Bench Pro,flipt-524f2773,Sonnet 5.6,tstack,tstack-sonnet,plain-sonnet,1.0,1.0,same,177,smaller
+SWE-Bench Pro,flipt-c188284f,Sonnet 5.6,tstack,tstack-sonnet,plain-sonnet,1.0,1.0,same,346,larger
+SWE-Bench Pro,flipt-cd18e54a,Sonnet 5.6,tstack,tstack-sonnet,plain-sonnet,1.0,1.0,same,239,larger
+SWE-Bench Pro,flipt-e2bd19da,Sonnet 5.6,tstack,tstack-sonnet,plain-sonnet,1.0,1.0,same,212,smaller
+SWE-Bench Pro,navidrome-69e0a266,Sonnet 5.6,tstack,tstack-sonnet,plain-sonnet,1.0,1.0,same,147,smaller
+SWE-Bench Pro,navidrome-874b17b8,Sonnet 5.6,tstack,tstack-sonnet,plain-sonnet,1.0,1.0,same,113,smaller
+SWE-Bench Pro,navidrome-bf2bcb12,Sonnet 5.6,tstack,tstack-sonnet,plain-sonnet,1.0,1.0,same,753,larger
+SWE-Bench Pro,openlibrary-0dc5b20f,Sonnet 5.6,tstack,tstack-sonnet,plain-sonnet,1.0,1.0,same,62,smaller
+SWE-Bench Pro,openlibrary-322d7a46,Sonnet 5.6,tstack,tstack-sonnet,plain-sonnet,0.0,1.0,broken,483,larger
+SWE-Bench Pro,openlibrary-53d376b1,Sonnet 5.6,tstack,tstack-sonnet,plain-sonnet,1.0,1.0,same,59,smaller
+SWE-Bench Pro,openlibrary-6e889f4a,Sonnet 5.6,tstack,tstack-sonnet,plain-sonnet,1.0,1.0,same,104,smaller
+SWE-Bench Pro,openlibrary-7cbfb812,Sonnet 5.6,tstack,tstack-sonnet,plain-sonnet,0.0,0.0,same,553,larger
+SWE-Bench Pro,openlibrary-a48fd6ba,Sonnet 5.6,tstack,tstack-sonnet,plain-sonnet,1.0,1.0,same,228,larger
+SWE-Bench Pro,openlibrary-b67138b3,Sonnet 5.6,tstack,tstack-sonnet,plain-sonnet,1.0,1.0,same,888,larger
+SWE-Bench Pro,qutebrowser-3e21c821,Sonnet 5.6,tstack,tstack-sonnet,plain-sonnet,1.0,1.0,same,59,smaller
+SWE-Bench Pro,qutebrowser-c09e1439,Sonnet 5.6,tstack,tstack-sonnet,plain-sonnet,1.0,1.0,same,45,smaller
+SWE-Bench Pro,qutebrowser-deeb15d6,Sonnet 5.6,tstack,tstack-sonnet,plain-sonnet,1.0,1.0,same,53,smaller
+SWE-Bench Pro,qutebrowser-e70f5b03,Sonnet 5.6,tstack,tstack-sonnet,plain-sonnet,1.0,1.0,same,46,smaller
+SWE-Bench Pro,teleport-1316e672,Sonnet 5.6,tstack,tstack-sonnet,plain-sonnet,1.0,1.0,same,544,larger
+SWE-Bench Pro,teleport-2b15263e,Sonnet 5.6,tstack,tstack-sonnet,plain-sonnet,1.0,1.0,same,414,larger
+SWE-Bench Pro,teleport-65438e6e,Sonnet 5.6,tstack,tstack-sonnet,plain-sonnet,1.0,1.0,same,171,smaller
+SWE-Bench Pro,teleport-7744f72c,Sonnet 5.6,tstack,tstack-sonnet,plain-sonnet,1.0,1.0,same,572,larger
+SWE-Bench Pro,teleport-eda668c3,Sonnet 5.6,tstack,tstack-sonnet,plain-sonnet,1.0,1.0,same,187,smaller
+SWE-Bench Pro,teleport-f432a71a,Sonnet 5.6,tstack,tstack-sonnet,plain-sonnet,1.0,1.0,same,167,smaller
+SWE-Bench Pro,tutanota-f373ac38,Sonnet 5.6,tstack,tstack-sonnet,plain-sonnet,1.0,1.0,same,204,smaller
+SWE-Bench Pro,vuls-5af1a227,Sonnet 5.6,tstack,tstack-sonnet,plain-sonnet,1.0,1.0,same,248,larger
+SWE-Bench Pro,vuls-ca3f6b1d,Sonnet 5.6,tstack,tstack-sonnet,plain-sonnet,1.0,1.0,same,242,larger
+SWE-Bench Pro,vuls-e1fab805,Sonnet 5.6,tstack,tstack-sonnet,plain-sonnet,1.0,1.0,same,547,larger
+SWE-Bench Pro,vuls-ef2be3d6,Sonnet 5.6,tstack,tstack-sonnet,plain-sonnet,1.0,1.0,same,339,larger
+SWE-Bench Pro,webclients-08bb0991,Sonnet 5.6,tstack,tstack-sonnet,plain-sonnet,1.0,1.0,same,321,larger
+SWE-Bench Pro,webclients-5f0745dd,Sonnet 5.6,tstack,tstack-sonnet,plain-sonnet,1.0,1.0,same,422,larger
+SWE-Bench Pro,webclients-715dbd4e,Sonnet 5.6,tstack,tstack-sonnet,plain-sonnet,1.0,1.0,same,241,larger
+SWE-Bench Pro,webclients-c5a2089c,Sonnet 5.6,tstack,tstack-sonnet,plain-sonnet,1.0,1.0,same,33,smaller
+SWE-Bench Pro,webclients-e65cc5f3,Sonnet 5.6,tstack,tstack-sonnet,plain-sonnet,1.0,1.0,same,114,smaller
+RoadmapBench,dsl-2.1.0,Sonnet 5.6,tstack,tstack-sonnet,plain-sonnet,0.0,1.0,broken,9148,larger
+RoadmapBench,dsl-2.2.0,Sonnet 5.6,tstack,tstack-sonnet,plain-sonnet,1.0,1.0,same,9233,larger
+RoadmapBench,fal-1.3.0,Sonnet 5.6,tstack,tstack-sonnet,plain-sonnet,1.0,0.7777777777777778,rescued,2664,smaller
+RoadmapBench,fal-2.0.0,Sonnet 5.6,tstack,tstack-sonnet,plain-sonnet,1.0,1.0,same,3311,smaller
+RoadmapBench,fbr-2.27.0,Sonnet 5.6,tstack,tstack-sonnet,plain-sonnet,1.0,1.0,same,2245,smaller
+RoadmapBench,fbr-2.37.0,Sonnet 5.6,tstack,tstack-sonnet,plain-sonnet,1.0,0.625,rescued,1776,smaller
+RoadmapBench,fyn-2.1.0,Sonnet 5.6,tstack,tstack-sonnet,plain-sonnet,0.7,0.7,same,140786,larger
+RoadmapBench,glz-3.0.0,Sonnet 5.6,tstack,tstack-sonnet,plain-sonnet,1.0,1.0,same,4378,larger
+RoadmapBench,ktx-0.10.0,Sonnet 5.6,tstack,tstack-sonnet,plain-sonnet,1.0,1.0,same,6089,larger
+RoadmapBench,mko-3.0.0,Sonnet 5.6,tstack,tstack-sonnet,plain-sonnet,0.625,0.875,same,8970,larger
+RoadmapBench,opt-2.0.0,Sonnet 5.6,tstack,tstack-sonnet,plain-sonnet,1.0,1.0,same,5443,larger
+RoadmapBench,plr-1.0.0,Sonnet 5.6,tstack,tstack-sonnet,plain-sonnet,0.0,0.0,same,15412,larger
+RoadmapBench,prm-5.0.0,Sonnet 5.6,tstack,tstack-sonnet,plain-sonnet,1.0,1.0,same,3118,smaller
+RoadmapBench,pyg-1.6.3,Sonnet 5.6,tstack,tstack-sonnet,plain-sonnet,1.0,1.0,same,7705,larger
+RoadmapBench,rat-0.21.0,Sonnet 5.6,tstack,tstack-sonnet,plain-sonnet,1.0,1.0,same,4273,smaller
+RoadmapBench,slt-1.0.0,Sonnet 5.6,tstack,tstack-sonnet,plain-sonnet,1.0,1.0,same,1656,smaller
+RoadmapBench,spc-3.1.0,Sonnet 5.6,tstack,tstack-sonnet,plain-sonnet,1.0,1.0,same,3764,smaller
+RoadmapBench,tpl-3.0.0,Sonnet 5.6,tstack,tstack-sonnet,plain-sonnet,1.0,1.0,same,1060,smaller
+RoadmapBench,vbt-1.1.0,Sonnet 5.6,tstack,tstack-sonnet,plain-sonnet,1.0,1.0,same,3341,smaller
+SWE-Bench Pro,NodeBB-8168c6c4,Sonnet 5.6,pstack-cc,pstack-cc-sonnet,plain-sonnet,1.0,1.0,same,84,smaller
+SWE-Bench Pro,ansible-b748edea,Sonnet 5.6,pstack-cc,pstack-cc-sonnet,plain-sonnet,1.0,1.0,same,269,larger
+SWE-Bench Pro,ansible-c1f2df47,Sonnet 5.6,pstack-cc,pstack-cc-sonnet,plain-sonnet,1.0,1.0,same,553,larger
+SWE-Bench Pro,ansible-d33bedc4,Sonnet 5.6,pstack-cc,pstack-cc-sonnet,plain-sonnet,1.0,1.0,same,285,larger
+SWE-Bench Pro,ansible-d62496fe,Sonnet 5.6,pstack-cc,pstack-cc-sonnet,plain-sonnet,1.0,1.0,same,35,smaller
+SWE-Bench Pro,ansible-de5858f4,Sonnet 5.6,pstack-cc,pstack-cc-sonnet,plain-sonnet,1.0,1.0,same,254,larger
+SWE-Bench Pro,ansible-e9e60012,Sonnet 5.6,pstack-cc,pstack-cc-sonnet,plain-sonnet,1.0,1.0,same,96,smaller
+SWE-Bench Pro,element-web-5dfde12c,Sonnet 5.6,pstack-cc,pstack-cc-sonnet,plain-sonnet,1.0,1.0,same,109,smaller
+SWE-Bench Pro,element-web-66d0b318,Sonnet 5.6,pstack-cc,pstack-cc-sonnet,plain-sonnet,1.0,1.0,same,259,larger
+SWE-Bench Pro,element-web-772df302,Sonnet 5.6,pstack-cc,pstack-cc-sonnet,plain-sonnet,1.0,1.0,same,137,smaller
+SWE-Bench Pro,element-web-ecfd1736,Sonnet 5.6,pstack-cc,pstack-cc-sonnet,plain-sonnet,1.0,1.0,same,61,smaller
+SWE-Bench Pro,flipt-2ca5dfb3,Sonnet 5.6,pstack-cc,pstack-cc-sonnet,plain-sonnet,1.0,1.0,same,272,larger
+SWE-Bench Pro,flipt-3d5a345f,Sonnet 5.6,pstack-cc,pstack-cc-sonnet,plain-sonnet,1.0,1.0,same,199,smaller
+SWE-Bench Pro,flipt-524f2773,Sonnet 5.6,pstack-cc,pstack-cc-sonnet,plain-sonnet,0.0,1.0,broken,177,smaller
+SWE-Bench Pro,flipt-c188284f,Sonnet 5.6,pstack-cc,pstack-cc-sonnet,plain-sonnet,1.0,1.0,same,346,larger
+SWE-Bench Pro,flipt-cd18e54a,Sonnet 5.6,pstack-cc,pstack-cc-sonnet,plain-sonnet,1.0,1.0,same,239,larger
+SWE-Bench Pro,flipt-e2bd19da,Sonnet 5.6,pstack-cc,pstack-cc-sonnet,plain-sonnet,1.0,1.0,same,212,smaller
+SWE-Bench Pro,navidrome-69e0a266,Sonnet 5.6,pstack-cc,pstack-cc-sonnet,plain-sonnet,0.0,1.0,broken,147,smaller
+SWE-Bench Pro,navidrome-874b17b8,Sonnet 5.6,pstack-cc,pstack-cc-sonnet,plain-sonnet,1.0,1.0,same,113,smaller
+SWE-Bench Pro,navidrome-bf2bcb12,Sonnet 5.6,pstack-cc,pstack-cc-sonnet,plain-sonnet,1.0,1.0,same,753,larger
+SWE-Bench Pro,openlibrary-0dc5b20f,Sonnet 5.6,pstack-cc,pstack-cc-sonnet,plain-sonnet,1.0,1.0,same,62,smaller
+SWE-Bench Pro,openlibrary-322d7a46,Sonnet 5.6,pstack-cc,pstack-cc-sonnet,plain-sonnet,0.0,1.0,broken,483,larger
+SWE-Bench Pro,openlibrary-53d376b1,Sonnet 5.6,pstack-cc,pstack-cc-sonnet,plain-sonnet,1.0,1.0,same,59,smaller
+SWE-Bench Pro,openlibrary-6e889f4a,Sonnet 5.6,pstack-cc,pstack-cc-sonnet,plain-sonnet,1.0,1.0,same,104,smaller
+SWE-Bench Pro,openlibrary-7cbfb812,Sonnet 5.6,pstack-cc,pstack-cc-sonnet,plain-sonnet,0.0,0.0,same,553,larger
+SWE-Bench Pro,openlibrary-a48fd6ba,Sonnet 5.6,pstack-cc,pstack-cc-sonnet,plain-sonnet,1.0,1.0,same,228,larger
+SWE-Bench Pro,openlibrary-b67138b3,Sonnet 5.6,pstack-cc,pstack-cc-sonnet,plain-sonnet,1.0,1.0,same,888,larger
+SWE-Bench Pro,qutebrowser-3e21c821,Sonnet 5.6,pstack-cc,pstack-cc-sonnet,plain-sonnet,1.0,1.0,same,59,smaller
+SWE-Bench Pro,qutebrowser-c09e1439,Sonnet 5.6,pstack-cc,pstack-cc-sonnet,plain-sonnet,1.0,1.0,same,45,smaller
+SWE-Bench Pro,qutebrowser-deeb15d6,Sonnet 5.6,pstack-cc,pstack-cc-sonnet,plain-sonnet,1.0,1.0,same,53,smaller
+SWE-Bench Pro,qutebrowser-e70f5b03,Sonnet 5.6,pstack-cc,pstack-cc-sonnet,plain-sonnet,1.0,1.0,same,46,smaller
+SWE-Bench Pro,teleport-1316e672,Sonnet 5.6,pstack-cc,pstack-cc-sonnet,plain-sonnet,1.0,1.0,same,544,larger
+SWE-Bench Pro,teleport-2b15263e,Sonnet 5.6,pstack-cc,pstack-cc-sonnet,plain-sonnet,1.0,1.0,same,414,larger
+SWE-Bench Pro,teleport-65438e6e,Sonnet 5.6,pstack-cc,pstack-cc-sonnet,plain-sonnet,1.0,1.0,same,171,smaller
+SWE-Bench Pro,teleport-7744f72c,Sonnet 5.6,pstack-cc,pstack-cc-sonnet,plain-sonnet,1.0,1.0,same,572,larger
+SWE-Bench Pro,teleport-eda668c3,Sonnet 5.6,pstack-cc,pstack-cc-sonnet,plain-sonnet,1.0,1.0,same,187,smaller
+SWE-Bench Pro,teleport-f432a71a,Sonnet 5.6,pstack-cc,pstack-cc-sonnet,plain-sonnet,1.0,1.0,same,167,smaller
+SWE-Bench Pro,tutanota-f373ac38,Sonnet 5.6,pstack-cc,pstack-cc-sonnet,plain-sonnet,1.0,1.0,same,204,smaller
+SWE-Bench Pro,vuls-5af1a227,Sonnet 5.6,pstack-cc,pstack-cc-sonnet,plain-sonnet,1.0,1.0,same,248,larger
+SWE-Bench Pro,vuls-ca3f6b1d,Sonnet 5.6,pstack-cc,pstack-cc-sonnet,plain-sonnet,1.0,1.0,same,242,larger
+SWE-Bench Pro,vuls-e1fab805,Sonnet 5.6,pstack-cc,pstack-cc-sonnet,plain-sonnet,1.0,1.0,same,547,larger
+SWE-Bench Pro,vuls-ef2be3d6,Sonnet 5.6,pstack-cc,pstack-cc-sonnet,plain-sonnet,1.0,1.0,same,339,larger
+SWE-Bench Pro,webclients-08bb0991,Sonnet 5.6,pstack-cc,pstack-cc-sonnet,plain-sonnet,1.0,1.0,same,321,larger
+SWE-Bench Pro,webclients-5f0745dd,Sonnet 5.6,pstack-cc,pstack-cc-sonnet,plain-sonnet,1.0,1.0,same,422,larger
+SWE-Bench Pro,webclients-715dbd4e,Sonnet 5.6,pstack-cc,pstack-cc-sonnet,plain-sonnet,1.0,1.0,same,241,larger
+SWE-Bench Pro,webclients-c5a2089c,Sonnet 5.6,pstack-cc,pstack-cc-sonnet,plain-sonnet,1.0,1.0,same,33,smaller
+SWE-Bench Pro,webclients-e65cc5f3,Sonnet 5.6,pstack-cc,pstack-cc-sonnet,plain-sonnet,1.0,1.0,same,114,smaller
+RoadmapBench,dsl-2.1.0,Sonnet 5.6,pstack-cc,pstack-cc-sonnet,plain-sonnet,0.0,1.0,broken,9148,larger
+RoadmapBench,dsl-2.2.0,Sonnet 5.6,pstack-cc,pstack-cc-sonnet,plain-sonnet,1.0,1.0,same,9233,larger
+RoadmapBench,fal-1.3.0,Sonnet 5.6,pstack-cc,pstack-cc-sonnet,plain-sonnet,1.0,0.7777777777777778,rescued,2664,smaller
+RoadmapBench,fal-2.0.0,Sonnet 5.6,pstack-cc,pstack-cc-sonnet,plain-sonnet,1.0,1.0,same,3311,smaller
+RoadmapBench,fbr-2.27.0,Sonnet 5.6,pstack-cc,pstack-cc-sonnet,plain-sonnet,1.0,1.0,same,2245,smaller
+RoadmapBench,fbr-2.37.0,Sonnet 5.6,pstack-cc,pstack-cc-sonnet,plain-sonnet,1.0,0.625,rescued,1776,smaller
+RoadmapBench,fyn-2.1.0,Sonnet 5.6,pstack-cc,pstack-cc-sonnet,plain-sonnet,0.7,0.7,same,140786,larger
+RoadmapBench,glz-3.0.0,Sonnet 5.6,pstack-cc,pstack-cc-sonnet,plain-sonnet,1.0,1.0,same,4378,larger
+RoadmapBench,ktx-0.10.0,Sonnet 5.6,pstack-cc,pstack-cc-sonnet,plain-sonnet,1.0,1.0,same,6089,larger
+RoadmapBench,mko-3.0.0,Sonnet 5.6,pstack-cc,pstack-cc-sonnet,plain-sonnet,0.625,0.875,same,8970,larger
+RoadmapBench,opt-2.0.0,Sonnet 5.6,pstack-cc,pstack-cc-sonnet,plain-sonnet,0.75,1.0,broken,5443,larger
+RoadmapBench,plr-1.0.0,Sonnet 5.6,pstack-cc,pstack-cc-sonnet,plain-sonnet,0.0,0.0,same,15412,larger
+RoadmapBench,prm-5.0.0,Sonnet 5.6,pstack-cc,pstack-cc-sonnet,plain-sonnet,1.0,1.0,same,3118,smaller
+RoadmapBench,pyg-1.6.3,Sonnet 5.6,pstack-cc,pstack-cc-sonnet,plain-sonnet,1.0,1.0,same,7705,larger
+RoadmapBench,rat-0.21.0,Sonnet 5.6,pstack-cc,pstack-cc-sonnet,plain-sonnet,1.0,1.0,same,4273,smaller
+RoadmapBench,slt-1.0.0,Sonnet 5.6,pstack-cc,pstack-cc-sonnet,plain-sonnet,1.0,1.0,same,1656,smaller
+RoadmapBench,spc-3.1.0,Sonnet 5.6,pstack-cc,pstack-cc-sonnet,plain-sonnet,0.7777777777777778,1.0,broken,3764,smaller
+RoadmapBench,tpl-3.0.0,Sonnet 5.6,pstack-cc,pstack-cc-sonnet,plain-sonnet,1.0,1.0,same,1060,smaller
+RoadmapBench,vbt-1.1.0,Sonnet 5.6,pstack-cc,pstack-cc-sonnet,plain-sonnet,1.0,1.0,same,3341,smaller
+SWE-Bench Pro,ansible-d62496fe,Sonnet 5.6,pstack-cursor-tree,pstack-sonnet,plain-sonnet,1.0,1.0,same,35,smaller
+SWE-Bench Pro,ansible-e9e60012,Sonnet 5.6,pstack-cursor-tree,pstack-sonnet,plain-sonnet,1.0,1.0,same,96,smaller
+SWE-Bench Pro,element-web-772df302,Sonnet 5.6,pstack-cursor-tree,pstack-sonnet,plain-sonnet,1.0,1.0,same,137,smaller
+SWE-Bench Pro,element-web-ecfd1736,Sonnet 5.6,pstack-cursor-tree,pstack-sonnet,plain-sonnet,1.0,1.0,same,61,smaller
+SWE-Bench Pro,flipt-524f2773,Sonnet 5.6,pstack-cursor-tree,pstack-sonnet,plain-sonnet,1.0,1.0,same,177,smaller
+SWE-Bench Pro,flipt-e2bd19da,Sonnet 5.6,pstack-cursor-tree,pstack-sonnet,plain-sonnet,1.0,1.0,same,212,smaller
+SWE-Bench Pro,navidrome-69e0a266,Sonnet 5.6,pstack-cursor-tree,pstack-sonnet,plain-sonnet,0.0,1.0,broken,147,smaller
+SWE-Bench Pro,teleport-65438e6e,Sonnet 5.6,pstack-cursor-tree,pstack-sonnet,plain-sonnet,1.0,1.0,same,171,smaller
+SWE-Bench Pro,vuls-5af1a227,Sonnet 5.6,pstack-cursor-tree,pstack-sonnet,plain-sonnet,1.0,1.0,same,248,larger
+SWE-Bench Pro,NodeBB-8168c6c4,Sonnet 5.6,gstack,gstack-sonnet,plain-sonnet,1.0,1.0,same,84,smaller
+SWE-Bench Pro,ansible-b748edea,Sonnet 5.6,gstack,gstack-sonnet,plain-sonnet,1.0,1.0,same,269,larger
+SWE-Bench Pro,ansible-c1f2df47,Sonnet 5.6,gstack,gstack-sonnet,plain-sonnet,1.0,1.0,same,553,larger
+SWE-Bench Pro,ansible-d33bedc4,Sonnet 5.6,gstack,gstack-sonnet,plain-sonnet,1.0,1.0,same,285,larger
+SWE-Bench Pro,ansible-d62496fe,Sonnet 5.6,gstack,gstack-sonnet,plain-sonnet,1.0,1.0,same,35,smaller
+SWE-Bench Pro,ansible-de5858f4,Sonnet 5.6,gstack,gstack-sonnet,plain-sonnet,0.0,1.0,broken,254,larger
+SWE-Bench Pro,ansible-e9e60012,Sonnet 5.6,gstack,gstack-sonnet,plain-sonnet,1.0,1.0,same,96,smaller
+SWE-Bench Pro,element-web-5dfde12c,Sonnet 5.6,gstack,gstack-sonnet,plain-sonnet,1.0,1.0,same,109,smaller
+SWE-Bench Pro,element-web-66d0b318,Sonnet 5.6,gstack,gstack-sonnet,plain-sonnet,1.0,1.0,same,259,larger
+SWE-Bench Pro,element-web-772df302,Sonnet 5.6,gstack,gstack-sonnet,plain-sonnet,1.0,1.0,same,137,smaller
+SWE-Bench Pro,element-web-ecfd1736,Sonnet 5.6,gstack,gstack-sonnet,plain-sonnet,1.0,1.0,same,61,smaller
+SWE-Bench Pro,flipt-2ca5dfb3,Sonnet 5.6,gstack,gstack-sonnet,plain-sonnet,1.0,1.0,same,272,larger
+SWE-Bench Pro,flipt-3d5a345f,Sonnet 5.6,gstack,gstack-sonnet,plain-sonnet,1.0,1.0,same,199,smaller
+SWE-Bench Pro,flipt-524f2773,Sonnet 5.6,gstack,gstack-sonnet,plain-sonnet,1.0,1.0,same,177,smaller
+SWE-Bench Pro,flipt-c188284f,Sonnet 5.6,gstack,gstack-sonnet,plain-sonnet,1.0,1.0,same,346,larger
+SWE-Bench Pro,flipt-cd18e54a,Sonnet 5.6,gstack,gstack-sonnet,plain-sonnet,1.0,1.0,same,239,larger
+SWE-Bench Pro,flipt-e2bd19da,Sonnet 5.6,gstack,gstack-sonnet,plain-sonnet,1.0,1.0,same,212,smaller
+SWE-Bench Pro,navidrome-69e0a266,Sonnet 5.6,gstack,gstack-sonnet,plain-sonnet,0.0,1.0,broken,147,smaller
+SWE-Bench Pro,navidrome-874b17b8,Sonnet 5.6,gstack,gstack-sonnet,plain-sonnet,1.0,1.0,same,113,smaller
+SWE-Bench Pro,navidrome-bf2bcb12,Sonnet 5.6,gstack,gstack-sonnet,plain-sonnet,1.0,1.0,same,753,larger
+SWE-Bench Pro,openlibrary-0dc5b20f,Sonnet 5.6,gstack,gstack-sonnet,plain-sonnet,1.0,1.0,same,62,smaller
+SWE-Bench Pro,openlibrary-322d7a46,Sonnet 5.6,gstack,gstack-sonnet,plain-sonnet,0.0,1.0,broken,483,larger
+SWE-Bench Pro,openlibrary-53d376b1,Sonnet 5.6,gstack,gstack-sonnet,plain-sonnet,1.0,1.0,same,59,smaller
+SWE-Bench Pro,openlibrary-6e889f4a,Sonnet 5.6,gstack,gstack-sonnet,plain-sonnet,1.0,1.0,same,104,smaller
+SWE-Bench Pro,openlibrary-7cbfb812,Sonnet 5.6,gstack,gstack-sonnet,plain-sonnet,0.0,0.0,same,553,larger
+SWE-Bench Pro,openlibrary-a48fd6ba,Sonnet 5.6,gstack,gstack-sonnet,plain-sonnet,1.0,1.0,same,228,larger
+SWE-Bench Pro,openlibrary-b67138b3,Sonnet 5.6,gstack,gstack-sonnet,plain-sonnet,1.0,1.0,same,888,larger
+SWE-Bench Pro,qutebrowser-3e21c821,Sonnet 5.6,gstack,gstack-sonnet,plain-sonnet,1.0,1.0,same,59,smaller
+SWE-Bench Pro,qutebrowser-c09e1439,Sonnet 5.6,gstack,gstack-sonnet,plain-sonnet,1.0,1.0,same,45,smaller
+SWE-Bench Pro,qutebrowser-deeb15d6,Sonnet 5.6,gstack,gstack-sonnet,plain-sonnet,1.0,1.0,same,53,smaller
+SWE-Bench Pro,qutebrowser-e70f5b03,Sonnet 5.6,gstack,gstack-sonnet,plain-sonnet,0.0,1.0,broken,46,smaller
+SWE-Bench Pro,teleport-1316e672,Sonnet 5.6,gstack,gstack-sonnet,plain-sonnet,1.0,1.0,same,544,larger
+SWE-Bench Pro,teleport-2b15263e,Sonnet 5.6,gstack,gstack-sonnet,plain-sonnet,1.0,1.0,same,414,larger
+SWE-Bench Pro,teleport-65438e6e,Sonnet 5.6,gstack,gstack-sonnet,plain-sonnet,1.0,1.0,same,171,smaller
+SWE-Bench Pro,teleport-7744f72c,Sonnet 5.6,gstack,gstack-sonnet,plain-sonnet,1.0,1.0,same,572,larger
+SWE-Bench Pro,teleport-eda668c3,Sonnet 5.6,gstack,gstack-sonnet,plain-sonnet,0.0,1.0,broken,187,smaller
+SWE-Bench Pro,teleport-f432a71a,Sonnet 5.6,gstack,gstack-sonnet,plain-sonnet,1.0,1.0,same,167,smaller
+SWE-Bench Pro,tutanota-f373ac38,Sonnet 5.6,gstack,gstack-sonnet,plain-sonnet,0.0,1.0,broken,204,smaller
+SWE-Bench Pro,vuls-5af1a227,Sonnet 5.6,gstack,gstack-sonnet,plain-sonnet,1.0,1.0,same,248,larger
+SWE-Bench Pro,vuls-ca3f6b1d,Sonnet 5.6,gstack,gstack-sonnet,plain-sonnet,1.0,1.0,same,242,larger
+SWE-Bench Pro,vuls-e1fab805,Sonnet 5.6,gstack,gstack-sonnet,plain-sonnet,1.0,1.0,same,547,larger
+SWE-Bench Pro,vuls-ef2be3d6,Sonnet 5.6,gstack,gstack-sonnet,plain-sonnet,1.0,1.0,same,339,larger
+SWE-Bench Pro,webclients-08bb0991,Sonnet 5.6,gstack,gstack-sonnet,plain-sonnet,1.0,1.0,same,321,larger
+SWE-Bench Pro,webclients-5f0745dd,Sonnet 5.6,gstack,gstack-sonnet,plain-sonnet,1.0,1.0,same,422,larger
+SWE-Bench Pro,webclients-715dbd4e,Sonnet 5.6,gstack,gstack-sonnet,plain-sonnet,1.0,1.0,same,241,larger
+SWE-Bench Pro,webclients-c5a2089c,Sonnet 5.6,gstack,gstack-sonnet,plain-sonnet,1.0,1.0,same,33,smaller
+SWE-Bench Pro,webclients-e65cc5f3,Sonnet 5.6,gstack,gstack-sonnet,plain-sonnet,1.0,1.0,same,114,smaller
+RoadmapBench,dsl-2.1.0,Sonnet 5.6,gstack,gstack-sonnet,plain-sonnet,0.0,1.0,broken,9148,larger
+RoadmapBench,dsl-2.2.0,Sonnet 5.6,gstack,gstack-sonnet,plain-sonnet,1.0,1.0,same,9233,larger
+RoadmapBench,fal-1.3.0,Sonnet 5.6,gstack,gstack-sonnet,plain-sonnet,0.4444444444444444,0.7777777777777778,same,2664,smaller
+RoadmapBench,fal-2.0.0,Sonnet 5.6,gstack,gstack-sonnet,plain-sonnet,0.9285714285714286,1.0,broken,3311,smaller
+RoadmapBench,fbr-2.27.0,Sonnet 5.6,gstack,gstack-sonnet,plain-sonnet,1.0,1.0,same,2245,smaller
+RoadmapBench,fbr-2.37.0,Sonnet 5.6,gstack,gstack-sonnet,plain-sonnet,0.5,0.625,same,1776,smaller
+RoadmapBench,fyn-2.1.0,Sonnet 5.6,gstack,gstack-sonnet,plain-sonnet,0.7,0.7,same,140786,larger
+RoadmapBench,glz-3.0.0,Sonnet 5.6,gstack,gstack-sonnet,plain-sonnet,1.0,1.0,same,4378,larger
+RoadmapBench,ktx-0.10.0,Sonnet 5.6,gstack,gstack-sonnet,plain-sonnet,0.7272727272727273,1.0,broken,6089,larger
+RoadmapBench,mko-3.0.0,Sonnet 5.6,gstack,gstack-sonnet,plain-sonnet,0.625,0.875,same,8970,larger
+RoadmapBench,opt-2.0.0,Sonnet 5.6,gstack,gstack-sonnet,plain-sonnet,0.375,1.0,broken,5443,larger
+RoadmapBench,plr-1.0.0,Sonnet 5.6,gstack,gstack-sonnet,plain-sonnet,0.0,0.0,same,15412,larger
+RoadmapBench,prm-5.0.0,Sonnet 5.6,gstack,gstack-sonnet,plain-sonnet,0.875,1.0,broken,3118,smaller
+RoadmapBench,pyg-1.6.3,Sonnet 5.6,gstack,gstack-sonnet,plain-sonnet,1.0,1.0,same,7705,larger
+RoadmapBench,rat-0.21.0,Sonnet 5.6,gstack,gstack-sonnet,plain-sonnet,0.8181818181818182,1.0,broken,4273,smaller
+RoadmapBench,slt-1.0.0,Sonnet 5.6,gstack,gstack-sonnet,plain-sonnet,1.0,1.0,same,1656,smaller
+RoadmapBench,spc-3.1.0,Sonnet 5.6,gstack,gstack-sonnet,plain-sonnet,0.6666666666666666,1.0,broken,3764,smaller
+RoadmapBench,tpl-3.0.0,Sonnet 5.6,gstack,gstack-sonnet,plain-sonnet,1.0,1.0,same,1060,smaller
+RoadmapBench,vbt-1.1.0,Sonnet 5.6,gstack,gstack-sonnet,plain-sonnet,1.0,1.0,same,3341,smaller

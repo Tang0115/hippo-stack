@@ -1,0 +1,599 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1096.776518pt" height="707.964pt" viewBox="0 0 1096.776518 707.964" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.0, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M -0 707.964 
+L 1096.776518 707.964 
+L 1096.776518 -0 
+L -0 -0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 220.735268 208.791732 
+L 412.226696 208.791732 
+L 412.226696 182.161975 
+L 220.735268 182.161975 
+z
+" clip-path="url(#pef28344137)" style="fill: #d9d9d9"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 455.006696 208.791732 
+L 646.498125 208.791732 
+L 646.498125 182.161975 
+L 455.006696 182.161975 
+z
+" clip-path="url(#pef28344137)" style="fill: #1757ac"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 658.720982 208.791732 
+L 850.212411 208.791732 
+L 850.212411 182.161975 
+L 658.720982 182.161975 
+z
+" clip-path="url(#pef28344137)" style="fill: #1757ac"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 188.140982 200.232167 
+L 206.475268 200.232167 
+L 206.475268 190.72154 
+L 188.140982 190.72154 
+z
+" style="fill: #257de0"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 220.735268 240.493824 
+L 412.226696 240.493824 
+L 412.226696 213.864067 
+L 220.735268 213.864067 
+z
+" clip-path="url(#pef28344137)" style="fill: #d9d9d9"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 455.006696 240.493824 
+L 646.498125 240.493824 
+L 646.498125 213.864067 
+L 455.006696 213.864067 
+z
+" clip-path="url(#pef28344137)" style="fill: #1757ac"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 658.720982 240.493824 
+L 850.212411 240.493824 
+L 850.212411 213.864067 
+L 658.720982 213.864067 
+z
+" clip-path="url(#pef28344137)" style="fill: #1757ac"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 188.140982 231.934259 
+L 206.475268 231.934259 
+L 206.475268 222.423632 
+L 188.140982 222.423632 
+z
+" style="fill: #f47230"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 220.735268 272.195916 
+L 412.226696 272.195916 
+L 412.226696 245.566159 
+L 220.735268 245.566159 
+z
+" clip-path="url(#pef28344137)" style="fill: #d9d9d9"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 455.006696 272.195916 
+L 646.498125 272.195916 
+L 646.498125 245.566159 
+L 455.006696 245.566159 
+z
+" clip-path="url(#pef28344137)" style="fill: #1757ac"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 658.720982 272.195916 
+L 850.212411 272.195916 
+L 850.212411 245.566159 
+L 658.720982 245.566159 
+z
+" clip-path="url(#pef28344137)" style="fill: #1757ac"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 188.140982 263.636351 
+L 206.475268 263.636351 
+L 206.475268 254.125724 
+L 188.140982 254.125724 
+z
+" style="fill: #00b894"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 220.735268 303.898008 
+L 412.226696 303.898008 
+L 412.226696 277.268251 
+L 220.735268 277.268251 
+z
+" clip-path="url(#pef28344137)" style="fill: #d9d9d9"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 455.006696 303.898008 
+L 646.498125 303.898008 
+L 646.498125 277.268251 
+L 455.006696 277.268251 
+z
+" clip-path="url(#pef28344137)" style="fill: #1757ac"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 658.720982 303.898008 
+L 850.212411 303.898008 
+L 850.212411 277.268251 
+L 658.720982 277.268251 
+z
+" clip-path="url(#pef28344137)" style="fill: #1757ac"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 188.140982 295.338444 
+L 206.475268 295.338444 
+L 206.475268 285.827816 
+L 188.140982 285.827816 
+z
+" style="fill: #f2a600"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 220.735268 335.6001 
+L 412.226696 335.6001 
+L 412.226696 308.970343 
+L 220.735268 308.970343 
+z
+" clip-path="url(#pef28344137)" style="fill: #1757ac"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 455.006696 335.6001 
+L 646.498125 335.6001 
+L 646.498125 308.970343 
+L 455.006696 308.970343 
+z
+" clip-path="url(#pef28344137)" style="fill: #ffffff; stroke: #e6e6e6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 658.720982 335.6001 
+L 850.212411 335.6001 
+L 850.212411 308.970343 
+L 658.720982 308.970343 
+z
+" clip-path="url(#pef28344137)" style="fill: #1757ac"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 188.140982 327.040536 
+L 206.475268 327.040536 
+L 206.475268 317.529908 
+L 188.140982 317.529908 
+z
+" style="fill: #ee7fac"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 220.735268 367.302192 
+L 412.226696 367.302192 
+L 412.226696 340.672435 
+L 220.735268 340.672435 
+z
+" clip-path="url(#pef28344137)" style="fill: #d9d9d9"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 455.006696 367.302192 
+L 646.498125 367.302192 
+L 646.498125 340.672435 
+L 455.006696 340.672435 
+z
+" clip-path="url(#pef28344137)" style="fill: #1757ac"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 658.720982 367.302192 
+L 850.212411 367.302192 
+L 850.212411 340.672435 
+L 658.720982 340.672435 
+z
+" clip-path="url(#pef28344137)" style="fill: #1757ac"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 188.140982 358.742628 
+L 206.475268 358.742628 
+L 206.475268 349.232 
+L 188.140982 349.232 
+z
+" style="fill: #008a17"/>
+   </g>
+   <g id="patch_26">
+    <path d="M 220.735268 399.004285 
+L 412.226696 399.004285 
+L 412.226696 372.374527 
+L 220.735268 372.374527 
+z
+" clip-path="url(#pef28344137)" style="fill: #d9d9d9"/>
+   </g>
+   <g id="patch_27">
+    <path d="M 455.006696 399.004285 
+L 646.498125 399.004285 
+L 646.498125 372.374527 
+L 455.006696 372.374527 
+z
+" clip-path="url(#pef28344137)" style="fill: #1757ac"/>
+   </g>
+   <g id="patch_28">
+    <path d="M 658.720982 399.004285 
+L 850.212411 399.004285 
+L 850.212411 372.374527 
+L 658.720982 372.374527 
+z
+" clip-path="url(#pef28344137)" style="fill: #1757ac"/>
+   </g>
+   <g id="patch_29">
+    <path d="M 188.140982 390.44472 
+L 206.475268 390.44472 
+L 206.475268 380.934092 
+L 188.140982 380.934092 
+z
+" style="fill: #008a17"/>
+   </g>
+   <g id="patch_30">
+    <path d="M 220.735268 430.706377 
+L 412.226696 430.706377 
+L 412.226696 404.076619 
+L 220.735268 404.076619 
+z
+" clip-path="url(#pef28344137)" style="fill: #1757ac"/>
+   </g>
+   <g id="patch_31">
+    <path d="M 455.006696 430.706377 
+L 646.498125 430.706377 
+L 646.498125 404.076619 
+L 455.006696 404.076619 
+z
+" clip-path="url(#pef28344137)" style="fill: #ffffff; stroke: #e6e6e6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_32">
+    <path d="M 658.720982 430.706377 
+L 850.212411 430.706377 
+L 850.212411 404.076619 
+L 658.720982 404.076619 
+z
+" clip-path="url(#pef28344137)" style="fill: #1757ac"/>
+   </g>
+   <g id="patch_33">
+    <path d="M 188.140982 422.146812 
+L 206.475268 422.146812 
+L 206.475268 412.636184 
+L 188.140982 412.636184 
+z
+" style="fill: #6a4ce2"/>
+   </g>
+   <g id="patch_34">
+    <path d="M 220.735268 462.408469 
+L 412.226696 462.408469 
+L 412.226696 435.778711 
+L 220.735268 435.778711 
+z
+" clip-path="url(#pef28344137)" style="fill: #d9d9d9"/>
+   </g>
+   <g id="patch_35">
+    <path d="M 455.006696 462.408469 
+L 646.498125 462.408469 
+L 646.498125 435.778711 
+L 455.006696 435.778711 
+z
+" clip-path="url(#pef28344137)" style="fill: #1757ac"/>
+   </g>
+   <g id="patch_36">
+    <path d="M 658.720982 462.408469 
+L 850.212411 462.408469 
+L 850.212411 435.778711 
+L 658.720982 435.778711 
+z
+" clip-path="url(#pef28344137)" style="fill: #1757ac"/>
+   </g>
+   <g id="patch_37">
+    <path d="M 188.140982 453.848904 
+L 206.475268 453.848904 
+L 206.475268 444.338276 
+L 188.140982 444.338276 
+z
+" style="fill: #ec4647"/>
+   </g>
+   <g id="patch_38">
+    <path d="M 220.735268 513.131816 
+L 412.226696 513.131816 
+L 412.226696 486.502059 
+L 220.735268 486.502059 
+z
+" clip-path="url(#pef28344137)" style="fill: #ffffff; stroke: #e6e6e6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_39">
+    <path d="M 455.006696 513.131816 
+L 646.498125 513.131816 
+L 646.498125 486.502059 
+L 455.006696 486.502059 
+z
+" clip-path="url(#pef28344137)" style="fill: #d9d9d9"/>
+   </g>
+   <g id="patch_40">
+    <path d="M 658.720982 513.131816 
+L 850.212411 513.131816 
+L 850.212411 486.502059 
+L 658.720982 486.502059 
+z
+" clip-path="url(#pef28344137)" style="fill: #ffffff; stroke: #e6e6e6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_41">
+    <path d="M 188.140982 504.572251 
+L 206.475268 504.572251 
+L 206.475268 495.061623 
+L 188.140982 495.061623 
+z
+" style="fill: #b3b3b3"/>
+   </g>
+   <g id="patch_42">
+    <path d="M 220.735268 544.833908 
+L 412.226696 544.833908 
+L 412.226696 518.204151 
+L 220.735268 518.204151 
+z
+" clip-path="url(#pef28344137)" style="fill: #1757ac"/>
+   </g>
+   <g id="patch_43">
+    <path d="M 455.006696 544.833908 
+L 646.498125 544.833908 
+L 646.498125 518.204151 
+L 455.006696 518.204151 
+z
+" clip-path="url(#pef28344137)" style="fill: #ffffff; stroke: #e6e6e6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_44">
+    <path d="M 658.720982 544.833908 
+L 850.212411 544.833908 
+L 850.212411 518.204151 
+L 658.720982 518.204151 
+z
+" clip-path="url(#pef28344137)" style="fill: #1757ac"/>
+   </g>
+   <g id="patch_45">
+    <path d="M 188.140982 536.274343 
+L 206.475268 536.274343 
+L 206.475268 526.763715 
+L 188.140982 526.763715 
+z
+" style="fill: #b3b3b3"/>
+   </g>
+   <g id="patch_46">
+    <path d="M 220.735268 576.536 
+L 412.226696 576.536 
+L 412.226696 549.906243 
+L 220.735268 549.906243 
+z
+" clip-path="url(#pef28344137)" style="fill: #d9d9d9"/>
+   </g>
+   <g id="patch_47">
+    <path d="M 455.006696 576.536 
+L 646.498125 576.536 
+L 646.498125 549.906243 
+L 455.006696 549.906243 
+z
+" clip-path="url(#pef28344137)" style="fill: #ffffff; stroke: #e6e6e6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_48">
+    <path d="M 658.720982 576.536 
+L 850.212411 576.536 
+L 850.212411 549.906243 
+L 658.720982 549.906243 
+z
+" clip-path="url(#pef28344137)" style="fill: #d9d9d9"/>
+   </g>
+   <g id="patch_49">
+    <path d="M 188.140982 567.976435 
+L 206.475268 567.976435 
+L 206.475268 558.465808 
+L 188.140982 558.465808 
+z
+" style="fill: #b3b3b3"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 220.735268 471.919096 
+L 862.435268 471.919096 
+" clip-path="url(#pef28344137)" style="fill: none; stroke: #e6e6e6; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="316.480982" y="199.726104" transform="rotate(-0 316.480982 199.726104)">0  fail</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="550.752411" y="199.726104" transform="rotate(-0 550.752411 199.726104)">1  pass</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="754.466696" y="199.726104" transform="rotate(-0 754.466696 199.726104)">1  pass</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 12px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: end; fill: #191919" x="175.918125" y="199.910854" transform="rotate(-0 175.918125 199.910854)">Plain Claude Code</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="316.480982" y="231.428196" transform="rotate(-0 316.480982 231.428196)">0  fail</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="550.752411" y="231.428196" transform="rotate(-0 550.752411 231.428196)">1  pass</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="754.466696" y="231.428196" transform="rotate(-0 754.466696 231.428196)">1  pass</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 12px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: end; fill: #191919" x="175.918125" y="231.612946" transform="rotate(-0 175.918125 231.612946)">Plain + parallel agents</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="316.480982" y="263.130288" transform="rotate(-0 316.480982 263.130288)">0  fail</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="550.752411" y="263.130288" transform="rotate(-0 550.752411 263.130288)">1  pass</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="754.466696" y="263.130288" transform="rotate(-0 754.466696 263.130288)">1  pass</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 12px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: end; fill: #191919" x="175.918125" y="263.315038" transform="rotate(-0 175.918125 263.315038)">pstack</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="316.480982" y="294.83238" transform="rotate(-0 316.480982 294.83238)">0  fail</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="550.752411" y="294.83238" transform="rotate(-0 550.752411 294.83238)">1  pass</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="754.466696" y="294.83238" transform="rotate(-0 754.466696 294.83238)">1  pass</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 12px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: end; fill: #191919" x="175.918125" y="295.01713" transform="rotate(-0 175.918125 295.01713)">gstack</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="316.480982" y="326.534472" transform="rotate(-0 316.480982 326.534472)">1  pass</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="550.752411" y="326.534472" transform="rotate(-0 550.752411 326.534472)">not applicable</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="754.466696" y="326.534472" transform="rotate(-0 754.466696 326.534472)">1  pass</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 12px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: end; fill: #191919" x="175.918125" y="326.719222" transform="rotate(-0 175.918125 326.719222)">HippoStack v4g (Haiku lead)</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="316.480982" y="358.236564" transform="rotate(-0 316.480982 358.236564)">0  fail</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="550.752411" y="358.236564" transform="rotate(-0 550.752411 358.236564)">1  pass</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="754.466696" y="358.236564" transform="rotate(-0 754.466696 358.236564)">1  pass</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 12px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: end; fill: #191919" x="175.918125" y="358.421314" transform="rotate(-0 175.918125 358.421314)">HippoStack v4g-opus</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="316.480982" y="389.938656" transform="rotate(-0 316.480982 389.938656)">0  fail</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="550.752411" y="389.938656" transform="rotate(-0 550.752411 389.938656)">1  pass</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="754.466696" y="389.938656" transform="rotate(-0 754.466696 389.938656)">1  pass</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 12px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: end; fill: #191919" x="175.918125" y="390.123406" transform="rotate(-0 175.918125 390.123406)">HippoStack v4g-opus (first try)</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="316.480982" y="421.640748" transform="rotate(-0 316.480982 421.640748)">1  pass</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="550.752411" y="421.640748" transform="rotate(-0 550.752411 421.640748)">not applicable</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="754.466696" y="421.640748" transform="rotate(-0 754.466696 421.640748)">1  pass</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 12px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: end; fill: #191919" x="175.918125" y="421.825498" transform="rotate(-0 175.918125 421.825498)">HippoStack v4j (Haiku lead)</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="316.480982" y="453.34284" transform="rotate(-0 316.480982 453.34284)">0  fail</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="550.752411" y="453.34284" transform="rotate(-0 550.752411 453.34284)">1  pass</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="754.466696" y="453.34284" transform="rotate(-0 754.466696 453.34284)">1  pass</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 12px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: end; fill: #191919" x="175.918125" y="453.52759" transform="rotate(-0 175.918125 453.52759)">HippoStack v4k (Haiku lead)</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="316.480982" y="504.066187" transform="rotate(-0 316.480982 504.066187)">not run</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="550.752411" y="504.066187" transform="rotate(-0 550.752411 504.066187)">0  fail</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="754.466696" y="504.066187" transform="rotate(-0 754.466696 504.066187)">not run</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 12px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: end; fill: #666666" x="175.918125" y="504.250937" transform="rotate(-0 175.918125 504.250937)">Control: plain patch unchanged</text>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="316.480982" y="535.768279" transform="rotate(-0 316.480982 535.768279)">1  pass</text>
+   </g>
+   <g id="text_42">
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="550.752411" y="535.768279" transform="rotate(-0 550.752411 535.768279)">not run</text>
+   </g>
+   <g id="text_43">
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="754.466696" y="535.768279" transform="rotate(-0 754.466696 535.768279)">1  pass</text>
+   </g>
+   <g id="text_44">
+    <text style="font-size: 12px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: end; fill: #666666" x="175.918125" y="535.953029" transform="rotate(-0 175.918125 535.953029)">Control: gold patch</text>
+   </g>
+   <g id="text_45">
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="316.480982" y="567.470371" transform="rotate(-0 316.480982 567.470371)">0  fail</text>
+   </g>
+   <g id="text_46">
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="550.752411" y="567.470371" transform="rotate(-0 550.752411 567.470371)">not run</text>
+   </g>
+   <g id="text_47">
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="754.466696" y="567.470371" transform="rotate(-0 754.466696 567.470371)">0  fail</text>
+   </g>
+   <g id="text_48">
+    <text style="font-size: 12px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: end; fill: #666666" x="175.918125" y="567.655121" transform="rotate(-0 175.918125 567.655121)">Control: empty patch</text>
+   </g>
+   <g id="text_49">
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #191919" transform="translate(283.025865 156.397599)">Official score</text>
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #191919" transform="translate(248.647154 171.936974)">original patch, original test</text>
+   </g>
+   <g id="text_50">
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #191919" transform="translate(518.166083 155.190099)">Diagnostic A</text>
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #191919" transform="translate(475.030301 171.936974)">gate line undone, original test</text>
+   </g>
+   <g id="text_51">
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #191919" transform="translate(721.667439 155.190099)">Diagnostic B</text>
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #191919" transform="translate(692.809626 171.982794)">original patch, fixed test</text>
+   </g>
+   <g id="text_52">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="316.480982" y="135.500546" transform="rotate(-0 316.480982 135.500546)">OFFICIAL</text>
+   </g>
+   <g id="text_53">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="652.609554" y="135.500546" transform="rotate(-0 652.609554 135.500546)">DIAGNOSTIC (exploratory, never an official score)</text>
+   </g>
+  </g>
+  <g id="text_54">
+   <text style="font-weight: 700; font-size: 17px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #191919" x="125.515268" y="23.775" transform="rotate(-0 125.515268 23.775)">dsl-2.1.0 diagnostic: all 7 Opus-written patches scored 0, and all 7 pass both regrades</text>
+  </g>
+  <g id="text_55">
+   <text style="font-size: 12px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #666666" x="125.515268" y="48.524" transform="rotate(-0 125.515268 48.524)">RoadmapBench task dsl-2.1.0 · 9 patches (8 official runs + 1 set-aside first try) and 3 controls · cell = reward, 1 = every hidden test passes (first-try row: set-aside grade, not official)</text>
+  </g>
+  <g id="text_56">
+   <text style="font-size: 10px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #666666" transform="translate(125.515268 686.564)">A: only the patch's change to the QueryDsl::distinct_on feature gate undone (postgres_backend back to postgres); revert script v2. B: hidden-test copy that calls DistinctOnDsl::distinct_on</text>
+   <text style="font-size: 10px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #666666" transform="translate(125.515268 698.494)">in fully qualified form (14 changed lines). v4g and v4j never changed the gate line, so A does not apply. Official scores are unchanged. 15 exploratory repeats (5 each, plain / v4g / v4g-opus): see data/dsl_repeats.csv.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pef28344137">
+   <rect x="220.735268" y="121.928" width="641.7" height="454.608"/>
+  </clipPath>
+ </defs>
+</svg>

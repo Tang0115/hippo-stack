@@ -1,0 +1,920 @@
+{
+ "note": "Preliminary unless status says final. Costs are estimates at API list prices.",
+ "benchmarks": {
+  "SWE-Bench Pro": {
+   "tasks_total": 47,
+   "tasks_graded_for_all_configs": 47,
+   "configs": {
+    "plain": {
+     "public_name": "Plain Claude Code",
+     "graded": 47,
+     "solved": 46,
+     "solve_rate": 0.9787234042553191,
+     "solve_rate_95ci_wilson": [
+      0.8888676347566887,
+      0.9962343289895351
+     ],
+     "mean_reward": 0.9787234042553191,
+     "first_try_solved": 46,
+     "first_try_mean_reward": 0.9787234042553191,
+     "cap_reruns": 0,
+     "timeouts_official": 1,
+     "timeouts_incl_first_tries": 1,
+     "est_cost_per_run": 1.0246042553191488,
+     "est_cost_per_solve": 1.0468782608695653,
+     "est_cost_per_solve_haiku_long_upper": 1.0468782608695653,
+     "est_cost_per_solve_95ci_bootstrap": [
+      0.9208468085106384,
+      1.1811553191489361
+     ],
+     "est_cost_per_solve_incl_set_aside_first_tries": 1.0468782608695653,
+     "mean_wall_min": 14.583191489361703,
+     "median_wall_min": 10.26,
+     "tokens_total_mean": 903702.3191489362,
+     "tokens_output_mean": 19586.425531914894,
+     "cache_read_share_of_input_side": 0.911055272983731
+    },
+    "plain-parallel": {
+     "public_name": "Plain + parallel agents",
+     "graded": 47,
+     "solved": 45,
+     "solve_rate": 0.9574468085106383,
+     "solve_rate_95ci_wilson": [
+      0.8575121280614056,
+      0.9882519706294303
+     ],
+     "mean_reward": 0.9574468085106383,
+     "first_try_solved": 45,
+     "first_try_mean_reward": 0.9574468085106383,
+     "cap_reruns": 2,
+     "timeouts_official": 0,
+     "timeouts_incl_first_tries": 2,
+     "est_cost_per_run": 3.985412765957447,
+     "est_cost_per_solve": 4.162542222222222,
+     "est_cost_per_solve_haiku_long_upper": 4.162542222222222,
+     "est_cost_per_solve_95ci_bootstrap": [
+      3.749079545454545,
+      4.605602380952381
+     ],
+     "est_cost_per_solve_incl_set_aside_first_tries": 4.45038,
+     "mean_wall_min": 24.624468085106383,
+     "median_wall_min": 21.04,
+     "tokens_total_mean": 2475923.2978723403,
+     "tokens_output_mean": 62205.8085106383,
+     "cache_read_share_of_input_side": 0.8386576503753079
+    },
+    "pstack": {
+     "public_name": "pstack",
+     "graded": 47,
+     "solved": 46,
+     "solve_rate": 0.9787234042553191,
+     "solve_rate_95ci_wilson": [
+      0.8888676347566887,
+      0.9962343289895351
+     ],
+     "mean_reward": 0.9787234042553191,
+     "first_try_solved": 46,
+     "first_try_mean_reward": 0.9787234042553191,
+     "cap_reruns": 0,
+     "timeouts_official": 1,
+     "timeouts_incl_first_tries": 1,
+     "est_cost_per_run": 2.1964106382978725,
+     "est_cost_per_solve": 2.244158695652174,
+     "est_cost_per_solve_haiku_long_upper": 2.244158695652174,
+     "est_cost_per_solve_95ci_bootstrap": [
+      1.9500340425531915,
+      2.571157446808511
+     ],
+     "est_cost_per_solve_incl_set_aside_first_tries": 2.244158695652174,
+     "mean_wall_min": 21.554893617021275,
+     "median_wall_min": 15.2,
+     "tokens_total_mean": 1701777.085106383,
+     "tokens_output_mean": 33737.17021276596,
+     "cache_read_share_of_input_side": 0.8771895172262065
+    },
+    "gstack": {
+     "public_name": "gstack",
+     "graded": 47,
+     "solved": 43,
+     "solve_rate": 0.9148936170212766,
+     "solve_rate_95ci_wilson": [
+      0.8006819480497736,
+      0.9664064205302869
+     ],
+     "mean_reward": 0.9148936170212766,
+     "first_try_solved": 43,
+     "first_try_mean_reward": 0.9148936170212766,
+     "cap_reruns": 0,
+     "timeouts_official": 9,
+     "timeouts_incl_first_tries": 9,
+     "est_cost_per_run": 9.553063829787234,
+     "est_cost_per_solve": 10.44172093023256,
+     "est_cost_per_solve_haiku_long_upper": 10.44172093023256,
+     "est_cost_per_solve_95ci_bootstrap": [
+      8.92456818181818,
+      12.121945454545454
+     ],
+     "est_cost_per_solve_incl_set_aside_first_tries": 10.44172093023256,
+     "mean_wall_min": 55.93723404255319,
+     "median_wall_min": 58.78,
+     "tokens_total_mean": 14497391.382978724,
+     "tokens_output_mean": 140071.78723404257,
+     "cache_read_share_of_input_side": 0.9533993677753704
+    },
+    "tstack-v4g": {
+     "public_name": "HippoStack v4g",
+     "graded": 47,
+     "solved": 41,
+     "solve_rate": 0.8723404255319149,
+     "solve_rate_95ci_wilson": [
+      0.7482578662713097,
+      0.9401547721979753
+     ],
+     "mean_reward": 0.8723404255319149,
+     "first_try_solved": 41,
+     "first_try_mean_reward": 0.8723404255319149,
+     "cap_reruns": 0,
+     "timeouts_official": 0,
+     "timeouts_incl_first_tries": 0,
+     "est_cost_per_run": 0.9982914893617021,
+     "est_cost_per_solve": 1.1443829268292682,
+     "est_cost_per_solve_haiku_long_upper": 1.353641463414634,
+     "est_cost_per_solve_95ci_bootstrap": [
+      0.9198581395348837,
+      1.4064690476190476
+     ],
+     "est_cost_per_solve_incl_set_aside_first_tries": 1.1443829268292682,
+     "mean_wall_min": 16.46531914893617,
+     "median_wall_min": 12.2,
+     "tokens_total_mean": 3194497.6170212766,
+     "tokens_output_mean": 44741.51063829787,
+     "cache_read_share_of_input_side": 0.9626228135448271
+    },
+    "tstack-v4g-opus": {
+     "public_name": "HippoStack v4g-opus",
+     "graded": 47,
+     "solved": 46,
+     "solve_rate": 0.9787234042553191,
+     "solve_rate_95ci_wilson": [
+      0.8888676347566887,
+      0.9962343289895351
+     ],
+     "mean_reward": 0.9787234042553191,
+     "first_try_solved": 46,
+     "first_try_mean_reward": 0.9787234042553191,
+     "cap_reruns": 0,
+     "timeouts_official": 0,
+     "timeouts_incl_first_tries": 0,
+     "est_cost_per_run": 2.226855319148936,
+     "est_cost_per_solve": 2.275265217391304,
+     "est_cost_per_solve_haiku_long_upper": 2.275265217391304,
+     "est_cost_per_solve_95ci_bootstrap": [
+      2.0516617021276597,
+      2.5166
+     ],
+     "est_cost_per_solve_incl_set_aside_first_tries": 2.275265217391304,
+     "mean_wall_min": 16.33872340425532,
+     "median_wall_min": 13.0,
+     "tokens_total_mean": 1980718.7234042552,
+     "tokens_output_mean": 38137.95744680851,
+     "cache_read_share_of_input_side": 0.9045282993573278
+    },
+    "tstack-v4j": {
+     "public_name": "HippoStack v4j",
+     "graded": 47,
+     "solved": 41,
+     "solve_rate": 0.8723404255319149,
+     "solve_rate_95ci_wilson": [
+      0.7482578662713097,
+      0.9401547721979753
+     ],
+     "mean_reward": 0.8723404255319149,
+     "first_try_solved": 41,
+     "first_try_mean_reward": 0.8723404255319149,
+     "cap_reruns": 0,
+     "timeouts_official": 0,
+     "timeouts_incl_first_tries": 0,
+     "est_cost_per_run": 0.9959085106382978,
+     "est_cost_per_solve": 1.141651219512195,
+     "est_cost_per_solve_haiku_long_upper": 1.2918951219512196,
+     "est_cost_per_solve_95ci_bootstrap": [
+      0.8173880952380953,
+      1.4953631578947368
+     ],
+     "est_cost_per_solve_incl_set_aside_first_tries": 1.141651219512195,
+     "mean_wall_min": 20.78404255319149,
+     "median_wall_min": 18.57,
+     "tokens_total_mean": 2142527.638297872,
+     "tokens_output_mean": 36167.12765957447,
+     "cache_read_share_of_input_side": 0.9240872609711878
+    },
+    "tstack-v4k": {
+     "public_name": "HippoStack v4k",
+     "graded": 47,
+     "solved": 45,
+     "solve_rate": 0.9574468085106383,
+     "solve_rate_95ci_wilson": [
+      0.8575121280614056,
+      0.9882519706294303
+     ],
+     "mean_reward": 0.9574468085106383,
+     "first_try_solved": 45,
+     "first_try_mean_reward": 0.9574468085106383,
+     "cap_reruns": 1,
+     "timeouts_official": 0,
+     "timeouts_incl_first_tries": 1,
+     "est_cost_per_run": 1.5442808510638297,
+     "est_cost_per_solve": 1.6129155555555554,
+     "est_cost_per_solve_haiku_long_upper": 1.6788666666666667,
+     "est_cost_per_solve_95ci_bootstrap": [
+      1.292348888888889,
+      1.9854533333333333
+     ],
+     "est_cost_per_solve_incl_set_aside_first_tries": 1.7361155555555554,
+     "mean_wall_min": 19.772978723404254,
+     "median_wall_min": 16.49,
+     "tokens_total_mean": 1436154.7021276595,
+     "tokens_output_mean": 32131.787234042553,
+     "cache_read_share_of_input_side": 0.8628878079322128
+    }
+   },
+   "paired_vs_plain": {
+    "plain-parallel": {
+     "tasks": 47,
+     "config_solved_plain_not": 0,
+     "plain_solved_config_not": 1,
+     "exact_mcnemar_p": 1.0,
+     "mean_reward_diff": -0.02127659574468085,
+     "mean_reward_diff_95ci_bootstrap": [
+      -0.06382978723404255,
+      0
+     ],
+     "wilcoxon_p_reward": 1.0,
+     "mean_cost_diff_usd": 2.960808510638298,
+     "mean_time_diff_min": 10.04127659574468,
+     "cost_ratio_total": 3.889709363656752,
+     "time_ratio_total": 1.688551378007324,
+     "exact_mcnemar_p_holm": 1,
+     "wilcoxon_p_reward_holm": 1
+    },
+    "pstack": {
+     "tasks": 47,
+     "config_solved_plain_not": 0,
+     "plain_solved_config_not": 0,
+     "exact_mcnemar_p": 1.0,
+     "mean_reward_diff": 0,
+     "mean_reward_diff_95ci_bootstrap": [
+      0,
+      0
+     ],
+     "wilcoxon_p_reward": 1.0,
+     "mean_cost_diff_usd": 1.1718063829787235,
+     "mean_time_diff_min": 6.971702127659574,
+     "cost_ratio_total": 2.1436673007118476,
+     "time_ratio_total": 1.4780642243328812,
+     "exact_mcnemar_p_holm": 1,
+     "wilcoxon_p_reward_holm": 1
+    },
+    "gstack": {
+     "tasks": 47,
+     "config_solved_plain_not": 0,
+     "plain_solved_config_not": 3,
+     "exact_mcnemar_p": 0.25,
+     "mean_reward_diff": -0.06382978723404255,
+     "mean_reward_diff_95ci_bootstrap": [
+      -0.14893617021276595,
+      0.0
+     ],
+     "wilcoxon_p_reward": 0.25,
+     "mean_cost_diff_usd": 8.528459574468085,
+     "mean_time_diff_min": 41.35404255319149,
+     "cost_ratio_total": 9.323662067762541,
+     "time_ratio_total": 3.835733356677026,
+     "exact_mcnemar_p_holm": 1,
+     "wilcoxon_p_reward_holm": 1
+    },
+    "tstack-v4g": {
+     "tasks": 47,
+     "config_solved_plain_not": 0,
+     "plain_solved_config_not": 5,
+     "exact_mcnemar_p": 0.0625,
+     "mean_reward_diff": -0.10638297872340426,
+     "mean_reward_diff_95ci_bootstrap": [
+      -0.19148936170212766,
+      -0.02127659574468085
+     ],
+     "wilcoxon_p_reward": 0.0625,
+     "mean_cost_diff_usd": -0.026312765957446818,
+     "mean_time_diff_min": 1.882127659574468,
+     "cost_ratio_total": 0.974319093619955,
+     "time_ratio_total": 1.129061437679637,
+     "exact_mcnemar_p_holm": 0.4375,
+     "wilcoxon_p_reward_holm": 0.4375
+    },
+    "tstack-v4g-opus": {
+     "tasks": 47,
+     "config_solved_plain_not": 0,
+     "plain_solved_config_not": 0,
+     "exact_mcnemar_p": 1.0,
+     "mean_reward_diff": 0,
+     "mean_reward_diff_95ci_bootstrap": [
+      0,
+      0
+     ],
+     "wilcoxon_p_reward": 1.0,
+     "mean_cost_diff_usd": 1.2022510638297872,
+     "mean_time_diff_min": 1.755531914893617,
+     "cost_ratio_total": 2.173380900565657,
+     "time_ratio_total": 1.1203805021811761,
+     "exact_mcnemar_p_holm": 1,
+     "wilcoxon_p_reward_holm": 1
+    },
+    "tstack-v4j": {
+     "tasks": 47,
+     "config_solved_plain_not": 0,
+     "plain_solved_config_not": 5,
+     "exact_mcnemar_p": 0.0625,
+     "mean_reward_diff": -0.10638297872340426,
+     "mean_reward_diff_95ci_bootstrap": [
+      -0.2127659574468085,
+      -0.02127659574468085
+     ],
+     "wilcoxon_p_reward": 0.0625,
+     "mean_cost_diff_usd": -0.02869574468085105,
+     "mean_time_diff_min": 6.200851063829788,
+     "cost_ratio_total": 0.9719933383724697,
+     "time_ratio_total": 1.4252053515414134,
+     "exact_mcnemar_p_holm": 0.4375,
+     "wilcoxon_p_reward_holm": 0.4375
+    },
+    "tstack-v4k": {
+     "tasks": 47,
+     "config_solved_plain_not": 0,
+     "plain_solved_config_not": 1,
+     "exact_mcnemar_p": 1.0,
+     "mean_reward_diff": -0.02127659574468085,
+     "mean_reward_diff_95ci_bootstrap": [
+      -0.06382978723404255,
+      0.0
+     ],
+     "wilcoxon_p_reward": 1.0,
+     "mean_cost_diff_usd": 0.5196765957446808,
+     "mean_time_diff_min": 5.189787234042553,
+     "cost_ratio_total": 1.507197381864093,
+     "time_ratio_total": 1.3558745860142105,
+     "exact_mcnemar_p_holm": 1,
+     "wilcoxon_p_reward_holm": 1
+    }
+   },
+   "overlap": {
+    "solved_by_all": 34,
+    "solved_by_none": 1,
+    "solved_by_any": 46,
+    "solved_by_exactly_one": {},
+    "solved_by_others_not_plain": {},
+    "pairwise_row_solved_col_not": {
+     "plain": {
+      "plain": 0,
+      "plain-parallel": 1,
+      "pstack": 0,
+      "gstack": 3,
+      "tstack-v4g": 5,
+      "tstack-v4g-opus": 0,
+      "tstack-v4j": 5,
+      "tstack-v4k": 1
+     },
+     "plain-parallel": {
+      "plain": 0,
+      "plain-parallel": 0,
+      "pstack": 0,
+      "gstack": 3,
+      "tstack-v4g": 5,
+      "tstack-v4g-opus": 0,
+      "tstack-v4j": 5,
+      "tstack-v4k": 1
+     },
+     "pstack": {
+      "plain": 0,
+      "plain-parallel": 1,
+      "pstack": 0,
+      "gstack": 3,
+      "tstack-v4g": 5,
+      "tstack-v4g-opus": 0,
+      "tstack-v4j": 5,
+      "tstack-v4k": 1
+     },
+     "gstack": {
+      "plain": 0,
+      "plain-parallel": 1,
+      "pstack": 0,
+      "gstack": 0,
+      "tstack-v4g": 5,
+      "tstack-v4g-opus": 0,
+      "tstack-v4j": 4,
+      "tstack-v4k": 1
+     },
+     "tstack-v4g": {
+      "plain": 0,
+      "plain-parallel": 1,
+      "pstack": 0,
+      "gstack": 3,
+      "tstack-v4g": 0,
+      "tstack-v4g-opus": 0,
+      "tstack-v4j": 3,
+      "tstack-v4k": 1
+     },
+     "tstack-v4g-opus": {
+      "plain": 0,
+      "plain-parallel": 1,
+      "pstack": 0,
+      "gstack": 3,
+      "tstack-v4g": 5,
+      "tstack-v4g-opus": 0,
+      "tstack-v4j": 5,
+      "tstack-v4k": 1
+     },
+     "tstack-v4j": {
+      "plain": 0,
+      "plain-parallel": 1,
+      "pstack": 0,
+      "gstack": 2,
+      "tstack-v4g": 3,
+      "tstack-v4g-opus": 0,
+      "tstack-v4j": 0,
+      "tstack-v4k": 1
+     },
+     "tstack-v4k": {
+      "plain": 0,
+      "plain-parallel": 1,
+      "pstack": 0,
+      "gstack": 3,
+      "tstack-v4g": 5,
+      "tstack-v4g-opus": 0,
+      "tstack-v4j": 5,
+      "tstack-v4k": 0
+     }
+    }
+   }
+  },
+  "RoadmapBench": {
+   "tasks_total": 19,
+   "tasks_graded_for_all_configs": 19,
+   "configs": {
+    "plain": {
+     "public_name": "Plain Claude Code",
+     "graded": 19,
+     "solved": 16,
+     "solve_rate": 0.8421052631578947,
+     "solve_rate_95ci_wilson": [
+      0.6243407235682331,
+      0.9447962896007217
+     ],
+     "mean_reward": 0.8881578947368421,
+     "first_try_solved": 16,
+     "first_try_mean_reward": 0.8881578947368421,
+     "cap_reruns": 2,
+     "timeouts_official": 1,
+     "timeouts_incl_first_tries": 3,
+     "est_cost_per_run": 4.580221052631579,
+     "est_cost_per_solve": 5.4390125000000005,
+     "est_cost_per_solve_haiku_long_upper": 5.4390125000000005,
+     "est_cost_per_solve_95ci_bootstrap": [
+      3.5556882352941175,
+      8.259107692307692
+     ],
+     "est_cost_per_solve_incl_set_aside_first_tries": 6.62594375,
+     "mean_wall_min": 36.322105263157894,
+     "median_wall_min": 16.8,
+     "tokens_total_mean": 7413885.578947368,
+     "tokens_output_mean": 79674.57894736843,
+     "cache_read_share_of_input_side": 0.9642670349594308
+    },
+    "plain-parallel": {
+     "public_name": "Plain + parallel agents",
+     "graded": 19,
+     "solved": 15,
+     "solve_rate": 0.7894736842105263,
+     "solve_rate_95ci_wilson": [
+      0.5666528575973392,
+      0.9149246150840843
+     ],
+     "mean_reward": 0.8513157894736842,
+     "first_try_solved": 15,
+     "first_try_mean_reward": 0.8513157894736842,
+     "cap_reruns": 0,
+     "timeouts_official": 2,
+     "timeouts_incl_first_tries": 2,
+     "est_cost_per_run": 12.106978947368422,
+     "est_cost_per_solve": 15.335506666666667,
+     "est_cost_per_solve_haiku_long_upper": 15.335506666666667,
+     "est_cost_per_solve_95ci_bootstrap": [
+      9.894758823529413,
+      23.65569230769231
+     ],
+     "est_cost_per_solve_incl_set_aside_first_tries": 15.335506666666667,
+     "mean_wall_min": 55.07,
+     "median_wall_min": 49.44,
+     "tokens_total_mean": 10973862.421052631,
+     "tokens_output_mean": 167254.63157894736,
+     "cache_read_share_of_input_side": 0.8946858186395782
+    },
+    "pstack": {
+     "public_name": "pstack",
+     "graded": 19,
+     "solved": 14,
+     "solve_rate": 0.7368421052631579,
+     "solve_rate_95ci_wilson": [
+      0.5120803155892935,
+      0.8819376166045982
+     ],
+     "mean_reward": 0.860672514619883,
+     "first_try_solved": 13,
+     "first_try_mean_reward": 0.8080409356725147,
+     "cap_reruns": 2,
+     "timeouts_official": 2,
+     "timeouts_incl_first_tries": 4,
+     "est_cost_per_run": 9.062126315789474,
+     "est_cost_per_solve": 12.298599999999999,
+     "est_cost_per_solve_haiku_long_upper": 12.298599999999999,
+     "est_cost_per_solve_95ci_bootstrap": [
+      8.0936875,
+      19.778399999999998
+     ],
+     "est_cost_per_solve_incl_set_aside_first_tries": 16.125049999999998,
+     "mean_wall_min": 48.40315789473684,
+     "median_wall_min": 31.05,
+     "tokens_total_mean": 11544617.94736842,
+     "tokens_output_mean": 140983.8947368421,
+     "cache_read_share_of_input_side": 0.9400971888707297
+    },
+    "gstack": {
+     "public_name": "gstack",
+     "graded": 19,
+     "solved": 11,
+     "solve_rate": 0.5789473684210527,
+     "solve_rate_95ci_wilson": [
+      0.36275551465160105,
+      0.7685837960796962
+     ],
+     "mean_reward": 0.7634502923976608,
+     "first_try_solved": 8,
+     "first_try_mean_reward": 0.7938692480359147,
+     "cap_reruns": 7,
+     "timeouts_official": 10,
+     "timeouts_incl_first_tries": 17,
+     "est_cost_per_run": 22.396505263157895,
+     "est_cost_per_solve": 38.684872727272726,
+     "est_cost_per_solve_haiku_long_upper": 38.684872727272726,
+     "est_cost_per_solve_95ci_bootstrap": [
+      27.390193333333333,
+      64.53827142857143
+     ],
+     "est_cost_per_solve_incl_set_aside_first_tries": 53.14791818181818,
+     "mean_wall_min": 102.91263157894737,
+     "median_wall_min": 120.0,
+     "tokens_total_mean": 30515858.52631579,
+     "tokens_output_mean": 354172.05263157893,
+     "cache_read_share_of_input_side": 0.9469445973304965
+    },
+    "tstack-v4g": {
+     "public_name": "HippoStack v4g",
+     "graded": 19,
+     "solved": 10,
+     "solve_rate": 0.5263157894736842,
+     "solve_rate_95ci_wilson": [
+      0.31707482511825114,
+      0.7267049451255145
+     ],
+     "mean_reward": 0.7783625730994151,
+     "first_try_solved": 10,
+     "first_try_mean_reward": 0.7783625730994151,
+     "cap_reruns": 0,
+     "timeouts_official": 1,
+     "timeouts_incl_first_tries": 1,
+     "est_cost_per_run": 2.3999368421052636,
+     "est_cost_per_solve": 4.559880000000001,
+     "est_cost_per_solve_haiku_long_upper": 4.94666,
+     "est_cost_per_solve_95ci_bootstrap": [
+      2.85578,
+      8.63712
+     ],
+     "est_cost_per_solve_incl_set_aside_first_tries": 4.559880000000001,
+     "mean_wall_min": 36.33526315789474,
+     "median_wall_min": 28.43,
+     "tokens_total_mean": 10398014.210526315,
+     "tokens_output_mean": 116232.63157894737,
+     "cache_read_share_of_input_side": 0.9741776832143313
+    },
+    "tstack-v4g-opus": {
+     "public_name": "HippoStack v4g-opus",
+     "graded": 19,
+     "solved": 14,
+     "solve_rate": 0.7368421052631579,
+     "solve_rate_95ci_wilson": [
+      0.5120803155892935,
+      0.8819376166045982
+     ],
+     "mean_reward": 0.8526315789473684,
+     "first_try_solved": 14,
+     "first_try_mean_reward": 0.8526315789473684,
+     "cap_reruns": 3,
+     "timeouts_official": 1,
+     "timeouts_incl_first_tries": 4,
+     "est_cost_per_run": 6.032626315789474,
+     "est_cost_per_solve": 8.187135714285715,
+     "est_cost_per_solve_haiku_long_upper": 8.187135714285715,
+     "est_cost_per_solve_95ci_bootstrap": [
+      5.77741875,
+      12.444019999999998
+     ],
+     "est_cost_per_solve_incl_set_aside_first_tries": 10.435728571428571,
+     "mean_wall_min": 41.212105263157895,
+     "median_wall_min": 33.46,
+     "tokens_total_mean": 8380038.578947368,
+     "tokens_output_mean": 105540.47368421052,
+     "cache_read_share_of_input_side": 0.9527606202911438
+    },
+    "tstack-v4j": {
+     "public_name": "HippoStack v4j",
+     "graded": 19,
+     "solved": 12,
+     "solve_rate": 0.631578947368421,
+     "solve_rate_95ci_wilson": [
+      0.4103915749815672,
+      0.8085072762372616
+     ],
+     "mean_reward": 0.7726045883940621,
+     "first_try_solved": 12,
+     "first_try_mean_reward": 0.7726045883940621,
+     "cap_reruns": 0,
+     "timeouts_official": 1,
+     "timeouts_incl_first_tries": 1,
+     "est_cost_per_run": 2.6675894736842105,
+     "est_cost_per_solve": 4.223683333333333,
+     "est_cost_per_solve_haiku_long_upper": 4.527575,
+     "est_cost_per_solve_95ci_bootstrap": [
+      3.158523076923077,
+      6.0871125
+     ],
+     "est_cost_per_solve_incl_set_aside_first_tries": 4.223683333333333,
+     "mean_wall_min": 35.112631578947365,
+     "median_wall_min": 29.23,
+     "tokens_total_mean": 4933302.631578947,
+     "tokens_output_mean": 83068.21052631579,
+     "cache_read_share_of_input_side": 0.9252951246393365
+    },
+    "tstack-v4k": {
+     "public_name": "HippoStack v4k",
+     "graded": 19,
+     "solved": 15,
+     "solve_rate": 0.7894736842105263,
+     "solve_rate_95ci_wilson": [
+      0.5666528575973392,
+      0.9149246150840843
+     ],
+     "mean_reward": 0.8764619883040936,
+     "first_try_solved": 15,
+     "first_try_mean_reward": 0.8764619883040936,
+     "cap_reruns": 0,
+     "timeouts_official": 5,
+     "timeouts_incl_first_tries": 5,
+     "est_cost_per_run": 7.981357894736843,
+     "est_cost_per_solve": 10.109720000000001,
+     "est_cost_per_solve_haiku_long_upper": 10.230033333333333,
+     "est_cost_per_solve_95ci_bootstrap": [
+      6.678544444444444,
+      15.678208333333332
+     ],
+     "est_cost_per_solve_incl_set_aside_first_tries": 10.109720000000001,
+     "mean_wall_min": 62.59894736842105,
+     "median_wall_min": 57.13,
+     "tokens_total_mean": 7135674.2105263155,
+     "tokens_output_mean": 103559.57894736843,
+     "cache_read_share_of_input_side": 0.8710453929640001
+    }
+   },
+   "paired_vs_plain": {
+    "plain-parallel": {
+     "tasks": 19,
+     "config_solved_plain_not": 0,
+     "plain_solved_config_not": 1,
+     "exact_mcnemar_p": 1.0,
+     "mean_reward_diff": -0.03684210526315789,
+     "mean_reward_diff_95ci_bootstrap": [
+      -0.11052631578947368,
+      0.0
+     ],
+     "wilcoxon_p_reward": 1.0,
+     "mean_cost_diff_usd": 7.526757894736842,
+     "mean_time_diff_min": 18.747894736842106,
+     "cost_ratio_total": 2.6433176059073222,
+     "time_ratio_total": 1.5161566104445603,
+     "exact_mcnemar_p_holm": 1,
+     "wilcoxon_p_reward_holm": 1
+    },
+    "pstack": {
+     "tasks": 19,
+     "config_solved_plain_not": 0,
+     "plain_solved_config_not": 2,
+     "exact_mcnemar_p": 0.5,
+     "mean_reward_diff": -0.027485380116959068,
+     "mean_reward_diff_95ci_bootstrap": [
+      -0.07076023391812866,
+      0.0
+     ],
+     "wilcoxon_p_reward": 0.5,
+     "mean_cost_diff_usd": 4.481905263157895,
+     "mean_time_diff_min": 12.081052631578947,
+     "cost_ratio_total": 1.978534706437979,
+     "time_ratio_total": 1.332608821654205,
+     "exact_mcnemar_p_holm": 1,
+     "wilcoxon_p_reward_holm": 1
+    },
+    "gstack": {
+     "tasks": 19,
+     "config_solved_plain_not": 0,
+     "plain_solved_config_not": 5,
+     "exact_mcnemar_p": 0.0625,
+     "mean_reward_diff": -0.12470760233918128,
+     "mean_reward_diff_95ci_bootstrap": [
+      -0.24312865497076022,
+      -0.03654970760233918
+     ],
+     "wilcoxon_p_reward": 0.03125,
+     "mean_cost_diff_usd": 17.816284210526316,
+     "mean_time_diff_min": 66.59052631578948,
+     "cost_ratio_total": 4.889830644809145,
+     "time_ratio_total": 2.833333333333333,
+     "exact_mcnemar_p_holm": 0.4375,
+     "wilcoxon_p_reward_holm": 0.21875
+    },
+    "tstack-v4g": {
+     "tasks": 19,
+     "config_solved_plain_not": 1,
+     "plain_solved_config_not": 7,
+     "exact_mcnemar_p": 0.0703125,
+     "mean_reward_diff": -0.1097953216374269,
+     "mean_reward_diff_95ci_bootstrap": [
+      -0.25043859649122807,
+      0.05219298245614035
+     ],
+     "wilcoxon_p_reward": 0.1171875,
+     "mean_cost_diff_usd": -2.180284210526316,
+     "mean_time_diff_min": 0.013157894736840984,
+     "cost_ratio_total": 0.5239783876209146,
+     "time_ratio_total": 1.0003622558395642,
+     "exact_mcnemar_p_holm": 0.4375,
+     "wilcoxon_p_reward_holm": 0.703125
+    },
+    "tstack-v4g-opus": {
+     "tasks": 19,
+     "config_solved_plain_not": 0,
+     "plain_solved_config_not": 2,
+     "exact_mcnemar_p": 0.5,
+     "mean_reward_diff": -0.035526315789473684,
+     "mean_reward_diff_95ci_bootstrap": [
+      -0.09078947368421053,
+      0.0
+     ],
+     "wilcoxon_p_reward": 0.5,
+     "mean_cost_diff_usd": 1.4524052631578945,
+     "mean_time_diff_min": 4.89,
+     "cost_ratio_total": 1.3171037481528125,
+     "time_ratio_total": 1.1346287602156147,
+     "exact_mcnemar_p_holm": 1,
+     "wilcoxon_p_reward_holm": 1
+    },
+    "tstack-v4j": {
+     "tasks": 19,
+     "config_solved_plain_not": 1,
+     "plain_solved_config_not": 5,
+     "exact_mcnemar_p": 0.21875,
+     "mean_reward_diff": -0.11555330634278003,
+     "mean_reward_diff_95ci_bootstrap": [
+      -0.30060728744939275,
+      0.06275303643724696
+     ],
+     "wilcoxon_p_reward": 0.234375,
+     "mean_cost_diff_usd": -1.9126315789473685,
+     "mean_time_diff_min": -1.2094736842105271,
+     "cost_ratio_total": 0.5824150064005184,
+     "time_ratio_total": 0.9667014432272648,
+     "exact_mcnemar_p_holm": 1,
+     "wilcoxon_p_reward_holm": 1
+    },
+    "tstack-v4k": {
+     "tasks": 19,
+     "config_solved_plain_not": 0,
+     "plain_solved_config_not": 1,
+     "exact_mcnemar_p": 1.0,
+     "mean_reward_diff": -0.011695906432748537,
+     "mean_reward_diff_95ci_bootstrap": [
+      -0.03508771929824561,
+      0.0
+     ],
+     "wilcoxon_p_reward": 1.0,
+     "mean_cost_diff_usd": 3.401136842105263,
+     "mean_time_diff_min": 26.276842105263157,
+     "cost_ratio_total": 1.7425704574129954,
+     "time_ratio_total": 1.7234394018431578,
+     "exact_mcnemar_p_holm": 1,
+     "wilcoxon_p_reward_holm": 1
+    }
+   },
+   "overlap": {
+    "solved_by_all": 7,
+    "solved_by_none": 2,
+    "solved_by_any": 17,
+    "solved_by_exactly_one": {},
+    "solved_by_others_not_plain": {
+     "dsl-2.1.0": [
+      "tstack-v4g",
+      "tstack-v4j"
+     ]
+    },
+    "pairwise_row_solved_col_not": {
+     "plain": {
+      "plain": 0,
+      "plain-parallel": 1,
+      "pstack": 2,
+      "gstack": 5,
+      "tstack-v4g": 7,
+      "tstack-v4g-opus": 2,
+      "tstack-v4j": 5,
+      "tstack-v4k": 1
+     },
+     "plain-parallel": {
+      "plain": 0,
+      "plain-parallel": 0,
+      "pstack": 2,
+      "gstack": 5,
+      "tstack-v4g": 6,
+      "tstack-v4g-opus": 2,
+      "tstack-v4j": 5,
+      "tstack-v4k": 1
+     },
+     "pstack": {
+      "plain": 0,
+      "plain-parallel": 1,
+      "pstack": 0,
+      "gstack": 3,
+      "tstack-v4g": 5,
+      "tstack-v4g-opus": 1,
+      "tstack-v4j": 3,
+      "tstack-v4k": 0
+     },
+     "gstack": {
+      "plain": 0,
+      "plain-parallel": 1,
+      "pstack": 0,
+      "gstack": 0,
+      "tstack-v4g": 3,
+      "tstack-v4g-opus": 0,
+      "tstack-v4j": 3,
+      "tstack-v4k": 0
+     },
+     "tstack-v4g": {
+      "plain": 1,
+      "plain-parallel": 1,
+      "pstack": 1,
+      "gstack": 2,
+      "tstack-v4g": 0,
+      "tstack-v4g-opus": 1,
+      "tstack-v4j": 1,
+      "tstack-v4k": 1
+     },
+     "tstack-v4g-opus": {
+      "plain": 0,
+      "plain-parallel": 1,
+      "pstack": 1,
+      "gstack": 3,
+      "tstack-v4g": 5,
+      "tstack-v4g-opus": 0,
+      "tstack-v4j": 4,
+      "tstack-v4k": 1
+     },
+     "tstack-v4j": {
+      "plain": 1,
+      "plain-parallel": 2,
+      "pstack": 1,
+      "gstack": 4,
+      "tstack-v4g": 3,
+      "tstack-v4g-opus": 2,
+      "tstack-v4j": 0,
+      "tstack-v4k": 1
+     },
+     "tstack-v4k": {
+      "plain": 0,
+      "plain-parallel": 1,
+      "pstack": 1,
+      "gstack": 4,
+      "tstack-v4g": 6,
+      "tstack-v4g-opus": 2,
+      "tstack-v4j": 4,
+      "tstack-v4k": 0
+     }
+    }
+   }
+  }
+ }
+}

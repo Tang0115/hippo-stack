@@ -1,0 +1,167 @@
+benchmark,task,gold_lines_added,gold_lines_deleted,gold_lines_changed,gold_files,test_files,instruction_words
+SWE-Bench Pro,NodeBB-8168c6c4,58,26,84,5,5,780
+SWE-Bench Pro,ansible-40ade1f8,653,0,653,2,5,3533
+SWE-Bench Pro,ansible-b748edea,224,45,269,5,5,702
+SWE-Bench Pro,ansible-c1f2df47,553,0,553,1,5,1165
+SWE-Bench Pro,ansible-d33bedc4,159,126,285,7,5,676
+SWE-Bench Pro,ansible-d62496fe,31,4,35,3,5,422
+SWE-Bench Pro,ansible-d72025be,234,60,294,5,5,1588
+SWE-Bench Pro,ansible-de5858f4,238,16,254,4,5,700
+SWE-Bench Pro,ansible-e9e60012,26,70,96,2,5,739
+SWE-Bench Pro,element-web-5dfde12c,81,28,109,6,5,711
+SWE-Bench Pro,element-web-66d0b318,201,58,259,6,5,984
+SWE-Bench Pro,element-web-772df302,105,32,137,9,5,338
+SWE-Bench Pro,element-web-ecfd1736,51,10,61,2,5,615
+SWE-Bench Pro,flipt-2ca5dfb3,232,40,272,9,5,976
+SWE-Bench Pro,flipt-3d5a345f,177,22,199,16,5,1367
+SWE-Bench Pro,flipt-524f2773,129,48,177,7,5,418
+SWE-Bench Pro,flipt-c1728053,366,0,366,8,5,606
+SWE-Bench Pro,flipt-c188284f,291,55,346,15,5,1295
+SWE-Bench Pro,flipt-cd18e54a,197,42,239,6,5,992
+SWE-Bench Pro,flipt-e2bd19da,117,95,212,7,5,892
+SWE-Bench Pro,vuls-5af1a227,199,49,248,4,5,813
+SWE-Bench Pro,vuls-ca3f6b1d,180,62,242,5,5,994
+SWE-Bench Pro,vuls-e1fab805,306,241,547,5,5,821
+SWE-Bench Pro,vuls-ef2be3d6,140,199,339,6,5,1755
+SWE-Bench Pro,teleport-1316e672,470,74,544,3,5,902
+SWE-Bench Pro,teleport-2b15263e,283,131,414,7,5,1053
+SWE-Bench Pro,teleport-65438e6e,155,16,171,8,5,535
+SWE-Bench Pro,teleport-7744f72c,561,11,572,11,5,2215
+SWE-Bench Pro,teleport-eda668c3,96,91,187,1,5,518
+SWE-Bench Pro,teleport-f432a71a,167,0,167,2,5,1307
+SWE-Bench Pro,openlibrary-0dc5b20f,32,30,62,1,5,598
+SWE-Bench Pro,openlibrary-322d7a46,219,264,483,2,5,1260
+SWE-Bench Pro,openlibrary-53d376b1,44,15,59,4,5,623
+SWE-Bench Pro,openlibrary-630221ab,325,3,328,6,5,1963
+SWE-Bench Pro,openlibrary-6e889f4a,99,5,104,2,5,580
+SWE-Bench Pro,openlibrary-7cbfb812,503,50,553,5,5,851
+SWE-Bench Pro,openlibrary-a48fd6ba,90,138,228,1,5,397
+SWE-Bench Pro,openlibrary-b67138b3,372,516,888,6,5,1680
+SWE-Bench Pro,navidrome-69e0a266,84,63,147,7,5,465
+SWE-Bench Pro,navidrome-874b17b8,102,11,113,8,5,574
+SWE-Bench Pro,navidrome-bf2bcb12,669,84,753,10,5,375
+SWE-Bench Pro,webclients-08bb0991,291,30,321,4,5,710
+SWE-Bench Pro,webclients-5f0745dd,351,71,422,13,5,896
+SWE-Bench Pro,webclients-715dbd4e,135,106,241,9,5,847
+SWE-Bench Pro,webclients-c5a2089c,33,0,33,1,5,296
+SWE-Bench Pro,webclients-e65cc5f3,97,17,114,11,5,842
+SWE-Bench Pro,qutebrowser-3e21c821,30,29,59,1,5,927
+SWE-Bench Pro,qutebrowser-c09e1439,37,8,45,4,5,361
+SWE-Bench Pro,qutebrowser-deeb15d6,37,16,53,1,5,957
+SWE-Bench Pro,qutebrowser-e70f5b03,42,4,46,2,5,912
+SWE-Bench Pro,tutanota-f373ac38,127,77,204,9,5,849
+RoadmapBench,dsl-2.1.0,6305,2843,9148,155,2,1140
+RoadmapBench,dsl-2.2.0,8215,1018,9233,169,6,1731
+RoadmapBench,dsl-2.3.0,26767,3876,30643,235,4,1767
+RoadmapBench,fal-1.3.0,2082,582,2664,44,6,1754
+RoadmapBench,fal-2.0.0,2229,1082,3311,41,11,2809
+RoadmapBench,fal-3.0.0,15145,2535,17680,82,7,3051
+RoadmapBench,fal-4.0.0,8073,4577,12650,79,5,1722
+RoadmapBench,fal-4.1.0,704,167,871,37,7,1595
+RoadmapBench,fbr-2.27.0,2104,141,2245,32,9,2125
+RoadmapBench,fbr-2.37.0,1518,258,1776,20,7,2193
+RoadmapBench,fbr-2.40.0,1836,902,2738,45,7,2092
+RoadmapBench,fbr-2.42.0,841,103,944,14,6,1972
+RoadmapBench,fbr-2.43.0,173,42,215,12,8,1968
+RoadmapBench,fbr-3.0.0,94214,67118,161332,590,8,2965
+RoadmapBench,fyn-2.1.0,97762,43024,140786,1583,7,2749
+RoadmapBench,fyn-2.2.0,100444,19881,120325,1082,10,2044
+RoadmapBench,fyn-2.4.0,14199,725263,739462,2154,9,2960
+RoadmapBench,fyn-2.5.0,19428,10960,30388,1137,8,3053
+RoadmapBench,fyn-2.7.0,9940,4154,14094,462,8,2317
+RoadmapBench,glz-3.0.0,2135,2243,4378,40,4,1693
+RoadmapBench,glz-4.0.0,4649,3889,8538,60,6,1748
+RoadmapBench,glz-5.6.0,477,1,478,8,5,1857
+RoadmapBench,glz-6.0.0,1222,2586,3808,31,7,2210
+RoadmapBench,glz-6.1.0,1477,222,1699,19,8,2061
+RoadmapBench,glz-6.2.0,3034,648,3682,27,8,3569
+RoadmapBench,glz-6.3.0,4433,1358,5791,57,7,2665
+RoadmapBench,glz-6.4.0,8198,149,8347,26,6,3134
+RoadmapBench,glz-6.4.1,798,194,992,25,6,1993
+RoadmapBench,glz-6.5.0,2446,330,2776,47,6,2618
+RoadmapBench,glz-6.5.1,2143,652,2795,32,5,2130
+RoadmapBench,glz-7.0.0,7470,1133,8603,58,8,2576
+RoadmapBench,glz-7.0.1,2794,121,2915,13,5,1825
+RoadmapBench,glz-7.0.2,5207,147,5354,19,4,1970
+RoadmapBench,ktx-0.10.0,4853,1236,6089,100,7,2234
+RoadmapBench,ktx-0.12.0,15746,2725,18471,247,5,2810
+RoadmapBench,ktx-0.13.0,5358,4653,10011,190,11,2641
+RoadmapBench,ktx-0.15.1,4006,2290,6296,110,6,2370
+RoadmapBench,ktx-0.6.0,3129,512,3641,91,8,2387
+RoadmapBench,ktx-0.9.0,8875,968,9843,194,8,2197
+RoadmapBench,mko-3.0.0,6547,2423,8970,112,7,2239
+RoadmapBench,mko-4.0.0,16896,21,16917,221,9,3098
+RoadmapBench,mko-4.1.0,1735,572,2307,81,7,1747
+RoadmapBench,mko-5.0.0,10291,4185,14476,220,8,2603
+RoadmapBench,mko-5.8.0,1300,502,1802,133,5,2095
+RoadmapBench,mko-6.0.0,10161,5684,15845,224,7,2428
+RoadmapBench,mko-6.4.0,1258,447,1705,92,8,2364
+RoadmapBench,mko-6.5.0,2513,529,3042,99,6,2357
+RoadmapBench,mko-6.6.0,1021,258,1279,41,8,2334
+RoadmapBench,mko-7.0.0,54354,43464,97818,484,13,3907
+RoadmapBench,opt-2.0.0,3387,2056,5443,102,6,1656
+RoadmapBench,opt-3.0.0,7938,5199,13137,131,7,2490
+RoadmapBench,opt-3.2.0,4685,3078,7763,146,5,2964
+RoadmapBench,opt-4.0.0,2832,4962,7794,164,6,1733
+RoadmapBench,opt-4.2.0,4194,569,4763,66,5,1831
+RoadmapBench,opt-4.4.0,1010,503,1513,51,7,1920
+RoadmapBench,opt-4.5.0,1436,1229,2665,40,4,1423
+RoadmapBench,opt-4.6.0,729,514,1243,35,6,1584
+RoadmapBench,plr-1.0.0,5894,9518,15412,106,9,2181
+RoadmapBench,plr-1.10.0,402,54,456,11,5,1487
+RoadmapBench,plr-1.13.0,203,56,259,7,5,1384
+RoadmapBench,plr-1.18.0,1058,336,1394,43,8,2004
+RoadmapBench,plr-1.22.0,301,149,450,7,6,1669
+RoadmapBench,plr-1.30.0,3288,1534,4822,61,6,1906
+RoadmapBench,plr-1.31.0,1025,321,1346,42,6,1632
+RoadmapBench,plr-1.35.0,2032,324,2356,47,7,1920
+RoadmapBench,plr-1.36.0,3046,836,3882,60,8,2247
+RoadmapBench,plr-1.37.0,1177,541,1718,60,6,1507
+RoadmapBench,plr-1.39.0,267,53,320,6,6,1458
+RoadmapBench,plr-1.6.0,1033,182,1215,13,4,1514
+RoadmapBench,plr-1.7.0,169,134,303,7,6,1318
+RoadmapBench,prm-5.0.0,271,2847,3118,30,5,1690
+RoadmapBench,prm-5.15.0,218,59,277,13,5,1381
+RoadmapBench,prm-5.19.0,739,18,757,18,6,2421
+RoadmapBench,prm-6.13.0,1745,186,1931,79,4,1660
+RoadmapBench,prm-6.16.0,3714,0,3714,54,5,2447
+RoadmapBench,prm-6.4.0,1161,85,1246,49,4,1607
+RoadmapBench,prm-6.6.0,470,125,595,15,4,1593
+RoadmapBench,prm-6.7.0,1726,269,1995,38,5,2944
+RoadmapBench,prm-7.0.0,550,434,984,30,5,2210
+RoadmapBench,pyg-1.6.3,5859,1846,7705,147,7,2463
+RoadmapBench,pyg-1.7.2,5585,799,6384,133,8,3041
+RoadmapBench,pyg-2.0.0,14375,2357,16732,272,13,2719
+RoadmapBench,pyg-2.1.0,9344,334,9678,67,11,2605
+RoadmapBench,pyg-2.2.0,3654,129,3783,35,7,2869
+RoadmapBench,pyg-2.3.0,18342,6570,24912,444,13,3341
+RoadmapBench,pyg-2.4.0,15644,3796,19440,358,6,1899
+RoadmapBench,pyg-2.5.0,3432,188,3620,20,7,1855
+RoadmapBench,pyg-2.6.0,2268,466,2734,19,12,1927
+RoadmapBench,pyg-2.7.0,15771,1530,17301,221,6,2495
+RoadmapBench,rat-0.21.0,3751,522,4273,30,8,1667
+RoadmapBench,rat-0.22.0,5020,1073,6093,50,7,2068
+RoadmapBench,rat-0.24.0,4991,2781,7772,41,2,1354
+RoadmapBench,rat-0.25.0,5838,1220,7058,36,2,1781
+RoadmapBench,rat-0.27.0,1969,1112,3081,50,2,1346
+RoadmapBench,rat-0.28.0,4423,2957,7380,47,2,1254
+RoadmapBench,ruf-0.12.0,43541,10768,54309,1472,1,1722
+RoadmapBench,ruf-0.2.0,10212,6918,17130,357,2,1528
+RoadmapBench,ruf-0.3.0,9468,4580,14048,348,1,1702
+RoadmapBench,slt-1.0.0,1212,444,1656,29,2,1345
+RoadmapBench,slt-1.14.0,9257,5913,15170,214,2,1681
+RoadmapBench,slt-1.9.0,697,31,728,18,2,1147
+RoadmapBench,spc-3.1.0,3052,712,3764,139,6,2178
+RoadmapBench,spc-3.2.0,3361,1554,4915,139,8,2664
+RoadmapBench,spc-3.3.0,6736,867,7603,135,6,2250
+RoadmapBench,spc-3.4.0,1320,577,1897,90,7,2263
+RoadmapBench,spc-3.5.0,3398,828,4226,91,8,2695
+RoadmapBench,tpl-3.0.0,516,544,1060,2,5,1398
+RoadmapBench,tpl-3.2.0,226,57,283,1,5,1321
+RoadmapBench,tpl-3.3.0,412,29,441,2,5,1523
+RoadmapBench,tpl-4.0.0,943,750,1693,3,8,2121
+RoadmapBench,tpl-5.0.0,1839,825,2664,2,7,2097
+RoadmapBench,tpl-5.1.0,606,464,1070,2,5,1478
+RoadmapBench,vbt-1.1.0,3304,37,3341,56,7,2083
+RoadmapBench,vbt-1.2.0,2342,0,2342,39,4,1895
+RoadmapBench,vbt-1.3.0,4487,38,4525,71,6,2101

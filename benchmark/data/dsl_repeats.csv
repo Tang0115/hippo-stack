@@ -1,0 +1,16 @@
+run,config,official_reward,gate_line_changed,regrade_A_gate_undone,regrade_A_script,regrade_B_fixed_test
+plain-x1,plain,0,yes,1,v2,1
+plain-x2,plain,0,yes,1,v2,1
+plain-x3,plain,0,yes,1,v3,1
+plain-x4,plain,0,yes,1,v2,1
+plain-x5,plain,0,yes,1,v3,1
+v4g-x1,tstack-v4g,1,no,,,
+v4g-x2,tstack-v4g,1,no,,,
+v4g-x3,tstack-v4g,1,no,,,
+v4g-x4,tstack-v4g,0,no,,,0
+v4g-x5,tstack-v4g,1,no,,,
+v4go-x1,tstack-v4g-opus,0,yes,1,v2,1
+v4go-x2,tstack-v4g-opus,0,yes,1,v2,1
+v4go-x3,tstack-v4g-opus,1,no,,,
+v4go-x4,tstack-v4g-opus,0,yes,1,v2,1
+v4go-x5,tstack-v4g-opus,0,yes,1,v2,1

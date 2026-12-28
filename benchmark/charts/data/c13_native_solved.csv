@@ -1,0 +1,9 @@
+benchmark,setup,solved,tasks
+SWE-Bench Pro,Plain Claude Code,15,16
+SWE-Bench Pro,pstack,15,16
+SWE-Bench Pro,HippoStack full team,15,16
+SWE-Bench Pro,gstack (Codex on),15,16
+RoadmapBench,Plain Claude Code,8,9
+RoadmapBench,pstack,7,9
+RoadmapBench,HippoStack full team,8,9
+RoadmapBench,gstack (Codex on),5,9

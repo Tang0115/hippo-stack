@@ -1,0 +1,411 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1224pt" height="720pt" viewBox="0 0 1224 720" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.0, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 720 
+L 1224 720 
+L 1224 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 37.44 172.8 
+L 149.76 172.8 
+Q 158.4 172.8 158.4 164.16 
+L 158.4 116.64 
+Q 158.4 108 149.76 108 
+L 37.44 108 
+Q 28.8 108 28.8 116.64 
+L 28.8 164.16 
+Q 28.8 172.8 37.44 172.8 
+z
+" clip-path="url(#pd2ba70497c)" style="fill: #f5f5f5; stroke: #d0d0d0; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 239.04 187.2 
+L 509.76 187.2 
+Q 518.4 187.2 518.4 178.56 
+L 518.4 102.24 
+Q 518.4 93.6 509.76 93.6 
+L 239.04 93.6 
+Q 230.4 93.6 230.4 102.24 
+L 230.4 178.56 
+Q 230.4 187.2 239.04 187.2 
+z
+" clip-path="url(#pd2ba70497c)" style="fill: #ffffff; stroke: #191919; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 699.84 187.2 
+L 1186.56 187.2 
+Q 1195.2 187.2 1195.2 178.56 
+L 1195.2 102.24 
+Q 1195.2 93.6 1186.56 93.6 
+L 699.84 93.6 
+Q 691.2 93.6 691.2 102.24 
+L 691.2 178.56 
+Q 691.2 187.2 699.84 187.2 
+z
+" clip-path="url(#pd2ba70497c)" style="fill: #ffffff; stroke-dasharray: 5.2,3.9; stroke-dashoffset: 0; stroke: #9a9a9a; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 37.44 388.8 
+L 380.16 388.8 
+Q 388.8 388.8 388.8 380.16 
+L 388.8 289.44 
+Q 388.8 280.8 380.16 280.8 
+L 37.44 280.8 
+Q 28.8 280.8 28.8 289.44 
+L 28.8 380.16 
+Q 28.8 388.8 37.44 388.8 
+z
+" clip-path="url(#pd2ba70497c)" style="fill: #eaf3fd; stroke: #257de0; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 37.44 547.2 
+L 380.16 547.2 
+Q 388.8 547.2 388.8 538.56 
+L 388.8 455.04 
+Q 388.8 446.4 380.16 446.4 
+L 37.44 446.4 
+Q 28.8 446.4 28.8 455.04 
+L 28.8 538.56 
+Q 28.8 547.2 37.44 547.2 
+z
+" clip-path="url(#pd2ba70497c)" style="fill: #ffffff; stroke: #191919; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 440.64 345.6 
+L 783.36 345.6 
+Q 792 345.6 792 336.96 
+L 792 289.44 
+Q 792 280.8 783.36 280.8 
+L 440.64 280.8 
+Q 432 280.8 432 289.44 
+L 432 336.96 
+Q 432 345.6 440.64 345.6 
+z
+" clip-path="url(#pd2ba70497c)" style="fill: #ffffff; stroke: #191919; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 440.64 460.8 
+L 783.36 460.8 
+Q 792 460.8 792 452.16 
+L 792 383.04 
+Q 792 374.4 783.36 374.4 
+L 440.64 374.4 
+Q 432 374.4 432 383.04 
+L 432 452.16 
+Q 432 460.8 440.64 460.8 
+z
+" clip-path="url(#pd2ba70497c)" style="fill: #eaf3fd; stroke: #257de0; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 440.64 547.2 
+L 783.36 547.2 
+Q 792 547.2 792 538.56 
+L 792 491.04 
+Q 792 482.4 783.36 482.4 
+L 440.64 482.4 
+Q 432 482.4 432 491.04 
+L 432 538.56 
+Q 432 547.2 440.64 547.2 
+z
+" clip-path="url(#pd2ba70497c)" style="fill: #ffffff; stroke: #191919; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 843.84 345.6 
+L 1186.56 345.6 
+Q 1195.2 345.6 1195.2 336.96 
+L 1195.2 289.44 
+Q 1195.2 280.8 1186.56 280.8 
+L 843.84 280.8 
+Q 835.2 280.8 835.2 289.44 
+L 835.2 336.96 
+Q 835.2 345.6 843.84 345.6 
+z
+" clip-path="url(#pd2ba70497c)" style="fill: #ffffff; stroke: #191919; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 843.84 460.8 
+L 1186.56 460.8 
+Q 1195.2 460.8 1195.2 452.16 
+L 1195.2 383.04 
+Q 1195.2 374.4 1186.56 374.4 
+L 843.84 374.4 
+Q 835.2 374.4 835.2 383.04 
+L 835.2 452.16 
+Q 835.2 460.8 843.84 460.8 
+z
+" clip-path="url(#pd2ba70497c)" style="fill: #eaf3fd; stroke: #257de0; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 843.84 547.2 
+L 1186.56 547.2 
+Q 1195.2 547.2 1195.2 538.56 
+L 1195.2 491.04 
+Q 1195.2 482.4 1186.56 482.4 
+L 843.84 482.4 
+Q 835.2 482.4 835.2 491.04 
+L 835.2 538.56 
+Q 835.2 547.2 843.84 547.2 
+z
+" clip-path="url(#pd2ba70497c)" style="fill: #ffffff; stroke: #191919; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 37.44 655.2 
+L 1186.56 655.2 
+Q 1195.2 655.2 1195.2 646.56 
+L 1195.2 591.84 
+Q 1195.2 583.2 1186.56 583.2 
+L 37.44 583.2 
+Q 28.8 583.2 28.8 591.84 
+L 28.8 646.56 
+Q 28.8 655.2 37.44 655.2 
+z
+" clip-path="url(#pd2ba70497c)" style="fill: #ffffff; stroke: #191919; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 18 702.72 
+L 33.84 702.72 
+Q 37.44 702.72 37.44 699.12 
+L 37.44 693.36 
+Q 37.44 689.76 33.84 689.76 
+L 18 689.76 
+Q 14.4 689.76 14.4 693.36 
+L 14.4 699.12 
+Q 14.4 702.72 18 702.72 
+z
+" clip-path="url(#pd2ba70497c)" style="fill: #eaf3fd; stroke: #257de0; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 162 702.72 
+L 177.84 702.72 
+Q 181.44 702.72 181.44 699.12 
+L 181.44 693.36 
+Q 181.44 689.76 177.84 689.76 
+L 162 689.76 
+Q 158.4 689.76 158.4 693.36 
+L 158.4 699.12 
+Q 158.4 702.72 162 702.72 
+z
+" clip-path="url(#pd2ba70497c)" style="fill: #ffffff; stroke-dasharray: 5.2,3.9; stroke-dashoffset: 0; stroke: #9a9a9a; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 17px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #191919" x="14.4" y="34.575" transform="rotate(-0 14.4 34.575)">HippoStack: a Haiku manager, three ways to staff the job</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 12.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #666666" x="14.4" y="56.54" transform="rotate(-0 14.4 56.54)">The router sends almost every job to the "solo" lane. The three versions tested differ only in who writes the code.</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="93.6" y="145.327" transform="rotate(-0 93.6 145.327)">The task</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="374.4" y="120.675" transform="rotate(-0 374.4 120.675)">Router · Haiku 5.5 session</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #666666" transform="translate(304.428789 138.712883)">solo lane for anything up to</text>
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #666666" transform="translate(339.785898 157.938727)">about 30 files</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #9a9a9a" x="943.2" y="120.675" transform="rotate(-0 943.2 120.675)">Chain lane: Fable CTO → Opus manager → Sonnet developers</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #9a9a9a" x="943.2" y="138.712883" transform="rotate(-0 943.2 138.712883)">for big jobs that split into parallel parts · never ran in 66 tasks</text>
+   </g>
+   <g id="patch_16">
+    <path d="M 160.399512 140.4 
+Q 194.397857 140.4 226.942758 140.4 
+" style="fill: none; stroke: #666666; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 221.342758 137.6 
+L 226.942758 140.4 
+L 221.342758 143.2 
+z
+" style="fill: #666666; stroke: #666666; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 520.40127 140.4 
+Q 604.801164 140.4 687.747614 140.4 
+" style="fill: none; stroke-dasharray: 5.2,3.9; stroke-dashoffset: 0; stroke: #9a9a9a; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 682.147614 137.6 
+L 687.747614 140.4 
+L 682.147614 143.2 
+z
+" style="fill: #9a9a9a; stroke-dasharray: 5.2,3.9; stroke-dashoffset: 0; stroke: #9a9a9a; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="text_8">
+    <text style="font-style: italic; font-size: 11px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #9a9a9a" x="604.8" y="130.857" transform="rotate(-0 604.8 130.857)">big jobs only</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="208.8" y="244.8" transform="rotate(-0 208.8 244.8)">v4g</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="612" y="244.8" transform="rotate(-0 612 244.8)">v4j</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="1015.2" y="244.8" transform="rotate(-0 1015.2 244.8)">v4k</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="208.8" y="307.875" transform="rotate(-0 208.8 307.875)">Lead · Haiku 5.5</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #666666" transform="translate(155.67 327.052102)">writes the code itself</text>
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #666666" transform="translate(155.555898 344.022867)">and writes the report</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="208.8" y="473.475" transform="rotate(-0 208.8 473.475)">Reviewer · Fable 5.2</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #666666" transform="translate(131.877578 491.875852)">reads the diff once, at the end</text>
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #666666" transform="translate(157.892734 509.719898)">(38 of 47 SWE runs)</text>
+   </g>
+   <g id="patch_18">
+    <path d="M 208.8 390.800391 
+Q 208.8 417.6008 208.8 442.947766 
+" style="fill: none; stroke: #666666; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 211.6 437.347766 
+L 208.8 442.947766 
+L 206 437.347766 
+z
+" style="fill: #666666; stroke: #666666; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="text_16">
+    <text style="font-style: italic; font-size: 11px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #666666" x="217.44" y="423.897" transform="rotate(-0 217.44 423.897)">diff</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="612" y="307.875" transform="rotate(-0 612 307.875)">Lead · Haiku 5.5</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="612" y="325.982063" transform="rotate(-0 612 325.982063)">briefs, checks, reports</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="612" y="401.475" transform="rotate(-0 612 401.475)">Developer · Sonnet 5.6</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #666666" transform="translate(534.47293 419.633273)">writes the code (the lead did it</text>
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #666666" transform="translate(536.593242 437.719898)">himself in 16 of 47 SWE runs)</text>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="612" y="509.475" transform="rotate(-0 612 509.475)">Reviewer · Fable 5.2</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="612" y="528.674562" transform="rotate(-0 612 528.674562)">20 of 47 SWE runs</text>
+   </g>
+   <g id="patch_19">
+    <path d="M 612 347.600391 
+Q 612 360.000771 612 370.947708 
+" style="fill: none; stroke: #666666; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 614.8 365.347708 
+L 612 370.947708 
+L 609.2 365.347708 
+z
+" style="fill: #666666; stroke: #666666; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 612 462.80127 
+Q 612 471.602994 612 478.951275 
+" style="fill: none; stroke: #666666; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 614.8 473.351275 
+L 612 478.951275 
+L 609.2 473.351275 
+z
+" style="fill: #666666; stroke: #666666; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="text_23">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="1015.2" y="307.875" transform="rotate(-0 1015.2 307.875)">Lead · Haiku 5.5</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="1015.2" y="326.275852" transform="rotate(-0 1015.2 326.275852)">forwards the exact words, checks</text>
+   </g>
+   <g id="text_25">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="1015.2" y="401.475" transform="rotate(-0 1015.2 401.475)">Developer · Opus 5.6</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #666666" transform="translate(948.960898 419.536242)">plans and writes the code</text>
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #666666" transform="translate(909.646172 437.719898)">(45 of 47 SWE, 19 of 19 RoadmapBench)</text>
+   </g>
+   <g id="text_27">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="1015.2" y="509.475" transform="rotate(-0 1015.2 509.475)">Hands-off hook</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="1015.2" y="527.582063" transform="rotate(-0 1015.2 527.582063)">keeps the lead out of the code while a job is open</text>
+   </g>
+   <g id="patch_21">
+    <path d="M 1015.2 347.600391 
+Q 1015.2 360.000771 1015.2 370.947708 
+" style="fill: none; stroke: #666666; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 1018 365.347708 
+L 1015.2 370.947708 
+L 1012.4 365.347708 
+z
+" style="fill: #666666; stroke: #666666; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 372.466956 187.721082 
+Q 291.598707 209.520348 212.13381 230.941321 
+" style="fill: none; stroke: #666666; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 218.269572 232.18728 
+L 212.13381 230.941321 
+L 216.812035 226.780286 
+z
+" style="fill: #666666; stroke: #666666; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 376.36864 187.569866 
+Q 493.200965 209.520181 608.604838 231.202121 
+" style="fill: none; stroke: #666666; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 603.618146 227.416238 
+L 608.604838 231.202121 
+L 602.584116 232.919944 
+z
+" style="fill: #666666; stroke: #666666; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 376.399567 187.339296 
+Q 694.80312 209.520217 1011.756743 231.600133 
+" style="fill: none; stroke: #666666; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 1006.364866 228.417733 
+L 1011.756743 231.600133 
+L 1005.975697 234.004194 
+z
+" style="fill: #666666; stroke: #666666; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="text_29">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="612" y="610.275" transform="rotate(-0 612 610.275)">Every version: job hooks</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="612" y="628.364094" transform="rotate(-0 612 628.364094)">open a job folder at the start; at the end, refuse to finish until proof files and a report exist (the 10-second hooks often timed out under load, and then nothing was checked)</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #666666" x="43.2" y="700.48925" transform="rotate(-0 43.2 700.48925)">writes the code</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 11.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #666666" x="187.2" y="700.48925" transform="rotate(-0 187.2 700.48925)">designed, but did not run in this benchmark</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pd2ba70497c">
+   <rect x="0" y="0" width="1224" height="720"/>
+  </clipPath>
+ </defs>
+</svg>

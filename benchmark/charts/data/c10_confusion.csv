@@ -1,0 +1,4 @@
+case,failed_escalated,failed_missed,solved_escalated,solved_not_escalated,precision,recall
+"RoadmapBench, signal: time cap",1,8,0,10,1.0,0.1111111111111111
+"RoadmapBench, signal: cap or admits gaps",2,7,1,9,0.6666666666666666,0.2222222222222222
+"SWE-Bench Pro, signal: cap or admits gaps",0,6,4,37,0.0,0.0

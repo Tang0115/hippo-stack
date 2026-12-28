@@ -1,0 +1,25 @@
+benchmark,model,setup,pp_vs_plain,n,ci_low,ci_high
+SWE-Bench Pro,Haiku 5.5,tstack,0.0,47,,
+SWE-Bench Pro,Haiku 5.5,pstack-cc,-4.44,45,,
+SWE-Bench Pro,Haiku 5.5,gstack,-2.13,47,,
+SWE-Bench Pro,Haiku 5.5,pooled,-2.16,139,-0.0797,0.0365
+SWE-Bench Pro,Sonnet 5.6,tstack,-2.13,47,,
+SWE-Bench Pro,Sonnet 5.6,pstack-cc,-6.38,47,,
+SWE-Bench Pro,Sonnet 5.6,gstack,-12.77,47,,
+SWE-Bench Pro,Sonnet 5.6,pooled,-7.09,141,-0.1348,-0.0213
+SWE-Bench Pro,Opus 5.6,tstack,0.0,47,,
+SWE-Bench Pro,Opus 5.6,pstack-cc,-4.26,47,,
+SWE-Bench Pro,Opus 5.6,gstack,-6.38,47,,
+SWE-Bench Pro,Opus 5.6,pooled,-3.55,141,-0.078,-0.0071
+RoadmapBench,Haiku 5.5,tstack,0.0,19,,
+RoadmapBench,Haiku 5.5,pstack-cc,-5.26,19,,
+RoadmapBench,Haiku 5.5,gstack,-26.32,19,,
+RoadmapBench,Haiku 5.5,pooled,-10.53,57,-0.2456,0.0175
+RoadmapBench,Sonnet 5.6,tstack,5.26,19,,
+RoadmapBench,Sonnet 5.6,pstack-cc,-5.26,19,,
+RoadmapBench,Sonnet 5.6,gstack,-36.84,19,,
+RoadmapBench,Sonnet 5.6,pooled,-12.28,57,-0.2982,0.0526
+RoadmapBench,Opus 5.6,tstack,-10.53,19,,
+RoadmapBench,Opus 5.6,pstack-cc,-15.79,19,,
+RoadmapBench,Opus 5.6,gstack,-26.32,19,,
+RoadmapBench,Opus 5.6,pooled,-17.54,57,-0.3333,-0.0526

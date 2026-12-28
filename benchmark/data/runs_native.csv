@@ -1,0 +1,224 @@
+bench,task,arm,reward_official,reward,solved,corrected,endedBy,wall_min,tokens_m,est_cost_usd,codex_tokens,subagents,captured_from,lane,grade_min,at
+RoadmapBench,dsl-2.1.0,plain-full,0,0,0,0,done,12.6,2.23,2.18,0,0,checkout,main,1.0,2026-12-27T02:26:14.226Z
+RoadmapBench,dsl-2.1.0,pstack-cc-full,0,0,0,0,done,96.4,24.71,11.49,0,1,checkout,main,0.9,2026-12-27T15:22:06.824Z
+RoadmapBench,dsl-2.1.0,tstack-full,0,0,0,0,done,75.1,24.9,19.91,0,6,tstack/20261227-1847-use-the-full-team,main,1.3,2026-12-27T20:02:41.118Z
+RoadmapBench,dsl-2.2.0,plain-full,1,1,1,0,done,72.6,8.01,5.38,0,0,checkout,main,1.2,2026-12-27T02:59:41.497Z
+RoadmapBench,dsl-2.2.0,pstack-cc-full,1,1,1,0,done,151.6,30.71,34.32,0,3,checkout,main,1.0,2026-12-27T16:17:17.473Z
+RoadmapBench,dsl-2.2.0,tstack-full,1,1,1,0,done,97.1,32.2,24.97,0,6,tstack/20261227-1827-use-the-full-team,main,1.0,2026-12-27T20:04:39.974Z
+RoadmapBench,fal-1.3.0,gstack-full,0.6666666666666666,0.6666666666666666,0,0,done,89.1,30.07,21.32,1452070,7,checkout,main,0.2,2026-12-27T15:15:49.903Z
+RoadmapBench,fal-1.3.0,plain-full,1,1,1,0,done,6.6,1.0,2.01,0,0,checkout,main,0.4,2026-12-27T01:16:49.856Z
+RoadmapBench,fal-1.3.0,pstack-cc-full,1,1,1,0,done,14.3,5.35,6.51,0,2,checkout,main,0.2,2026-12-27T01:29:36.618Z
+RoadmapBench,fal-1.3.0,tstack-full,1,1,1,0,done,54.8,16.1,19.77,0,8,checkout,main,0.1,2026-12-27T19:22:21.462Z
+RoadmapBench,fal-2.0.0,plain-full,1,1,1,0,done,12.9,3.78,3.57,0,0,checkout,main,0.2,2026-12-27T15:49:03.199Z
+RoadmapBench,fal-2.0.0,pstack-cc-full,1,1,1,0,done,18.7,8.33,8.68,0,3,checkout,main,0.3,2026-12-27T15:43:39.877Z
+RoadmapBench,fal-2.0.0,tstack-full,1,1,1,0,done,42.9,17.25,21.51,0,9,checkout,main,0.2,2026-12-27T20:36:45.507Z
+RoadmapBench,fbr-2.27.0,gstack-full,1,1,1,0,done,104.3,28.91,20.69,815881,7,checkout,main,1.5,2026-12-27T02:51:14.007Z
+RoadmapBench,fbr-2.27.0,plain-full,1,1,1,0,done,9.0,1.36,1.57,0,0,checkout,main,1.6,2026-12-27T01:05:11.624Z
+RoadmapBench,fbr-2.27.0,pstack-cc-full,1,1,1,0,done,17.4,2.46,3.62,0,1,checkout,main,1.9,2026-12-27T01:15:11.459Z
+RoadmapBench,fbr-2.27.0,tstack-full,1,1,1,0,done,38.9,13.02,13.5,0,6,checkout,main,2.1,2026-12-27T19:06:29.969Z
+RoadmapBench,fbr-2.37.0,plain-full,1,1,1,0,done,13.5,1.35,1.66,0,0,checkout,main,0.9,2026-12-27T15:18:12.581Z
+RoadmapBench,fbr-2.37.0,pstack-cc-full,1,1,1,0,done,18.2,3.84,5.1,0,2,checkout,main,0.9,2026-12-27T15:22:46.029Z
+RoadmapBench,fbr-2.37.0,tstack-full,0.25,0.25,0,0,done,35.4,9.43,12.56,0,7,tstack/20261227-1946-use-the-full-team,main,1.0,2026-12-27T20:22:11.872Z
+RoadmapBench,fyn-2.1.0,gstack-full,0.7,0.7,0,0,done,96.3,31.94,22.39,15702,6,checkout,main,0.6,2026-12-27T15:23:03.301Z
+RoadmapBench,fyn-2.1.0,plain-full,0.7,0.7,0,0,done,21.5,4.25,4.84,0,0,checkout,main,0.7,2026-12-27T01:51:16.120Z
+RoadmapBench,fyn-2.1.0,pstack-cc-full,0.7,0.7,0,0,done,26.1,11.33,11.74,0,4,checkout,main,0.7,2026-12-27T01:47:02.224Z
+RoadmapBench,fyn-2.1.0,tstack-full,1,1,1,0,done,51.1,20.6,17.19,0,8,checkout,main,0.6,2026-12-27T19:18:45.387Z
+RoadmapBench,glz-3.0.0,plain-full,1,1,1,0,done,44.7,15.84,7.08,0,0,checkout,main,0.3,2026-12-27T01:34:11.487Z
+RoadmapBench,glz-3.0.0,pstack-cc-full,1,1,1,0,done,43.6,10.84,6.78,0,0,checkout,main,0.3,2026-12-27T01:33:08.325Z
+RoadmapBench,glz-3.0.0,tstack-full,1,1,1,0,done,238.4,58.45,31.82,0,9,tstack/20261227-1827-use-the-full-team,main,0.2,2026-12-27T22:26:01.494Z
+RoadmapBench,ktx-0.10.0,gstack-full,0.7272727272727273,0.7272727272727273,0,0,done,70.2,30.76,21.54,15702,7,checkout,main,2.0,2026-12-27T14:56:57.869Z
+RoadmapBench,ktx-0.10.0,plain-full,1,1,1,0,done,12.5,0.78,1.53,0,0,checkout,main,1.0,2026-12-27T13:58:09.328Z
+RoadmapBench,ktx-0.10.0,pstack-cc-full,1,1,1,0,done,22.0,3.43,5.65,0,2,checkout,main,0.9,2026-12-27T02:56:31.202Z
+RoadmapBench,ktx-0.10.0,tstack-full,1,1,1,0,done,41.3,13.74,13.45,0,6,checkout,main,1.0,2026-12-27T19:57:02.545Z
+RoadmapBench,mko-3.0.0,plain-full,0.625,0.625,0,0,done,42.8,7.42,5.07,0,0,checkout,main,1.4,2026-12-27T14:28:29.664Z
+RoadmapBench,mko-3.0.0,pstack-cc-full,0.875,0.875,0,0,done,37.7,9.98,6.01,0,0,checkout,main,1.0,2026-12-27T14:23:20.601Z
+RoadmapBench,mko-3.0.0,tstack-full,0.375,0.375,0,0,done,103.4,30.74,23.94,0,8,tstack/20261227-1918-use-the-full-team-foundations,main,1.2,2026-12-27T21:02:19.469Z
+RoadmapBench,opt-2.0.0,plain-full,1,1,1,0,done,18.2,2.21,2.13,0,0,checkout,main,0.7,2026-12-27T15:36:32.258Z
+RoadmapBench,opt-2.0.0,pstack-cc-full,1,1,1,0,done,25.4,3.81,4.01,0,1,checkout,main,0.9,2026-12-27T15:48:16.382Z
+RoadmapBench,opt-2.0.0,tstack-full,1,1,1,0,done,72.0,16.99,12.78,0,7,checkout,main,0.9,2026-12-27T21:01:10.717Z
+RoadmapBench,plr-1.0.0,plain-full,0,0,0,0,done,70.0,17.43,7.56,0,0,checkout,main,0.3,2026-12-27T01:59:37.338Z
+RoadmapBench,plr-1.0.0,pstack-cc-full,0,0,0,0,done,57.0,13.12,11.05,0,2,checkout,main,0.2,2026-12-27T01:46:35.084Z
+RoadmapBench,plr-1.0.0,tstack-full,0,0,0,0,done,79.0,27.22,19.43,0,7,checkout,main,0.3,2026-12-27T19:46:38.946Z
+RoadmapBench,prm-5.0.0,gstack-full,0.625,0.625,0,0,cap,240.0,56.71,37.33,476368,10,checkout,main,2.1,2026-12-27T18:23:39.419Z
+RoadmapBench,prm-5.0.0,plain-full,1,1,1,0,done,79.0,8.83,5.92,0,0,checkout,main,3.7,2026-12-27T15:47:40.198Z
+RoadmapBench,prm-5.0.0,pstack-cc-full,1,1,1,0,done,98.2,14.56,7.11,0,0,checkout,main,1.9,2026-12-27T16:40:37.319Z
+RoadmapBench,prm-5.0.0,tstack-full,1,1,1,0,done,140.8,42.93,25.21,0,8,tstack/20261227-1922-use-the-full-team,main,1.9,2026-12-27T21:43:19.822Z
+RoadmapBench,pyg-1.6.3,gstack-full,1,1,1,0,done,77.6,25.17,18.49,15702,7,checkout,main,1.0,2026-12-27T15:04:19.086Z
+RoadmapBench,pyg-1.6.3,plain-full,1,1,1,0,done,10.4,0.61,1.63,0,0,checkout,main,1.0,2026-12-27T02:35:07.586Z
+RoadmapBench,pyg-1.6.3,pstack-cc-full,0.8888888888888888,0.8888888888888888,0,0,done,16.1,3.16,4.17,0,3,checkout,main,0.8,2026-12-27T02:34:24.504Z
+RoadmapBench,pyg-1.6.3,tstack-full,1,1,1,0,done,54.3,10.19,14.71,0,7,checkout,main,1.6,2026-12-27T20:01:00.501Z
+RoadmapBench,rat-0.21.0,gstack-full,1,1,1,0,done,65.9,24.92,19.24,15702,8,checkout,main,0.6,2026-12-27T01:56:05.469Z
+RoadmapBench,rat-0.21.0,plain-full,1,1,1,0,done,6.6,1.05,1.46,0,0,checkout,main,0.4,2026-12-27T00:56:03.635Z
+RoadmapBench,rat-0.21.0,pstack-cc-full,1,1,1,0,done,16.9,1.87,3.42,0,1,checkout,main,0.5,2026-12-27T01:06:26.735Z
+RoadmapBench,rat-0.21.0,tstack-full,0.18181818181818182,0.18181818181818182,0,0,done,19.8,5.54,6.45,0,4,tstack/20261227-1827-use-the-full-team-a,main,0.6,2026-12-27T18:47:20.034Z
+RoadmapBench,slt-1.0.0,plain-full,1,1,1,0,done,36.3,5.61,3.3,0,0,checkout,main,0.9,2026-12-27T01:25:49.573Z
+RoadmapBench,slt-1.0.0,pstack-cc-full,1,1,1,0,done,93.5,21.41,17.45,0,2,checkout,main,1.1,2026-12-27T02:23:04.115Z
+RoadmapBench,slt-1.0.0,tstack-full,1,1,1,0,done,85.9,33.31,20.04,0,6,tstack/20261227-1827-use-the-full-team,main,0.9,2026-12-27T19:53:32.540Z
+RoadmapBench,spc-3.1.0,plain-full,1,1,1,0,done,16.6,2.42,3.61,0,0,checkout,main,4.0,2026-12-27T16:04:58.257Z
+RoadmapBench,spc-3.1.0,pstack-cc-full,1,1,1,0,done,48.0,9.93,11.81,0,3,checkout,main,2.4,2026-12-27T16:37:10.332Z
+RoadmapBench,spc-3.1.0,tstack-full,1,1,1,0,done,83.1,23.73,18.38,0,9,checkout,main,3.1,2026-12-27T21:20:20.777Z
+RoadmapBench,tpl-3.0.0,gstack-full,1,1,1,0,done,98.1,25.31,17.6,410329,6,checkout,main,0.2,2026-12-27T15:24:49.813Z
+RoadmapBench,tpl-3.0.0,plain-full,1,1,1,0,done,5.9,0.4,0.99,0,0,checkout,main,0.3,2026-12-27T02:05:48.546Z
+RoadmapBench,tpl-3.0.0,pstack-cc-full,1,1,1,0,done,21.7,2.22,2.91,0,1,checkout,main,0.3,2026-12-27T02:18:09.107Z
+RoadmapBench,tpl-3.0.0,tstack-full,1,1,1,0,done,81.5,10.14,12.29,0,7,tstack/20261227-1827-use-the-full-team,main,0.2,2026-12-27T19:49:00.868Z
+RoadmapBench,vbt-1.1.0,gstack-full,1,1,1,0,done,82.1,23.02,16.43,15702,9,checkout,main,1.2,2026-12-27T02:12:18.556Z
+RoadmapBench,vbt-1.1.0,plain-full,1,1,1,0,done,8.2,0.39,0.96,0,0,checkout,main,1.2,2026-12-27T00:57:44.816Z
+RoadmapBench,vbt-1.1.0,pstack-cc-full,1,1,1,0,done,20.6,1.56,2.47,0,1,checkout,main,1.1,2026-12-27T01:10:09.838Z
+RoadmapBench,vbt-1.1.0,tstack-full,1,1,1,0,done,47.9,7.21,9.44,0,6,tstack/20261227-1827-use-the-full-team,main,1.8,2026-12-27T19:15:32.287Z
+SWE-Bench Pro,NodeBB-8168c6c4,gstack-full,1,1,1,0,done,55.3,18.58,11.83,274975,5,checkout,codex,0.9,2026-12-27T20:39:46.315Z
+SWE-Bench Pro,NodeBB-8168c6c4,plain-full,1,1,1,0,done,10.1,0.76,0.78,0,0,checkout,main,0.8,2026-12-27T16:10:29.004Z
+SWE-Bench Pro,NodeBB-8168c6c4,pstack-cc-full,1,1,1,0,done,9.9,1.0,1.02,0,0,checkout,main,0.8,2026-12-27T16:10:14.109Z
+SWE-Bench Pro,NodeBB-8168c6c4,tstack-full,1,1,1,0,done,35.6,5.43,9.55,0,6,checkout,main,0.6,2026-12-27T16:39:35.344Z
+SWE-Bench Pro,ansible-b748edea,plain-full,1,1,1,0,done,1.6,0.11,0.39,0,0,checkout,main,1.2,2026-12-27T18:40:43.160Z
+SWE-Bench Pro,ansible-b748edea,pstack-cc-full,1,1,1,0,done,7.0,0.8,1.91,0,1,checkout,main,1.6,2026-12-27T18:47:09.778Z
+SWE-Bench Pro,ansible-b748edea,tstack-full,1,1,1,0,done,25.5,3.52,8.07,0,5,checkout,main,1.2,2026-12-27T19:04:47.572Z
+SWE-Bench Pro,ansible-c1f2df47,plain-full,1,1,1,0,done,1.9,0.28,0.58,0,0,checkout,main,4.8,2026-12-27T17:30:26.595Z
+SWE-Bench Pro,ansible-c1f2df47,pstack-cc-full,1,1,1,0,done,7.6,1.34,2.23,0,1,checkout,main,5.2,2026-12-27T17:36:12.819Z
+SWE-Bench Pro,ansible-c1f2df47,tstack-full,1,1,1,0,done,32.4,5.02,6.76,0,5,checkout,main,4.2,2026-12-27T18:01:01.944Z
+SWE-Bench Pro,ansible-d33bedc4,plain-full,1,1,1,0,done,8.4,0.58,0.86,0,0,checkout,main,1.5,2026-12-27T18:09:26.024Z
+SWE-Bench Pro,ansible-d33bedc4,pstack-cc-full,1,1,1,0,done,8.0,0.62,0.92,0,0,checkout,main,1.5,2026-12-27T18:09:10.719Z
+SWE-Bench Pro,ansible-d33bedc4,tstack-full,1,1,1,0,done,33.1,5.02,7.66,0,5,checkout,main,3.0,2026-12-27T18:31:40.034Z
+SWE-Bench Pro,ansible-d62496fe,gstack-full,1,1,1,0,done,5.9,2.86,2.05,0,0,checkout,main,1.4,2026-12-27T02:26:03.486Z
+SWE-Bench Pro,ansible-d62496fe,plain-full,1,1,1,0,done,2.2,0.17,0.33,0,0,checkout,main,1.8,2026-12-27T02:19:32.890Z
+SWE-Bench Pro,ansible-d62496fe,pstack-cc-full,1,1,1,0,done,1.2,0.16,0.36,0,0,checkout,main,1.3,2026-12-27T02:27:22.365Z
+SWE-Bench Pro,ansible-d62496fe,tstack-full,1,1,1,0,done,17.5,2.7,5.73,0,5,checkout,main,1.6,2026-12-27T02:45:02.957Z
+SWE-Bench Pro,ansible-de5858f4,plain-full,1,1,1,0,done,3.1,0.46,0.81,0,0,checkout,main,0.8,2026-12-27T17:00:40.116Z
+SWE-Bench Pro,ansible-de5858f4,pstack-cc-full,1,1,1,0,done,6.7,0.77,1.56,0,1,checkout,main,1.2,2026-12-27T17:35:10.162Z
+SWE-Bench Pro,ansible-de5858f4,tstack-full,1,1,1,0,done,27.3,4.59,7.89,0,5,checkout,main,0.7,2026-12-27T17:19:11.219Z
+SWE-Bench Pro,ansible-e9e60012,gstack-full,1,1,1,0,done,24.6,11.96,8.26,244379,4,checkout,codex,1.9,2026-12-27T19:36:01.171Z
+SWE-Bench Pro,ansible-e9e60012,plain-full,1,1,1,0,done,2.8,0.31,0.37,0,0,checkout,main,2.4,2026-12-27T02:17:12.646Z
+SWE-Bench Pro,ansible-e9e60012,pstack-cc-full,1,1,1,0,done,2.4,0.26,0.52,0,0,checkout,main,2.0,2026-12-27T02:14:14.240Z
+SWE-Bench Pro,ansible-e9e60012,tstack-full,1,1,1,0,done,18.1,3.6,5.7,0,7,checkout,main,1.9,2026-12-27T02:28:24.135Z
+SWE-Bench Pro,element-web-5dfde12c,plain-full,1,1,1,0,done,15.4,0.61,0.73,0,0,checkout,main,1.3,2026-12-27T18:42:14.104Z
+SWE-Bench Pro,element-web-5dfde12c,pstack-cc-full,1,1,1,0,done,42.8,1.42,2.65,0,1,checkout,main,2.6,2026-12-27T19:09:38.229Z
+SWE-Bench Pro,element-web-5dfde12c,tstack-full,1,1,1,0,done,40.0,3.54,5.84,0,6,checkout,main,1.9,2026-12-27T19:05:32.048Z
+SWE-Bench Pro,element-web-66d0b318,gstack-full,1,1,1,0,done,116.9,23.31,15.46,289246,6,checkout,codex,0.9,2026-12-27T21:08:18.280Z
+SWE-Bench Pro,element-web-66d0b318,plain-full,1,1,1,0,done,17.8,0.52,0.97,0,0,checkout,main,2.0,2026-12-27T14:13:52.411Z
+SWE-Bench Pro,element-web-66d0b318,pstack-cc-full,1,1,1,0,done,50.9,3.33,5.39,0,1,checkout,main,1.6,2026-12-27T15:04:57.022Z
+SWE-Bench Pro,element-web-66d0b318,tstack-full,1,1,1,0,done,108.9,12.72,19.0,0,5,checkout,main,1.0,2026-12-27T15:54:51.213Z
+SWE-Bench Pro,element-web-772df302,gstack-full,1,1,1,0,done,58.4,24.52,13.89,561602,6,checkout,main,1.7,2026-12-27T01:48:33.531Z
+SWE-Bench Pro,element-web-772df302,plain-full,1,1,1,0,done,7.1,0.16,0.5,0,0,checkout,main,1.0,2026-12-27T00:56:35.537Z
+SWE-Bench Pro,element-web-772df302,pstack-cc-full,1,1,1,0,done,19.7,0.96,2.35,0,1,checkout,main,1.4,2026-12-27T01:09:14.699Z
+SWE-Bench Pro,element-web-772df302,tstack-full,1,1,1,0,done,25.7,4.49,6.53,0,5,checkout,main,1.8,2026-12-27T01:15:13.059Z
+SWE-Bench Pro,element-web-ecfd1736,gstack-full,1,1,1,0,done,54.7,8.11,4.35,119173,0,checkout,main,1.3,2026-12-27T02:10:40.246Z
+SWE-Bench Pro,element-web-ecfd1736,plain-full,1,1,1,0,done,12.2,0.37,0.55,0,0,checkout,main,1.2,2026-12-27T01:27:33.916Z
+SWE-Bench Pro,element-web-ecfd1736,pstack-cc-full,1,1,1,0,done,18.4,0.92,1.52,0,1,checkout,main,1.0,2026-12-27T01:27:44.874Z
+SWE-Bench Pro,element-web-ecfd1736,tstack-full,1,1,1,0,done,28.8,3.54,6.65,0,4,checkout,main,1.4,2026-12-27T01:37:39.154Z
+SWE-Bench Pro,flipt-2ca5dfb3,plain-full,1,1,1,0,done,13.3,0.44,0.82,0,0,checkout,main,3.0,2026-12-27T18:38:40.669Z
+SWE-Bench Pro,flipt-2ca5dfb3,pstack-cc-full,1,1,1,0,done,22.0,1.72,2.82,0,1,checkout,main,4.8,2026-12-27T18:47:22.912Z
+SWE-Bench Pro,flipt-2ca5dfb3,tstack-full,1,1,1,0,done,44.3,7.11,10.17,0,5,checkout,main,5.1,2026-12-27T19:09:48.502Z
+SWE-Bench Pro,flipt-3d5a345f,plain-full,1,1,1,0,done,10.4,0.71,0.79,0,0,checkout,main,5.7,2026-12-27T17:39:01.655Z
+SWE-Bench Pro,flipt-3d5a345f,pstack-cc-full,1,1,1,0,done,14.9,1.16,1.76,0,1,checkout,main,5.2,2026-12-27T17:45:26.838Z
+SWE-Bench Pro,flipt-3d5a345f,tstack-full,1,1,1,0,done,28.7,4.0,6.25,0,5,checkout,main,5.6,2026-12-27T17:57:15.613Z
+SWE-Bench Pro,flipt-524f2773,gstack-full,1,1,1,0,done,40.4,18.95,12.07,0,6,checkout,main,3.1,2026-12-27T01:30:28.522Z
+SWE-Bench Pro,flipt-524f2773,plain-full,1,1,1,0,done,11.9,0.61,0.95,0,0,checkout,main,3.0,2026-12-27T01:08:32.538Z
+SWE-Bench Pro,flipt-524f2773,pstack-cc-full,1,1,1,0,done,9.2,1.6,2.65,0,2,checkout,main,4.3,2026-12-27T00:58:41.828Z
+SWE-Bench Pro,flipt-524f2773,tstack-full,1,1,1,0,done,31.4,5.68,7.77,0,5,checkout,main,3.2,2026-12-27T01:30:12.730Z
+SWE-Bench Pro,flipt-c188284f,plain-full,1,1,1,0,done,9.5,0.4,0.63,0,0,checkout,main,3.5,2026-12-27T18:25:28.502Z
+SWE-Bench Pro,flipt-c188284f,pstack-cc-full,1,1,1,0,done,13.3,0.91,1.76,0,1,checkout,main,2.4,2026-12-27T18:32:48.096Z
+SWE-Bench Pro,flipt-c188284f,tstack-full,1,1,1,0,done,21.9,3.73,5.53,0,5,checkout,main,2.2,2026-12-27T18:36:05.590Z
+SWE-Bench Pro,flipt-cd18e54a,plain-full,1,1,1,0,done,9.5,0.46,0.84,0,0,checkout,main,1.4,2026-12-27T18:36:41.186Z
+SWE-Bench Pro,flipt-cd18e54a,pstack-cc-full,1,1,1,0,done,12.1,1.66,2.53,0,1,checkout,main,1.4,2026-12-27T18:39:03.986Z
+SWE-Bench Pro,flipt-cd18e54a,tstack-full,1,1,1,0,done,38.9,8.79,11.53,0,6,checkout,main,2.1,2026-12-27T19:05:43.992Z
+SWE-Bench Pro,flipt-e2bd19da,gstack-full,1,1,1,0,done,62.8,23.97,14.35,527522,6,checkout,main,1.6,2026-12-27T02:49:38.068Z
+SWE-Bench Pro,flipt-e2bd19da,plain-full,1,1,1,0,done,8.4,0.33,0.65,0,0,checkout,main,1.8,2026-12-27T01:46:10.615Z
+SWE-Bench Pro,flipt-e2bd19da,pstack-cc-full,1,1,1,0,done,12.0,1.15,2.07,0,2,checkout,main,1.9,2026-12-27T01:46:01.814Z
+SWE-Bench Pro,flipt-e2bd19da,tstack-full,1,1,1,0,done,32.6,4.92,7.93,0,5,checkout,main,1.6,2026-12-27T02:07:27.865Z
+SWE-Bench Pro,navidrome-69e0a266,gstack-full,1,1,1,0,done,39.6,14.53,9.28,353186,4,checkout,main,0.6,2026-12-27T02:10:04.220Z
+SWE-Bench Pro,navidrome-69e0a266,plain-full,1,1,1,0,done,4.2,0.2,0.39,0,0,checkout,main,0.5,2026-12-27T01:34:44.385Z
+SWE-Bench Pro,navidrome-69e0a266,pstack-cc-full,1,1,1,0,done,6.1,0.78,1.25,0,1,checkout,main,0.5,2026-12-27T01:33:58.430Z
+SWE-Bench Pro,navidrome-69e0a266,tstack-full,1,1,1,0,done,28.8,4.65,7.17,0,7,checkout,main,0.5,2026-12-27T01:56:33.102Z
+SWE-Bench Pro,navidrome-874b17b8,plain-full,1,1,1,0,done,6.8,0.71,0.79,0,0,checkout,main,0.7,2026-12-27T18:49:09.126Z
+SWE-Bench Pro,navidrome-874b17b8,pstack-cc-full,1,1,1,0,done,10.8,1.1,1.67,0,1,checkout,main,0.7,2026-12-27T18:51:41.756Z
+SWE-Bench Pro,navidrome-874b17b8,tstack-full,1,1,1,0,done,45.6,10.27,10.38,0,7,checkout,main,0.5,2026-12-27T19:26:31.190Z
+SWE-Bench Pro,navidrome-bf2bcb12,plain-full,1,1,1,0,done,6.3,0.8,0.93,0,0,checkout,main,0.9,2026-12-27T19:11:54.604Z
+SWE-Bench Pro,navidrome-bf2bcb12,pstack-cc-full,1,1,1,0,done,4.6,0.51,0.71,0,0,checkout,main,0.9,2026-12-27T19:09:27.266Z
+SWE-Bench Pro,navidrome-bf2bcb12,tstack-full,1,1,1,0,done,24.3,4.11,6.82,0,5,checkout,main,0.8,2026-12-27T19:30:07.397Z
+SWE-Bench Pro,openlibrary-0dc5b20f,gstack-full,1,1,1,0,done,32.5,24.46,13.1,232173,6,checkout,codex,0.2,2026-12-27T19:43:56.809Z
+SWE-Bench Pro,openlibrary-0dc5b20f,plain-full,1,1,1,0,done,1.6,0.35,0.57,0,0,checkout,main,0.1,2026-12-27T15:36:17.810Z
+SWE-Bench Pro,openlibrary-0dc5b20f,pstack-cc-full,1,1,1,0,done,8.9,1.55,2.12,0,1,checkout,main,0.1,2026-12-27T15:18:09.587Z
+SWE-Bench Pro,openlibrary-0dc5b20f,tstack-full,1,1,1,0,done,26.5,6.71,9.6,0,6,checkout,main,0.4,2026-12-27T16:02:53.598Z
+SWE-Bench Pro,openlibrary-322d7a46,plain-full,1,1,1,0,done,4.9,0.67,1.15,0,0,checkout,main,0.3,2026-12-27T16:23:32.669Z
+SWE-Bench Pro,openlibrary-322d7a46,pstack-cc-full,1,1,1,0,done,5.6,0.73,1.39,0,0,checkout,main,0.1,2026-12-27T16:24:13.799Z
+SWE-Bench Pro,openlibrary-322d7a46,tstack-full,1,1,1,0,done,35.9,6.84,10.86,0,5,checkout,main,0.1,2026-12-27T16:59:30.632Z
+SWE-Bench Pro,openlibrary-53d376b1,plain-full,1,1,1,0,done,2.8,0.22,0.53,0,0,checkout,main,0.3,2026-12-27T18:29:56.942Z
+SWE-Bench Pro,openlibrary-53d376b1,pstack-cc-full,1,1,1,0,done,10.9,1.2,1.9,0,1,checkout,main,0.2,2026-12-27T18:38:07.283Z
+SWE-Bench Pro,openlibrary-53d376b1,tstack-full,1,1,1,0,done,22.4,3.53,6.86,0,5,checkout,main,0.5,2026-12-27T18:49:32.584Z
+SWE-Bench Pro,openlibrary-6e889f4a,plain-full,1,1,1,0,done,1.1,0.12,0.3,0,0,checkout,main,0.1,2026-12-27T17:58:27.072Z
+SWE-Bench Pro,openlibrary-6e889f4a,pstack-cc-full,1,1,1,0,done,2.6,0.52,0.92,0,1,checkout,main,0.1,2026-12-27T18:00:57.876Z
+SWE-Bench Pro,openlibrary-6e889f4a,tstack-full,1,1,1,0,done,22.5,4.66,7.37,0,5,checkout,main,0.2,2026-12-27T18:14:03.677Z
+SWE-Bench Pro,openlibrary-7cbfb812,gstack-full,0,0,0,0,done,24.1,15.9,8.68,182081,5,checkout,main,0.3,2026-12-27T15:30:46.888Z
+SWE-Bench Pro,openlibrary-7cbfb812,plain-full,0,0,0,0,done,1.1,0.14,0.39,0,0,checkout,main,0.2,2026-12-27T15:06:18.295Z
+SWE-Bench Pro,openlibrary-7cbfb812,pstack-cc-full,0,0,0,0,done,3.2,0.61,1.04,0,1,checkout,main,0.2,2026-12-27T15:02:51.720Z
+SWE-Bench Pro,openlibrary-7cbfb812,tstack-full,0,0,0,0,done,11.2,2.34,3.97,0,5,checkout,main,0.3,2026-12-27T15:14:09.584Z
+SWE-Bench Pro,openlibrary-a48fd6ba,plain-full,1,1,1,0,done,1.2,0.23,0.49,0,0,checkout,main,0.2,2026-12-27T19:36:19.547Z
+SWE-Bench Pro,openlibrary-a48fd6ba,pstack-cc-full,1,1,1,0,done,2.6,0.5,0.84,0,0,checkout,main,0.3,2026-12-27T19:35:02.686Z
+SWE-Bench Pro,openlibrary-a48fd6ba,tstack-full,1,1,1,0,done,15.8,4.73,6.46,0,5,checkout,main,0.3,2026-12-27T19:52:23.147Z
+SWE-Bench Pro,openlibrary-b67138b3,gstack-full,1,1,1,0,done,43.2,23.6,15.19,480313,6,checkout,codex,0.2,2026-12-27T19:54:38.523Z
+SWE-Bench Pro,openlibrary-b67138b3,plain-full,1,1,1,0,done,4.7,0.48,1.35,0,0,checkout,main,0.1,2026-12-27T14:20:23.873Z
+SWE-Bench Pro,openlibrary-b67138b3,pstack-cc-full,1,1,1,0,done,10.7,1.83,3.19,0,1,checkout,main,0.3,2026-12-27T15:09:09.852Z
+SWE-Bench Pro,openlibrary-b67138b3,tstack-full,1,1,1,0,done,33.6,7.58,13.24,0,5,checkout,main,0.2,2026-12-27T14:54:07.331Z
+SWE-Bench Pro,qutebrowser-3e21c821,plain-full,1,1,1,0,done,3.7,0.26,0.61,0,0,checkout,main,0.3,2026-12-27T16:46:31.498Z
+SWE-Bench Pro,qutebrowser-3e21c821,pstack-cc-full,1,1,1,0,done,6.6,0.52,0.98,0,0,checkout,main,0.3,2026-12-27T16:42:46.770Z
+SWE-Bench Pro,qutebrowser-3e21c821,tstack-full,1,1,1,0,done,39.1,6.14,8.48,0,4,checkout,main,0.3,2026-12-27T17:18:45.991Z
+SWE-Bench Pro,qutebrowser-c09e1439,plain-full,1,1,1,0,done,3.2,0.27,0.43,0,0,checkout,main,0.5,2026-12-27T17:49:22.755Z
+SWE-Bench Pro,qutebrowser-c09e1439,pstack-cc-full,1,1,1,0,done,5.0,0.74,1.18,0,1,checkout,main,0.5,2026-12-27T17:50:34.816Z
+SWE-Bench Pro,qutebrowser-c09e1439,tstack-full,1,1,1,0,done,51.9,5.95,7.29,0,5,checkout,main,0.4,2026-12-27T18:40:41.420Z
+SWE-Bench Pro,qutebrowser-deeb15d6,plain-full,1,1,1,0,done,3.0,0.32,0.48,0,0,checkout,main,0.5,2026-12-27T19:13:08.497Z
+SWE-Bench Pro,qutebrowser-deeb15d6,pstack-cc-full,1,1,1,0,done,6.8,0.56,0.69,0,0,checkout,main,0.4,2026-12-27T19:37:01.278Z
+SWE-Bench Pro,qutebrowser-deeb15d6,tstack-full,1,1,1,0,done,23.0,3.84,5.92,0,5,checkout,main,0.3,2026-12-27T19:49:41.198Z
+SWE-Bench Pro,qutebrowser-e70f5b03,gstack-full,1,1,1,0,done,50.3,15.46,9.9,318072,6,checkout,codex,0.4,2026-12-27T20:27:00.021Z
+SWE-Bench Pro,qutebrowser-e70f5b03,plain-full,1,1,1,0,done,2.5,0.3,0.39,0,0,checkout,main,0.3,2026-12-27T15:57:35.525Z
+SWE-Bench Pro,qutebrowser-e70f5b03,pstack-cc-full,1,1,1,0,done,2.6,0.55,0.63,0,0,checkout,main,0.3,2026-12-27T16:00:17.583Z
+SWE-Bench Pro,qutebrowser-e70f5b03,tstack-full,1,1,1,0,done,18.9,4.16,5.61,0,5,checkout,main,0.3,2026-12-27T16:00:13.531Z
+SWE-Bench Pro,teleport-1316e672,plain-full,1,1,1,0,done,9.5,0.6,1.02,0,0,checkout,main,0.8,2026-12-27T17:38:05.382Z
+SWE-Bench Pro,teleport-1316e672,pstack-cc-full,1,1,1,0,done,16.6,1.64,3.01,0,1,checkout,main,0.7,2026-12-27T17:45:09.722Z
+SWE-Bench Pro,teleport-1316e672,tstack-full,1,1,1,0,done,29.6,5.05,8.82,0,5,checkout,main,0.7,2026-12-27T17:58:13.546Z
+SWE-Bench Pro,teleport-2b15263e,plain-full,1,1,1,0,done,21.1,0.53,0.73,0,0,checkout,main,8.1,2026-12-27T16:31:27.497Z
+SWE-Bench Pro,teleport-2b15263e,pstack-cc-full,1,1,1,0,done,37.3,2.18,2.61,0,1,checkout,main,8.3,2026-12-27T16:47:28.424Z
+SWE-Bench Pro,teleport-2b15263e,tstack-full,1,1,1,0,done,52.7,6.96,8.56,0,5,checkout,main,8.5,2026-12-27T20:29:53.741Z
+SWE-Bench Pro,teleport-65438e6e,gstack-full,1,1,1,0,done,73.0,19.78,13.11,618732,6,checkout,main,1.1,2026-12-27T14:59:23.011Z
+SWE-Bench Pro,teleport-65438e6e,plain-full,1,1,1,0,done,15.8,0.23,0.5,0,0,checkout,main,1.0,2026-12-27T02:44:26.459Z
+SWE-Bench Pro,teleport-65438e6e,pstack-cc-full,1,1,1,0,done,13.9,0.42,0.61,0,0,checkout,main,0.9,2026-12-27T02:45:54.120Z
+SWE-Bench Pro,teleport-65438e6e,tstack-full,1,1,1,0,done,29.8,3.68,5.29,0,5,checkout,main,1.3,2026-12-27T14:15:29.224Z
+SWE-Bench Pro,teleport-7744f72c,plain-full,1,1,1,0,done,16.1,1.32,1.3,0,0,checkout,main,0.5,2026-12-27T17:51:28.213Z
+SWE-Bench Pro,teleport-7744f72c,pstack-cc-full,1,1,1,0,done,28.2,1.85,2.92,0,1,checkout,main,0.4,2026-12-27T18:04:34.765Z
+SWE-Bench Pro,teleport-7744f72c,tstack-full,1,1,1,0,done,56.0,6.15,10.21,0,6,checkout,main,0.6,2026-12-27T18:32:38.283Z
+SWE-Bench Pro,teleport-eda668c3,plain-full,1,1,1,0,done,10.2,0.29,0.65,0,0,checkout,main,1.7,2026-12-27T18:19:24.831Z
+SWE-Bench Pro,teleport-eda668c3,pstack-cc-full,1,1,1,0,done,15.9,1.08,2.17,0,1,checkout,main,2.0,2026-12-27T18:25:21.454Z
+SWE-Bench Pro,teleport-eda668c3,tstack-full,1,1,1,0,done,35.3,5.64,7.53,0,6,checkout,main,1.4,2026-12-27T18:39:59.809Z
+SWE-Bench Pro,teleport-f432a71a,plain-full,1,1,1,0,done,1.8,0.15,0.38,0,0,checkout,main,0.9,2026-12-27T19:06:00.009Z
+SWE-Bench Pro,teleport-f432a71a,pstack-cc-full,1,1,1,0,done,6.2,0.59,1.14,0,2,checkout,main,0.7,2026-12-27T18:58:06.164Z
+SWE-Bench Pro,teleport-f432a71a,tstack-full,1,1,1,0,done,31.1,3.9,6.07,0,6,checkout,main,0.8,2026-12-27T19:32:11.948Z
+SWE-Bench Pro,tutanota-f373ac38,plain-full,0,0,0,0,done,12.4,3.3,2.4,0,0,checkout,main,0.6,2026-12-27T16:59:59.158Z
+SWE-Bench Pro,tutanota-f373ac38,pstack-cc-full,1,1,1,0,done,8.2,1.82,1.9,0,0,checkout,main,2.8,2026-12-27T16:51:46.208Z
+SWE-Bench Pro,tutanota-f373ac38,tstack-full,0,0,0,0,done,49.9,16.06,18.46,0,8,checkout,main,0.9,2026-12-27T17:36:28.391Z
+SWE-Bench Pro,vuls-5af1a227,gstack-full,1,1,1,0,done,42.9,14.09,9.08,225481,4,checkout,main,8.4,2026-12-27T02:31:51.542Z
+SWE-Bench Pro,vuls-5af1a227,plain-full,1,1,1,0,done,14.9,0.87,0.69,0,0,checkout,main,7.2,2026-12-27T02:11:34.589Z
+SWE-Bench Pro,vuls-5af1a227,pstack-cc-full,1,1,1,0,done,16.1,1.04,0.93,0,0,checkout,main,7.8,2026-12-27T02:02:27.169Z
+SWE-Bench Pro,vuls-5af1a227,tstack-full,1,1,1,0,done,29.4,4.16,6.52,0,5,checkout,main,9.1,2026-12-27T02:37:01.066Z
+SWE-Bench Pro,vuls-ca3f6b1d,plain-full,1,1,1,0,done,8.7,0.43,0.74,0,0,checkout,main,3.7,2026-12-27T18:55:57.930Z
+SWE-Bench Pro,vuls-ca3f6b1d,pstack-cc-full,1,1,1,0,done,17.0,1.26,2.98,0,1,checkout,main,3.2,2026-12-27T19:00:48.768Z
+SWE-Bench Pro,vuls-ca3f6b1d,tstack-full,1,1,1,0,done,16.5,4.75,4.8,0,6,checkout,main,3.4,2026-12-27T19:00:47.995Z
+SWE-Bench Pro,vuls-e1fab805,plain-full,1,1,1,0,done,12.9,0.96,1.08,0,0,checkout,main,1.5,2026-12-27T19:00:31.595Z
+SWE-Bench Pro,vuls-e1fab805,pstack-cc-full,1,1,1,0,done,14.3,1.32,2.0,0,1,checkout,main,1.4,2026-12-27T19:04:05.778Z
+SWE-Bench Pro,vuls-e1fab805,tstack-full,1,1,1,0,done,32.7,5.37,8.71,0,7,checkout,main,1.5,2026-12-27T19:22:02.070Z
+SWE-Bench Pro,vuls-ef2be3d6,plain-full,1,1,1,0,done,15.6,1.11,1.04,0,0,checkout,main,0.4,2026-12-27T19:21:47.384Z
+SWE-Bench Pro,vuls-ef2be3d6,pstack-cc-full,1,1,1,0,done,11.5,0.71,1.11,0,0,checkout,main,0.4,2026-12-27T19:21:05.890Z
+SWE-Bench Pro,vuls-ef2be3d6,tstack-full,1,1,1,0,done,33.7,7.06,9.78,0,5,checkout,main,0.4,2026-12-27T19:43:39.459Z
+SWE-Bench Pro,webclients-08bb0991,plain-full,1,1,1,0,done,11.7,0.41,0.65,0,0,checkout,main,3.7,2026-12-27T16:36:03.404Z
+SWE-Bench Pro,webclients-08bb0991,pstack-cc-full,1,1,1,0,done,25.8,1.54,2.67,0,1,checkout,main,2.4,2026-12-27T16:57:27.581Z
+SWE-Bench Pro,webclients-08bb0991,tstack-full,1,1,1,0,done,77.5,7.83,8.97,0,5,checkout,main,2.7,2026-12-27T17:46:06.819Z
+SWE-Bench Pro,webclients-5f0745dd,gstack-full,1,1,1,0,done,120.5,28.49,18.45,15702,8,checkout,main,7.2,2026-12-27T15:46:54.098Z
+SWE-Bench Pro,webclients-5f0745dd,plain-full,1,1,1,0,done,20.0,0.56,0.96,0,0,checkout,main,6.3,2026-12-27T14:05:42.838Z
+SWE-Bench Pro,webclients-5f0745dd,pstack-cc-full,1,1,1,0,done,20.1,1.65,2.0,0,1,checkout,main,6.2,2026-12-27T14:05:46.386Z
+SWE-Bench Pro,webclients-5f0745dd,tstack-full,1,1,1,0,done,72.5,11.97,12.47,0,6,checkout,main,5.7,2026-12-27T14:58:15.292Z
+SWE-Bench Pro,webclients-715dbd4e,plain-full,1,1,1,0,done,16.4,1.02,1.37,0,0,checkout,main,6.5,2026-12-27T18:43:38.166Z
+SWE-Bench Pro,webclients-715dbd4e,pstack-cc-full,1,1,1,0,done,31.6,2.63,3.89,0,1,checkout,main,8.3,2026-12-27T19:10:26.440Z
+SWE-Bench Pro,webclients-715dbd4e,tstack-full,1,1,1,0,done,44.1,11.72,11.83,0,4,checkout,main,5.0,2026-12-27T19:22:22.949Z
+SWE-Bench Pro,webclients-c5a2089c,plain-full,1,1,1,0,done,10.9,0.28,0.43,0,0,checkout,main,15.9,2026-12-27T17:50:06.684Z
+SWE-Bench Pro,webclients-c5a2089c,pstack-cc-full,1,1,1,0,done,10.4,0.39,0.52,0,0,checkout,main,5.8,2026-12-27T17:48:39.068Z
+SWE-Bench Pro,webclients-c5a2089c,tstack-full,1,1,1,0,done,40.0,2.99,4.46,0,5,checkout,main,6.2,2026-12-27T18:25:17.536Z
+SWE-Bench Pro,webclients-e65cc5f3,plain-full,1,1,1,0,done,25.1,1.26,1.59,0,0,checkout,main,5.5,2026-12-27T18:15:49.637Z
+SWE-Bench Pro,webclients-e65cc5f3,pstack-cc-full,1,1,1,0,done,35.8,2.57,2.32,0,0,checkout,main,4.1,2026-12-27T18:25:15.277Z
+SWE-Bench Pro,webclients-e65cc5f3,tstack-full,1,1,1,0,done,86.5,7.71,14.29,0,5,checkout,main,3.2,2026-12-27T19:16:41.027Z

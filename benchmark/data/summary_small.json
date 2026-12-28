@@ -1,0 +1,3856 @@
+{
+ "note": "Preliminary while coverage.partial is true. est_ fields are estimates at API list prices.",
+ "labels": {
+  "measured": [
+   "graded",
+   "solved",
+   "reward",
+   "mean_reward",
+   "solve_rate",
+   "solve_rate_95ci_wilson",
+   "wall_min",
+   "mean_wall_min",
+   "wall_min_by_machine",
+   "tasks_graded",
+   "exact_mcnemar_p",
+   "mean_reward_diff",
+   "mean_reward_diff_95ci_bootstrap",
+   "tokens_*",
+   "coverage"
+  ],
+  "estimated": [
+   "est_cost_usd",
+   "est_cost_usd_haiku_long_upper",
+   "est_cost_per_run",
+   "est_cost_per_solve",
+   "est_cost_per_solve_haiku_long_upper",
+   "est_cost_ratio_total"
+  ],
+  "note": "Fields starting est_ are ESTIMATES at API list prices from token counts (build_data.usd); the runs were paid by a flat subscription plan. Everything else is measured from the result rows. est_cost_usd prices each Haiku request on its own rate card (data/haiku_requests.csv); est_cost_usd_haiku_long_upper prices every Haiku token at the >100K-prompt rate, kept for reference."
+ },
+ "inputs": {
+  "pc": "<raw PC result rows, not published>",
+  "vm": "<raw VM result rows, not published>",
+  "main": "data/runs_main.csv"
+ },
+ "data_log": {
+  "infra_excluded": [],
+  "pc_rb_small_excluded": [],
+  "pc_small_on_vm_task_excluded": [],
+  "cross_machine_duplicates": [],
+  "same_machine_duplicate_runs": [],
+  "runs_without_grade": [],
+  "vm_small_on_non_vm_task": [],
+  "pstack_cc_opus_on_pc": [],
+  "other_model_tokens_in_run": [
+   {
+    "benchmark": "SWE-Bench Pro",
+    "task": "element-web-ecfd1736",
+    "config": "pstack-cc-haiku",
+    "machine": "pc",
+    "models": [
+     "claude-opus-5"
+    ]
+   },
+   {
+    "benchmark": "SWE-Bench Pro",
+    "task": "navidrome-874b17b8",
+    "config": "pstack-cc-haiku",
+    "machine": "vm",
+    "models": [
+     "claude-opus-5"
+    ]
+   }
+  ]
+ },
+ "pin_violation_runs": [
+  {
+   "benchmark": "SWE-Bench Pro",
+   "task": "element-web-ecfd1736",
+   "config": "pstack-cc-haiku",
+   "machine": "pc",
+   "models": "claude-haiku-5-5 claude-opus-5"
+  },
+  {
+   "benchmark": "SWE-Bench Pro",
+   "task": "navidrome-874b17b8",
+   "config": "pstack-cc-haiku",
+   "machine": "vm",
+   "models": "claude-haiku-5-5 claude-opus-5"
+  }
+ ],
+ "benchmarks": {
+  "SWE-Bench Pro": {
+   "configs": {
+    "plain-haiku": {
+     "graded": 47,
+     "solved": 42,
+     "solve_rate": 0.8936170212765957,
+     "solve_rate_95ci_wilson": [
+      0.7740546030798721,
+      0.9536959004448007
+     ],
+     "mean_reward": 0.8936170212765957,
+     "timeouts": 0,
+     "est_cost_per_run": 0.11187446808510638,
+     "est_cost_per_solve": 0.12519285714285713,
+     "est_cost_per_solve_haiku_long_upper": 0.3021809523809524,
+     "mean_wall_min": 10.582340425531914,
+     "wall_min_by_machine": {
+      "pc": {
+       "n": 14,
+       "mean_wall_min": 15.683571428571428
+      },
+      "vm": {
+       "n": 33,
+       "mean_wall_min": 8.418181818181818
+      }
+     },
+     "tokens_output_mean": 39670.36170212766,
+     "model": "haiku",
+     "family": "plain",
+     "family_public": "Plain Claude Code"
+    },
+    "tstack-haiku": {
+     "graded": 47,
+     "solved": 42,
+     "solve_rate": 0.8936170212765957,
+     "solve_rate_95ci_wilson": [
+      0.7740546030798721,
+      0.9536959004448007
+     ],
+     "mean_reward": 0.8936170212765957,
+     "timeouts": 0,
+     "est_cost_per_run": 0.3006106382978723,
+     "est_cost_per_solve": 0.33639761904761906,
+     "est_cost_per_solve_haiku_long_upper": 0.6736619047619048,
+     "mean_wall_min": 14.205531914893617,
+     "wall_min_by_machine": {
+      "pc": {
+       "n": 14,
+       "mean_wall_min": 14.725714285714286
+      },
+      "vm": {
+       "n": 33,
+       "mean_wall_min": 13.984848484848484
+      }
+     },
+     "tokens_output_mean": 82499.12765957447,
+     "model": "haiku",
+     "family": "tstack",
+     "family_public": "HippoStack (tstack)"
+    },
+    "pstack-cc-haiku": {
+     "graded": 45,
+     "solved": 39,
+     "solve_rate": 0.8666666666666667,
+     "solve_rate_95ci_wilson": [
+      0.738224177587027,
+      0.9374293636565033
+     ],
+     "mean_reward": 0.8666666666666667,
+     "timeouts": 2,
+     "est_cost_per_run": 0.15159777777777778,
+     "est_cost_per_solve": 0.17492051282051282,
+     "est_cost_per_solve_haiku_long_upper": 0.4035128205128205,
+     "mean_wall_min": 16.012666666666668,
+     "wall_min_by_machine": {
+      "pc": {
+       "n": 13,
+       "mean_wall_min": 33.75
+      },
+      "vm": {
+       "n": 32,
+       "mean_wall_min": 8.806875
+      }
+     },
+     "tokens_output_mean": 49049.91111111111,
+     "model": "haiku",
+     "family": "pstack-cc",
+     "family_public": "pstack (Claude Code build)"
+    },
+    "pstack-haiku": {
+     "graded": 9,
+     "solved": 8,
+     "solve_rate": 0.8888888888888888,
+     "solve_rate_95ci_wilson": [
+      0.5649937852319399,
+      0.9801096286728695
+     ],
+     "mean_reward": 0.8888888888888888,
+     "timeouts": 0,
+     "est_cost_per_run": 0.0805,
+     "est_cost_per_solve": 0.0905625,
+     "est_cost_per_solve_haiku_long_upper": 0.3532625,
+     "mean_wall_min": 20.79111111111111,
+     "wall_min_by_machine": {
+      "pc": {
+       "n": 9,
+       "mean_wall_min": 20.79111111111111
+      }
+     },
+     "tokens_output_mean": 47288.11111111111,
+     "model": "haiku",
+     "family": "pstack-cursor",
+     "family_public": "pstack (Cursor source tree)"
+    },
+    "gstack-haiku": {
+     "graded": 47,
+     "solved": 41,
+     "solve_rate": 0.8723404255319149,
+     "solve_rate_95ci_wilson": [
+      0.7482578662713097,
+      0.9401547721979753
+     ],
+     "mean_reward": 0.8723404255319149,
+     "timeouts": 1,
+     "est_cost_per_run": 0.49331276595744683,
+     "est_cost_per_solve": 0.5655048780487805,
+     "est_cost_per_solve_haiku_long_upper": 0.7963560975609756,
+     "mean_wall_min": 23.38212765957447,
+     "wall_min_by_machine": {
+      "pc": {
+       "n": 14,
+       "mean_wall_min": 29.370714285714286
+      },
+      "vm": {
+       "n": 33,
+       "mean_wall_min": 20.84151515151515
+      }
+     },
+     "tokens_output_mean": 75143.4255319149,
+     "model": "haiku",
+     "family": "gstack",
+     "family_public": "gstack"
+    },
+    "plain-sonnet": {
+     "graded": 47,
+     "solved": 46,
+     "solve_rate": 0.9787234042553191,
+     "solve_rate_95ci_wilson": [
+      0.8888676347566887,
+      0.9962343289895351
+     ],
+     "mean_reward": 0.9787234042553191,
+     "timeouts": 0,
+     "est_cost_per_run": 0.4669191489361702,
+     "est_cost_per_solve": 0.4770695652173913,
+     "est_cost_per_solve_haiku_long_upper": 0.4770695652173913,
+     "mean_wall_min": 11.086595744680851,
+     "wall_min_by_machine": {
+      "pc": {
+       "n": 14,
+       "mean_wall_min": 16.027857142857144
+      },
+      "vm": {
+       "n": 33,
+       "mean_wall_min": 8.99030303030303
+      }
+     },
+     "tokens_output_mean": 18991.212765957447,
+     "model": "sonnet",
+     "family": "plain",
+     "family_public": "Plain Claude Code"
+    },
+    "tstack-sonnet": {
+     "graded": 47,
+     "solved": 45,
+     "solve_rate": 0.9574468085106383,
+     "solve_rate_95ci_wilson": [
+      0.8575121280614056,
+      0.9882519706294303
+     ],
+     "mean_reward": 0.9574468085106383,
+     "timeouts": 0,
+     "est_cost_per_run": 1.0475489361702128,
+     "est_cost_per_solve": 1.0941066666666666,
+     "est_cost_per_solve_haiku_long_upper": 1.0941066666666666,
+     "mean_wall_min": 14.900851063829787,
+     "wall_min_by_machine": {
+      "pc": {
+       "n": 14,
+       "mean_wall_min": 19.902857142857144
+      },
+      "vm": {
+       "n": 33,
+       "mean_wall_min": 12.77878787878788
+      }
+     },
+     "tokens_output_mean": 39728.04255319149,
+     "model": "sonnet",
+     "family": "tstack",
+     "family_public": "HippoStack (tstack)"
+    },
+    "pstack-cc-sonnet": {
+     "graded": 47,
+     "solved": 43,
+     "solve_rate": 0.9148936170212766,
+     "solve_rate_95ci_wilson": [
+      0.8006819480497736,
+      0.9664064205302869
+     ],
+     "mean_reward": 0.9148936170212766,
+     "timeouts": 2,
+     "est_cost_per_run": 1.3420148936170213,
+     "est_cost_per_solve": 1.466853488372093,
+     "est_cost_per_solve_haiku_long_upper": 1.466853488372093,
+     "mean_wall_min": 21.88553191489362,
+     "wall_min_by_machine": {
+      "pc": {
+       "n": 14,
+       "mean_wall_min": 38.02
+      },
+      "vm": {
+       "n": 33,
+       "mean_wall_min": 15.040606060606061
+      }
+     },
+     "tokens_output_mean": 49459.574468085106,
+     "model": "sonnet",
+     "family": "pstack-cc",
+     "family_public": "pstack (Claude Code build)"
+    },
+    "pstack-sonnet": {
+     "graded": 9,
+     "solved": 8,
+     "solve_rate": 0.8888888888888888,
+     "solve_rate_95ci_wilson": [
+      0.5649937852319399,
+      0.9801096286728695
+     ],
+     "mean_reward": 0.8888888888888888,
+     "timeouts": 1,
+     "est_cost_per_run": 1.2094777777777777,
+     "est_cost_per_solve": 1.3606624999999999,
+     "est_cost_per_solve_haiku_long_upper": 1.3606624999999999,
+     "mean_wall_min": 33.89333333333333,
+     "wall_min_by_machine": {
+      "pc": {
+       "n": 9,
+       "mean_wall_min": 33.89333333333333
+      }
+     },
+     "tokens_output_mean": 41360.88888888889,
+     "model": "sonnet",
+     "family": "pstack-cursor",
+     "family_public": "pstack (Cursor source tree)"
+    },
+    "gstack-sonnet": {
+     "graded": 47,
+     "solved": 40,
+     "solve_rate": 0.851063829787234,
+     "solve_rate_95ci_wilson": [
+      0.7231410342888723,
+      0.925933739125025
+     ],
+     "mean_reward": 0.851063829787234,
+     "timeouts": 9,
+     "est_cost_per_run": 6.0629638297872335,
+     "est_cost_per_solve": 7.123982499999999,
+     "est_cost_per_solve_haiku_long_upper": 7.123982499999999,
+     "mean_wall_min": 51.4468085106383,
+     "wall_min_by_machine": {
+      "pc": {
+       "n": 14,
+       "mean_wall_min": 55.520714285714284
+      },
+      "vm": {
+       "n": 33,
+       "mean_wall_min": 49.71848484848485
+      }
+     },
+     "tokens_output_mean": 195215.085106383,
+     "model": "sonnet",
+     "family": "gstack",
+     "family_public": "gstack"
+    },
+    "pstack-cc": {
+     "graded": 47,
+     "solved": 44,
+     "solve_rate": 0.9361702127659575,
+     "solve_rate_95ci_wilson": [
+      0.828371220656221,
+      0.9780550129792271
+     ],
+     "mean_reward": 0.9361702127659575,
+     "timeouts": 0,
+     "est_cost_per_run": 1.9361127659574466,
+     "est_cost_per_solve": 2.0681204545454546,
+     "est_cost_per_solve_haiku_long_upper": 2.0681204545454546,
+     "mean_wall_min": 14.059574468085106,
+     "wall_min_by_machine": {
+      "vm": {
+       "n": 47,
+       "mean_wall_min": 14.059574468085106
+      }
+     },
+     "tokens_output_mean": 33305.8085106383,
+     "model": "opus",
+     "family": "pstack-cc",
+     "family_public": "pstack (Claude Code build)"
+    }
+   },
+   "coverage": {
+    "tasks_total": 47,
+    "tasks_graded": {
+     "plain-haiku": 47,
+     "tstack-haiku": 47,
+     "pstack-cc-haiku": 45,
+     "pstack-haiku": 9,
+     "gstack-haiku": 47,
+     "plain-sonnet": 47,
+     "tstack-sonnet": 47,
+     "pstack-cc-sonnet": 47,
+     "pstack-sonnet": 9,
+     "gstack-sonnet": 47,
+     "pstack-cc": 47
+    },
+    "arms_with_zero_rows": [],
+    "partial": true
+   },
+   "paired_vs_plain_same_model": {
+    "tstack-haiku": {
+     "tasks": 47,
+     "task_list": [
+      "NodeBB-8168c6c4",
+      "ansible-b748edea",
+      "ansible-c1f2df47",
+      "ansible-d33bedc4",
+      "ansible-d62496fe",
+      "ansible-de5858f4",
+      "ansible-e9e60012",
+      "element-web-5dfde12c",
+      "element-web-66d0b318",
+      "element-web-772df302",
+      "element-web-ecfd1736",
+      "flipt-2ca5dfb3",
+      "flipt-3d5a345f",
+      "flipt-524f2773",
+      "flipt-c188284f",
+      "flipt-cd18e54a",
+      "flipt-e2bd19da",
+      "navidrome-69e0a266",
+      "navidrome-874b17b8",
+      "navidrome-bf2bcb12",
+      "openlibrary-0dc5b20f",
+      "openlibrary-322d7a46",
+      "openlibrary-53d376b1",
+      "openlibrary-6e889f4a",
+      "openlibrary-7cbfb812",
+      "openlibrary-a48fd6ba",
+      "openlibrary-b67138b3",
+      "qutebrowser-3e21c821",
+      "qutebrowser-c09e1439",
+      "qutebrowser-deeb15d6",
+      "qutebrowser-e70f5b03",
+      "teleport-1316e672",
+      "teleport-2b15263e",
+      "teleport-65438e6e",
+      "teleport-7744f72c",
+      "teleport-eda668c3",
+      "teleport-f432a71a",
+      "tutanota-f373ac38",
+      "vuls-5af1a227",
+      "vuls-ca3f6b1d",
+      "vuls-e1fab805",
+      "vuls-ef2be3d6",
+      "webclients-08bb0991",
+      "webclients-5f0745dd",
+      "webclients-715dbd4e",
+      "webclients-c5a2089c",
+      "webclients-e65cc5f3"
+     ],
+     "solved_config": 42,
+     "solved_baseline": 42,
+     "solved_diff": 0,
+     "config_solved_baseline_not": 2,
+     "baseline_solved_config_not": 2,
+     "exact_mcnemar_p": 1.0,
+     "mean_reward_diff": 0.0,
+     "mean_reward_diff_95ci_bootstrap": [
+      -0.0851063829787234,
+      0.0851063829787234
+     ],
+     "est_cost_ratio_total": 2.687035240866473,
+     "mean_wall_min_diff": 3.623191489361702,
+     "baseline": "plain-haiku",
+     "exact_mcnemar_p_holm": 1
+    },
+    "pstack-cc-haiku": {
+     "tasks": 45,
+     "task_list": [
+      "NodeBB-8168c6c4",
+      "ansible-b748edea",
+      "ansible-c1f2df47",
+      "ansible-d33bedc4",
+      "ansible-d62496fe",
+      "ansible-de5858f4",
+      "ansible-e9e60012",
+      "element-web-5dfde12c",
+      "element-web-66d0b318",
+      "element-web-772df302",
+      "flipt-2ca5dfb3",
+      "flipt-3d5a345f",
+      "flipt-524f2773",
+      "flipt-c188284f",
+      "flipt-cd18e54a",
+      "flipt-e2bd19da",
+      "navidrome-69e0a266",
+      "navidrome-bf2bcb12",
+      "openlibrary-0dc5b20f",
+      "openlibrary-322d7a46",
+      "openlibrary-53d376b1",
+      "openlibrary-6e889f4a",
+      "openlibrary-7cbfb812",
+      "openlibrary-a48fd6ba",
+      "openlibrary-b67138b3",
+      "qutebrowser-3e21c821",
+      "qutebrowser-c09e1439",
+      "qutebrowser-deeb15d6",
+      "qutebrowser-e70f5b03",
+      "teleport-1316e672",
+      "teleport-2b15263e",
+      "teleport-65438e6e",
+      "teleport-7744f72c",
+      "teleport-eda668c3",
+      "teleport-f432a71a",
+      "tutanota-f373ac38",
+      "vuls-5af1a227",
+      "vuls-ca3f6b1d",
+      "vuls-e1fab805",
+      "vuls-ef2be3d6",
+      "webclients-08bb0991",
+      "webclients-5f0745dd",
+      "webclients-715dbd4e",
+      "webclients-c5a2089c",
+      "webclients-e65cc5f3"
+     ],
+     "solved_config": 39,
+     "solved_baseline": 41,
+     "solved_diff": -2,
+     "config_solved_baseline_not": 0,
+     "baseline_solved_config_not": 2,
+     "exact_mcnemar_p": 0.5,
+     "mean_reward_diff": -0.044444444444444446,
+     "mean_reward_diff_95ci_bootstrap": [
+      -0.1111111111111111,
+      0.0
+     ],
+     "est_cost_ratio_total": 1.3163592158073478,
+     "mean_wall_min_diff": 5.1579999999999995,
+     "baseline": "plain-haiku",
+     "exact_mcnemar_p_holm": 1
+    },
+    "pstack-haiku": {
+     "tasks": 9,
+     "task_list": [
+      "ansible-d62496fe",
+      "ansible-e9e60012",
+      "element-web-772df302",
+      "element-web-ecfd1736",
+      "flipt-524f2773",
+      "flipt-e2bd19da",
+      "navidrome-69e0a266",
+      "teleport-65438e6e",
+      "vuls-5af1a227"
+     ],
+     "solved_config": 8,
+     "solved_baseline": 8,
+     "solved_diff": 0,
+     "config_solved_baseline_not": 0,
+     "baseline_solved_config_not": 0,
+     "exact_mcnemar_p": 1.0,
+     "mean_reward_diff": 0,
+     "mean_reward_diff_95ci_bootstrap": [
+      0,
+      0
+     ],
+     "est_cost_ratio_total": 1.5867279894875166,
+     "mean_wall_min_diff": 3.5644444444444447,
+     "baseline": "plain-haiku",
+     "exact_mcnemar_p_holm": 1
+    },
+    "gstack-haiku": {
+     "tasks": 47,
+     "task_list": [
+      "NodeBB-8168c6c4",
+      "ansible-b748edea",
+      "ansible-c1f2df47",
+      "ansible-d33bedc4",
+      "ansible-d62496fe",
+      "ansible-de5858f4",
+      "ansible-e9e60012",
+      "element-web-5dfde12c",
+      "element-web-66d0b318",
+      "element-web-772df302",
+      "element-web-ecfd1736",
+      "flipt-2ca5dfb3",
+      "flipt-3d5a345f",
+      "flipt-524f2773",
+      "flipt-c188284f",
+      "flipt-cd18e54a",
+      "flipt-e2bd19da",
+      "navidrome-69e0a266",
+      "navidrome-874b17b8",
+      "navidrome-bf2bcb12",
+      "openlibrary-0dc5b20f",
+      "openlibrary-322d7a46",
+      "openlibrary-53d376b1",
+      "openlibrary-6e889f4a",
+      "openlibrary-7cbfb812",
+      "openlibrary-a48fd6ba",
+      "openlibrary-b67138b3",
+      "qutebrowser-3e21c821",
+      "qutebrowser-c09e1439",
+      "qutebrowser-deeb15d6",
+      "qutebrowser-e70f5b03",
+      "teleport-1316e672",
+      "teleport-2b15263e",
+      "teleport-65438e6e",
+      "teleport-7744f72c",
+      "teleport-eda668c3",
+      "teleport-f432a71a",
+      "tutanota-f373ac38",
+      "vuls-5af1a227",
+      "vuls-ca3f6b1d",
+      "vuls-e1fab805",
+      "vuls-ef2be3d6",
+      "webclients-08bb0991",
+      "webclients-5f0745dd",
+      "webclients-715dbd4e",
+      "webclients-c5a2089c",
+      "webclients-e65cc5f3"
+     ],
+     "solved_config": 41,
+     "solved_baseline": 42,
+     "solved_diff": -1,
+     "config_solved_baseline_not": 2,
+     "baseline_solved_config_not": 3,
+     "exact_mcnemar_p": 1.0,
+     "mean_reward_diff": -0.02127659574468085,
+     "mean_reward_diff_95ci_bootstrap": [
+      -0.1276595744680851,
+      0.06382978723404255
+     ],
+     "est_cost_ratio_total": 4.409520549247827,
+     "mean_wall_min_diff": 12.799787234042553,
+     "baseline": "plain-haiku",
+     "exact_mcnemar_p_holm": 1
+    },
+    "tstack-sonnet": {
+     "tasks": 47,
+     "task_list": [
+      "NodeBB-8168c6c4",
+      "ansible-b748edea",
+      "ansible-c1f2df47",
+      "ansible-d33bedc4",
+      "ansible-d62496fe",
+      "ansible-de5858f4",
+      "ansible-e9e60012",
+      "element-web-5dfde12c",
+      "element-web-66d0b318",
+      "element-web-772df302",
+      "element-web-ecfd1736",
+      "flipt-2ca5dfb3",
+      "flipt-3d5a345f",
+      "flipt-524f2773",
+      "flipt-c188284f",
+      "flipt-cd18e54a",
+      "flipt-e2bd19da",
+      "navidrome-69e0a266",
+      "navidrome-874b17b8",
+      "navidrome-bf2bcb12",
+      "openlibrary-0dc5b20f",
+      "openlibrary-322d7a46",
+      "openlibrary-53d376b1",
+      "openlibrary-6e889f4a",
+      "openlibrary-7cbfb812",
+      "openlibrary-a48fd6ba",
+      "openlibrary-b67138b3",
+      "qutebrowser-3e21c821",
+      "qutebrowser-c09e1439",
+      "qutebrowser-deeb15d6",
+      "qutebrowser-e70f5b03",
+      "teleport-1316e672",
+      "teleport-2b15263e",
+      "teleport-65438e6e",
+      "teleport-7744f72c",
+      "teleport-eda668c3",
+      "teleport-f432a71a",
+      "tutanota-f373ac38",
+      "vuls-5af1a227",
+      "vuls-ca3f6b1d",
+      "vuls-e1fab805",
+      "vuls-ef2be3d6",
+      "webclients-08bb0991",
+      "webclients-5f0745dd",
+      "webclients-715dbd4e",
+      "webclients-c5a2089c",
+      "webclients-e65cc5f3"
+     ],
+     "solved_config": 45,
+     "solved_baseline": 46,
+     "solved_diff": -1,
+     "config_solved_baseline_not": 0,
+     "baseline_solved_config_not": 1,
+     "exact_mcnemar_p": 1.0,
+     "mean_reward_diff": -0.02127659574468085,
+     "mean_reward_diff_95ci_bootstrap": [
+      -0.06382978723404255,
+      0.0
+     ],
+     "est_cost_ratio_total": 2.243533893516578,
+     "mean_wall_min_diff": 3.8142553191489363,
+     "baseline": "plain-sonnet",
+     "exact_mcnemar_p_holm": 1
+    },
+    "pstack-cc-sonnet": {
+     "tasks": 47,
+     "task_list": [
+      "NodeBB-8168c6c4",
+      "ansible-b748edea",
+      "ansible-c1f2df47",
+      "ansible-d33bedc4",
+      "ansible-d62496fe",
+      "ansible-de5858f4",
+      "ansible-e9e60012",
+      "element-web-5dfde12c",
+      "element-web-66d0b318",
+      "element-web-772df302",
+      "element-web-ecfd1736",
+      "flipt-2ca5dfb3",
+      "flipt-3d5a345f",
+      "flipt-524f2773",
+      "flipt-c188284f",
+      "flipt-cd18e54a",
+      "flipt-e2bd19da",
+      "navidrome-69e0a266",
+      "navidrome-874b17b8",
+      "navidrome-bf2bcb12",
+      "openlibrary-0dc5b20f",
+      "openlibrary-322d7a46",
+      "openlibrary-53d376b1",
+      "openlibrary-6e889f4a",
+      "openlibrary-7cbfb812",
+      "openlibrary-a48fd6ba",
+      "openlibrary-b67138b3",
+      "qutebrowser-3e21c821",
+      "qutebrowser-c09e1439",
+      "qutebrowser-deeb15d6",
+      "qutebrowser-e70f5b03",
+      "teleport-1316e672",
+      "teleport-2b15263e",
+      "teleport-65438e6e",
+      "teleport-7744f72c",
+      "teleport-eda668c3",
+      "teleport-f432a71a",
+      "tutanota-f373ac38",
+      "vuls-5af1a227",
+      "vuls-ca3f6b1d",
+      "vuls-e1fab805",
+      "vuls-ef2be3d6",
+      "webclients-08bb0991",
+      "webclients-5f0745dd",
+      "webclients-715dbd4e",
+      "webclients-c5a2089c",
+      "webclients-e65cc5f3"
+     ],
+     "solved_config": 43,
+     "solved_baseline": 46,
+     "solved_diff": -3,
+     "config_solved_baseline_not": 0,
+     "baseline_solved_config_not": 3,
+     "exact_mcnemar_p": 0.25,
+     "mean_reward_diff": -0.06382978723404255,
+     "mean_reward_diff_95ci_bootstrap": [
+      -0.14893617021276595,
+      0
+     ],
+     "est_cost_ratio_total": 2.874191167088931,
+     "mean_wall_min_diff": 10.798936170212766,
+     "baseline": "plain-sonnet",
+     "exact_mcnemar_p_holm": 1
+    },
+    "pstack-sonnet": {
+     "tasks": 9,
+     "task_list": [
+      "ansible-d62496fe",
+      "ansible-e9e60012",
+      "element-web-772df302",
+      "element-web-ecfd1736",
+      "flipt-524f2773",
+      "flipt-e2bd19da",
+      "navidrome-69e0a266",
+      "teleport-65438e6e",
+      "vuls-5af1a227"
+     ],
+     "solved_config": 8,
+     "solved_baseline": 9,
+     "solved_diff": -1,
+     "config_solved_baseline_not": 0,
+     "baseline_solved_config_not": 1,
+     "exact_mcnemar_p": 1.0,
+     "mean_reward_diff": -0.1111111111111111,
+     "mean_reward_diff_95ci_bootstrap": [
+      -0.3333333333333333,
+      0
+     ],
+     "est_cost_ratio_total": 3.5428152969894224,
+     "mean_wall_min_diff": 16.57111111111111,
+     "baseline": "plain-sonnet",
+     "exact_mcnemar_p_holm": 1
+    },
+    "gstack-sonnet": {
+     "tasks": 47,
+     "task_list": [
+      "NodeBB-8168c6c4",
+      "ansible-b748edea",
+      "ansible-c1f2df47",
+      "ansible-d33bedc4",
+      "ansible-d62496fe",
+      "ansible-de5858f4",
+      "ansible-e9e60012",
+      "element-web-5dfde12c",
+      "element-web-66d0b318",
+      "element-web-772df302",
+      "element-web-ecfd1736",
+      "flipt-2ca5dfb3",
+      "flipt-3d5a345f",
+      "flipt-524f2773",
+      "flipt-c188284f",
+      "flipt-cd18e54a",
+      "flipt-e2bd19da",
+      "navidrome-69e0a266",
+      "navidrome-874b17b8",
+      "navidrome-bf2bcb12",
+      "openlibrary-0dc5b20f",
+      "openlibrary-322d7a46",
+      "openlibrary-53d376b1",
+      "openlibrary-6e889f4a",
+      "openlibrary-7cbfb812",
+      "openlibrary-a48fd6ba",
+      "openlibrary-b67138b3",
+      "qutebrowser-3e21c821",
+      "qutebrowser-c09e1439",
+      "qutebrowser-deeb15d6",
+      "qutebrowser-e70f5b03",
+      "teleport-1316e672",
+      "teleport-2b15263e",
+      "teleport-65438e6e",
+      "teleport-7744f72c",
+      "teleport-eda668c3",
+      "teleport-f432a71a",
+      "tutanota-f373ac38",
+      "vuls-5af1a227",
+      "vuls-ca3f6b1d",
+      "vuls-e1fab805",
+      "vuls-ef2be3d6",
+      "webclients-08bb0991",
+      "webclients-5f0745dd",
+      "webclients-715dbd4e",
+      "webclients-c5a2089c",
+      "webclients-e65cc5f3"
+     ],
+     "solved_config": 40,
+     "solved_baseline": 46,
+     "solved_diff": -6,
+     "config_solved_baseline_not": 0,
+     "baseline_solved_config_not": 6,
+     "exact_mcnemar_p": 0.03125,
+     "mean_reward_diff": -0.1276595744680851,
+     "mean_reward_diff_95ci_bootstrap": [
+      -0.23404255319148937,
+      -0.0425531914893617
+     ],
+     "est_cost_ratio_total": 12.985040008749065,
+     "mean_wall_min_diff": 40.36021276595745,
+     "baseline": "plain-sonnet",
+     "exact_mcnemar_p_holm": 0.25
+    }
+   },
+   "opus_pstack_cc": {
+    "pstack-cc_vs_plain": {
+     "tasks": 47,
+     "task_list": [
+      "NodeBB-8168c6c4",
+      "ansible-b748edea",
+      "ansible-c1f2df47",
+      "ansible-d33bedc4",
+      "ansible-d62496fe",
+      "ansible-de5858f4",
+      "ansible-e9e60012",
+      "element-web-5dfde12c",
+      "element-web-66d0b318",
+      "element-web-772df302",
+      "element-web-ecfd1736",
+      "flipt-2ca5dfb3",
+      "flipt-3d5a345f",
+      "flipt-524f2773",
+      "flipt-c188284f",
+      "flipt-cd18e54a",
+      "flipt-e2bd19da",
+      "navidrome-69e0a266",
+      "navidrome-874b17b8",
+      "navidrome-bf2bcb12",
+      "openlibrary-0dc5b20f",
+      "openlibrary-322d7a46",
+      "openlibrary-53d376b1",
+      "openlibrary-6e889f4a",
+      "openlibrary-7cbfb812",
+      "openlibrary-a48fd6ba",
+      "openlibrary-b67138b3",
+      "qutebrowser-3e21c821",
+      "qutebrowser-c09e1439",
+      "qutebrowser-deeb15d6",
+      "qutebrowser-e70f5b03",
+      "teleport-1316e672",
+      "teleport-2b15263e",
+      "teleport-65438e6e",
+      "teleport-7744f72c",
+      "teleport-eda668c3",
+      "teleport-f432a71a",
+      "tutanota-f373ac38",
+      "vuls-5af1a227",
+      "vuls-ca3f6b1d",
+      "vuls-e1fab805",
+      "vuls-ef2be3d6",
+      "webclients-08bb0991",
+      "webclients-5f0745dd",
+      "webclients-715dbd4e",
+      "webclients-c5a2089c",
+      "webclients-e65cc5f3"
+     ],
+     "solved_config": 44,
+     "solved_baseline": 46,
+     "solved_diff": -2,
+     "config_solved_baseline_not": 0,
+     "baseline_solved_config_not": 2,
+     "exact_mcnemar_p": 0.5,
+     "mean_reward_diff": -0.0425531914893617,
+     "mean_reward_diff_95ci_bootstrap": [
+      -0.10638297872340426,
+      0.0
+     ],
+     "est_cost_ratio_total": 1.8896200712677858,
+     "mean_wall_min_diff": -0.5236170212765957,
+     "config": "pstack-cc",
+     "baseline": "plain",
+     "exact_mcnemar_p_holm": 1
+    },
+    "pstack-cc_vs_pstack": {
+     "tasks": 47,
+     "task_list": [
+      "NodeBB-8168c6c4",
+      "ansible-b748edea",
+      "ansible-c1f2df47",
+      "ansible-d33bedc4",
+      "ansible-d62496fe",
+      "ansible-de5858f4",
+      "ansible-e9e60012",
+      "element-web-5dfde12c",
+      "element-web-66d0b318",
+      "element-web-772df302",
+      "element-web-ecfd1736",
+      "flipt-2ca5dfb3",
+      "flipt-3d5a345f",
+      "flipt-524f2773",
+      "flipt-c188284f",
+      "flipt-cd18e54a",
+      "flipt-e2bd19da",
+      "navidrome-69e0a266",
+      "navidrome-874b17b8",
+      "navidrome-bf2bcb12",
+      "openlibrary-0dc5b20f",
+      "openlibrary-322d7a46",
+      "openlibrary-53d376b1",
+      "openlibrary-6e889f4a",
+      "openlibrary-7cbfb812",
+      "openlibrary-a48fd6ba",
+      "openlibrary-b67138b3",
+      "qutebrowser-3e21c821",
+      "qutebrowser-c09e1439",
+      "qutebrowser-deeb15d6",
+      "qutebrowser-e70f5b03",
+      "teleport-1316e672",
+      "teleport-2b15263e",
+      "teleport-65438e6e",
+      "teleport-7744f72c",
+      "teleport-eda668c3",
+      "teleport-f432a71a",
+      "tutanota-f373ac38",
+      "vuls-5af1a227",
+      "vuls-ca3f6b1d",
+      "vuls-e1fab805",
+      "vuls-ef2be3d6",
+      "webclients-08bb0991",
+      "webclients-5f0745dd",
+      "webclients-715dbd4e",
+      "webclients-c5a2089c",
+      "webclients-e65cc5f3"
+     ],
+     "solved_config": 44,
+     "solved_baseline": 46,
+     "solved_diff": -2,
+     "config_solved_baseline_not": 0,
+     "baseline_solved_config_not": 2,
+     "exact_mcnemar_p": 0.5,
+     "mean_reward_diff": -0.0425531914893617,
+     "mean_reward_diff_95ci_bootstrap": [
+      -0.10638297872340426,
+      0.0
+     ],
+     "est_cost_ratio_total": 0.8814894319842915,
+     "mean_wall_min_diff": -7.49531914893617,
+     "config": "pstack-cc",
+     "baseline": "pstack",
+     "exact_mcnemar_p_holm": 1
+    },
+    "pstack_vs_plain": {
+     "tasks": 47,
+     "task_list": [
+      "NodeBB-8168c6c4",
+      "ansible-b748edea",
+      "ansible-c1f2df47",
+      "ansible-d33bedc4",
+      "ansible-d62496fe",
+      "ansible-de5858f4",
+      "ansible-e9e60012",
+      "element-web-5dfde12c",
+      "element-web-66d0b318",
+      "element-web-772df302",
+      "element-web-ecfd1736",
+      "flipt-2ca5dfb3",
+      "flipt-3d5a345f",
+      "flipt-524f2773",
+      "flipt-c188284f",
+      "flipt-cd18e54a",
+      "flipt-e2bd19da",
+      "navidrome-69e0a266",
+      "navidrome-874b17b8",
+      "navidrome-bf2bcb12",
+      "openlibrary-0dc5b20f",
+      "openlibrary-322d7a46",
+      "openlibrary-53d376b1",
+      "openlibrary-6e889f4a",
+      "openlibrary-7cbfb812",
+      "openlibrary-a48fd6ba",
+      "openlibrary-b67138b3",
+      "qutebrowser-3e21c821",
+      "qutebrowser-c09e1439",
+      "qutebrowser-deeb15d6",
+      "qutebrowser-e70f5b03",
+      "teleport-1316e672",
+      "teleport-2b15263e",
+      "teleport-65438e6e",
+      "teleport-7744f72c",
+      "teleport-eda668c3",
+      "teleport-f432a71a",
+      "tutanota-f373ac38",
+      "vuls-5af1a227",
+      "vuls-ca3f6b1d",
+      "vuls-e1fab805",
+      "vuls-ef2be3d6",
+      "webclients-08bb0991",
+      "webclients-5f0745dd",
+      "webclients-715dbd4e",
+      "webclients-c5a2089c",
+      "webclients-e65cc5f3"
+     ],
+     "solved_config": 46,
+     "solved_baseline": 46,
+     "solved_diff": 0,
+     "config_solved_baseline_not": 0,
+     "baseline_solved_config_not": 0,
+     "exact_mcnemar_p": 1.0,
+     "mean_reward_diff": 0.0,
+     "mean_reward_diff_95ci_bootstrap": [
+      0.0,
+      0.0
+     ],
+     "est_cost_ratio_total": 2.1436673007118476,
+     "mean_wall_min_diff": 6.971702127659574,
+     "config": "pstack",
+     "baseline": "plain",
+     "exact_mcnemar_p_holm": 1
+    },
+    "matched_tasks": 47,
+    "note": "pstack and plain are the main Opus arms from runs_main.csv (PC); pstack-cc is from the VM. All three comparisons use the same task set."
+   },
+   "grid": {
+    "rows": [
+     "haiku",
+     "sonnet",
+     "opus"
+    ],
+    "cols": [
+     "plain",
+     "tstack",
+     "pstack-cc",
+     "gstack",
+     "pstack-cursor"
+    ],
+    "matched_across_small_models": {
+     "tasks": 45,
+     "task_list": [
+      "NodeBB-8168c6c4",
+      "ansible-b748edea",
+      "ansible-c1f2df47",
+      "ansible-d33bedc4",
+      "ansible-d62496fe",
+      "ansible-de5858f4",
+      "ansible-e9e60012",
+      "element-web-5dfde12c",
+      "element-web-66d0b318",
+      "element-web-772df302",
+      "flipt-2ca5dfb3",
+      "flipt-3d5a345f",
+      "flipt-524f2773",
+      "flipt-c188284f",
+      "flipt-cd18e54a",
+      "flipt-e2bd19da",
+      "navidrome-69e0a266",
+      "navidrome-bf2bcb12",
+      "openlibrary-0dc5b20f",
+      "openlibrary-322d7a46",
+      "openlibrary-53d376b1",
+      "openlibrary-6e889f4a",
+      "openlibrary-7cbfb812",
+      "openlibrary-a48fd6ba",
+      "openlibrary-b67138b3",
+      "qutebrowser-3e21c821",
+      "qutebrowser-c09e1439",
+      "qutebrowser-deeb15d6",
+      "qutebrowser-e70f5b03",
+      "teleport-1316e672",
+      "teleport-2b15263e",
+      "teleport-65438e6e",
+      "teleport-7744f72c",
+      "teleport-eda668c3",
+      "teleport-f432a71a",
+      "tutanota-f373ac38",
+      "vuls-5af1a227",
+      "vuls-ca3f6b1d",
+      "vuls-e1fab805",
+      "vuls-ef2be3d6",
+      "webclients-08bb0991",
+      "webclients-5f0745dd",
+      "webclients-715dbd4e",
+      "webclients-c5a2089c",
+      "webclients-e65cc5f3"
+     ],
+     "cells": {
+      "haiku": {
+       "plain": 0.9111111111111111,
+       "tstack": 0.8888888888888888,
+       "pstack-cc": 0.8666666666666667,
+       "gstack": 0.8666666666666667
+      },
+      "sonnet": {
+       "plain": 0.9777777777777777,
+       "tstack": 0.9555555555555556,
+       "pstack-cc": 0.9111111111111111,
+       "gstack": 0.8444444444444444
+      }
+     }
+    },
+    "matched_per_model": {
+     "haiku": {
+      "tasks": 45,
+      "cells": {
+       "plain": 0.9111111111111111,
+       "tstack": 0.8888888888888888,
+       "pstack-cc": 0.8666666666666667,
+       "gstack": 0.8666666666666667,
+       "pstack-cursor": {
+        "tasks": 8,
+        "solve_rate": 1.0,
+        "plain_solve_rate_same_tasks": 1.0
+       }
+      }
+     },
+     "sonnet": {
+      "tasks": 47,
+      "cells": {
+       "plain": 0.9787234042553191,
+       "tstack": 0.9574468085106383,
+       "pstack-cc": 0.9148936170212766,
+       "gstack": 0.851063829787234,
+       "pstack-cursor": {
+        "tasks": 9,
+        "solve_rate": 0.8888888888888888,
+        "plain_solve_rate_same_tasks": 1.0
+       }
+      }
+     },
+     "opus": {
+      "tasks": 47,
+      "cells": {
+       "plain": 0.9787234042553191,
+       "pstack-cc": 0.9361702127659575,
+       "gstack": 0.9148936170212766,
+       "pstack-cursor": 0.9787234042553191
+      },
+      "note": "tstack cell left empty: the Opus tstack arms are versioned (v4g..v4k) and reported by build_data.py."
+     }
+    }
+   },
+   "paired_vs_plain_same_model_holm_family": [
+    "gstack-haiku",
+    "gstack-sonnet",
+    "pstack-cc-haiku",
+    "pstack-cc-sonnet",
+    "pstack-haiku",
+    "pstack-sonnet",
+    "tstack-haiku",
+    "tstack-sonnet"
+   ]
+  },
+  "RoadmapBench": {
+   "configs": {
+    "plain-haiku": {
+     "graded": 19,
+     "solved": 9,
+     "solve_rate": 0.47368421052631576,
+     "solve_rate_95ci_wilson": [
+      0.27329505487448547,
+      0.6829251748817489
+     ],
+     "mean_reward": 0.8083333333333333,
+     "timeouts": 0,
+     "est_cost_per_run": 1.088384210526316,
+     "est_cost_per_solve": 2.2977000000000003,
+     "est_cost_per_solve_haiku_long_upper": 2.850033333333333,
+     "mean_wall_min": 27.67842105263158,
+     "wall_min_by_machine": {
+      "vm": {
+       "n": 19,
+       "mean_wall_min": 27.67842105263158
+      }
+     },
+     "tokens_output_mean": 153217.94736842104,
+     "model": "haiku",
+     "family": "plain",
+     "family_public": "Plain Claude Code"
+    },
+    "tstack-haiku": {
+     "graded": 19,
+     "solved": 9,
+     "solve_rate": 0.47368421052631576,
+     "solve_rate_95ci_wilson": [
+      0.27329505487448547,
+      0.6829251748817489
+     ],
+     "mean_reward": 0.7257309941520468,
+     "timeouts": 0,
+     "est_cost_per_run": 1.1974263157894738,
+     "est_cost_per_solve": 2.5279000000000003,
+     "est_cost_per_solve_haiku_long_upper": 3.363611111111111,
+     "mean_wall_min": 26.57894736842105,
+     "wall_min_by_machine": {
+      "vm": {
+       "n": 19,
+       "mean_wall_min": 26.57894736842105
+      }
+     },
+     "tokens_output_mean": 186919.94736842104,
+     "model": "haiku",
+     "family": "tstack",
+     "family_public": "HippoStack (tstack)"
+    },
+    "pstack-cc-haiku": {
+     "graded": 19,
+     "solved": 8,
+     "solve_rate": 0.42105263157894735,
+     "solve_rate_95ci_wilson": [
+      0.2314162039203038,
+      0.6372444853483988
+     ],
+     "mean_reward": 0.7150318979266348,
+     "timeouts": 2,
+     "est_cost_per_run": 1.1983315789473685,
+     "est_cost_per_solve": 2.8460375,
+     "est_cost_per_solve_haiku_long_upper": 4.9599875,
+     "mean_wall_min": 43.032105263157895,
+     "wall_min_by_machine": {
+      "vm": {
+       "n": 19,
+       "mean_wall_min": 43.032105263157895
+      }
+     },
+     "tokens_output_mean": 277361.4736842105,
+     "model": "haiku",
+     "family": "pstack-cc",
+     "family_public": "pstack (Claude Code build)"
+    },
+    "pstack-haiku": {
+     "graded": 0,
+     "solved": 0,
+     "solve_rate": null,
+     "solve_rate_95ci_wilson": [
+      null,
+      null
+     ],
+     "mean_reward": null,
+     "timeouts": 0,
+     "est_cost_per_run": null,
+     "est_cost_per_solve": null,
+     "est_cost_per_solve_haiku_long_upper": null,
+     "mean_wall_min": null,
+     "wall_min_by_machine": {},
+     "tokens_output_mean": null,
+     "model": "haiku",
+     "family": "pstack-cursor",
+     "family_public": "pstack (Cursor source tree)"
+    },
+    "gstack-haiku": {
+     "graded": 19,
+     "solved": 4,
+     "solve_rate": 0.21052631578947367,
+     "solve_rate_95ci_wilson": [
+      0.08507538491591576,
+      0.43334714240266087
+     ],
+     "mean_reward": 0.4418260119996962,
+     "timeouts": 1,
+     "est_cost_per_run": 3.6965105263157896,
+     "est_cost_per_solve": 17.558425,
+     "est_cost_per_solve_haiku_long_upper": 22.204425,
+     "mean_wall_min": 64.48631578947368,
+     "wall_min_by_machine": {
+      "vm": {
+       "n": 19,
+       "mean_wall_min": 64.48631578947368
+      }
+     },
+     "tokens_output_mean": 589524.6315789474,
+     "model": "haiku",
+     "family": "gstack",
+     "family_public": "gstack"
+    },
+    "plain-sonnet": {
+     "graded": 19,
+     "solved": 14,
+     "solve_rate": 0.7368421052631579,
+     "solve_rate_95ci_wilson": [
+      0.5120803155892935,
+      0.8819376166045982
+     ],
+     "mean_reward": 0.8935672514619883,
+     "timeouts": 0,
+     "est_cost_per_run": 2.1186052631578947,
+     "est_cost_per_solve": 2.8752500000000003,
+     "est_cost_per_solve_haiku_long_upper": 2.8752500000000003,
+     "mean_wall_min": 32.119473684210526,
+     "wall_min_by_machine": {
+      "vm": {
+       "n": 19,
+       "mean_wall_min": 32.119473684210526
+      }
+     },
+     "tokens_output_mean": 80559.52631578948,
+     "model": "sonnet",
+     "family": "plain",
+     "family_public": "Plain Claude Code"
+    },
+    "tstack-sonnet": {
+     "graded": 19,
+     "solved": 15,
+     "solve_rate": 0.7894736842105263,
+     "solve_rate_95ci_wilson": [
+      0.5666528575973392,
+      0.9149246150840843
+     ],
+     "mean_reward": 0.8592105263157894,
+     "timeouts": 1,
+     "est_cost_per_run": 2.4527578947368425,
+     "est_cost_per_solve": 3.106826666666667,
+     "est_cost_per_solve_haiku_long_upper": 3.106826666666667,
+     "mean_wall_min": 33.346315789473685,
+     "wall_min_by_machine": {
+      "vm": {
+       "n": 19,
+       "mean_wall_min": 33.346315789473685
+      }
+     },
+     "tokens_output_mean": 90049.73684210527,
+     "model": "sonnet",
+     "family": "tstack",
+     "family_public": "HippoStack (tstack)"
+    },
+    "pstack-cc-sonnet": {
+     "graded": 19,
+     "solved": 13,
+     "solve_rate": 0.6842105263157895,
+     "solve_rate_95ci_wilson": [
+      0.4601001017506463,
+      0.846358289955714
+     ],
+     "mean_reward": 0.8343567251461989,
+     "timeouts": 3,
+     "est_cost_per_run": 5.708284210526315,
+     "est_cost_per_solve": 8.342876923076922,
+     "est_cost_per_solve_haiku_long_upper": 8.342876923076922,
+     "mean_wall_min": 66.24,
+     "wall_min_by_machine": {
+      "vm": {
+       "n": 19,
+       "mean_wall_min": 66.24
+      }
+     },
+     "tokens_output_mean": 171636.26315789475,
+     "model": "sonnet",
+     "family": "pstack-cc",
+     "family_public": "pstack (Claude Code build)"
+    },
+    "pstack-sonnet": {
+     "graded": 0,
+     "solved": 0,
+     "solve_rate": null,
+     "solve_rate_95ci_wilson": [
+      null,
+      null
+     ],
+     "mean_reward": null,
+     "timeouts": 0,
+     "est_cost_per_run": null,
+     "est_cost_per_solve": null,
+     "est_cost_per_solve_haiku_long_upper": null,
+     "mean_wall_min": null,
+     "wall_min_by_machine": {},
+     "tokens_output_mean": null,
+     "model": "sonnet",
+     "family": "pstack-cursor",
+     "family_public": "pstack (Cursor source tree)"
+    },
+    "gstack-sonnet": {
+     "graded": 19,
+     "solved": 7,
+     "solve_rate": 0.3684210526315789,
+     "solve_rate_95ci_wilson": [
+      0.19149272376273843,
+      0.5896084250184328
+     ],
+     "mean_reward": 0.7189545834282677,
+     "timeouts": 10,
+     "est_cost_per_run": 13.769268421052633,
+     "est_cost_per_solve": 37.37372857142857,
+     "est_cost_per_solve_haiku_long_upper": 37.37372857142857,
+     "mean_wall_min": 105.81894736842105,
+     "wall_min_by_machine": {
+      "vm": {
+       "n": 19,
+       "mean_wall_min": 105.81894736842105
+      }
+     },
+     "tokens_output_mean": 474460.7368421053,
+     "model": "sonnet",
+     "family": "gstack",
+     "family_public": "gstack"
+    },
+    "pstack-cc": {
+     "graded": 19,
+     "solved": 13,
+     "solve_rate": 0.6842105263157895,
+     "solve_rate_95ci_wilson": [
+      0.4601001017506463,
+      0.846358289955714
+     ],
+     "mean_reward": 0.8488721804511278,
+     "timeouts": 1,
+     "est_cost_per_run": 10.222757894736842,
+     "est_cost_per_solve": 14.940953846153848,
+     "est_cost_per_solve_haiku_long_upper": 14.940953846153848,
+     "mean_wall_min": 47.61105263157895,
+     "wall_min_by_machine": {
+      "vm": {
+       "n": 19,
+       "mean_wall_min": 47.61105263157895
+      }
+     },
+     "tokens_output_mean": 137205.68421052632,
+     "model": "opus",
+     "family": "pstack-cc",
+     "family_public": "pstack (Claude Code build)"
+    }
+   },
+   "coverage": {
+    "tasks_total": 19,
+    "tasks_graded": {
+     "plain-haiku": 19,
+     "tstack-haiku": 19,
+     "pstack-cc-haiku": 19,
+     "pstack-haiku": 0,
+     "gstack-haiku": 19,
+     "plain-sonnet": 19,
+     "tstack-sonnet": 19,
+     "pstack-cc-sonnet": 19,
+     "pstack-sonnet": 0,
+     "gstack-sonnet": 19,
+     "pstack-cc": 19
+    },
+    "arms_with_zero_rows": [
+     "pstack-haiku",
+     "pstack-sonnet"
+    ],
+    "partial": true
+   },
+   "paired_vs_plain_same_model": {
+    "tstack-haiku": {
+     "tasks": 19,
+     "task_list": [
+      "dsl-2.1.0",
+      "dsl-2.2.0",
+      "fal-1.3.0",
+      "fal-2.0.0",
+      "fbr-2.27.0",
+      "fbr-2.37.0",
+      "fyn-2.1.0",
+      "glz-3.0.0",
+      "ktx-0.10.0",
+      "mko-3.0.0",
+      "opt-2.0.0",
+      "plr-1.0.0",
+      "prm-5.0.0",
+      "pyg-1.6.3",
+      "rat-0.21.0",
+      "slt-1.0.0",
+      "spc-3.1.0",
+      "tpl-3.0.0",
+      "vbt-1.1.0"
+     ],
+     "solved_config": 9,
+     "solved_baseline": 9,
+     "solved_diff": 0,
+     "config_solved_baseline_not": 1,
+     "baseline_solved_config_not": 1,
+     "exact_mcnemar_p": 1.0,
+     "mean_reward_diff": -0.08260233918128654,
+     "mean_reward_diff_95ci_bootstrap": [
+      -0.21271929824561403,
+      0.030263157894736853
+     ],
+     "est_cost_ratio_total": 1.1001871436654045,
+     "mean_wall_min_diff": -1.0994736842105268,
+     "baseline": "plain-haiku",
+     "exact_mcnemar_p_holm": 1
+    },
+    "pstack-cc-haiku": {
+     "tasks": 19,
+     "task_list": [
+      "dsl-2.1.0",
+      "dsl-2.2.0",
+      "fal-1.3.0",
+      "fal-2.0.0",
+      "fbr-2.27.0",
+      "fbr-2.37.0",
+      "fyn-2.1.0",
+      "glz-3.0.0",
+      "ktx-0.10.0",
+      "mko-3.0.0",
+      "opt-2.0.0",
+      "plr-1.0.0",
+      "prm-5.0.0",
+      "pyg-1.6.3",
+      "rat-0.21.0",
+      "slt-1.0.0",
+      "spc-3.1.0",
+      "tpl-3.0.0",
+      "vbt-1.1.0"
+     ],
+     "solved_config": 8,
+     "solved_baseline": 9,
+     "solved_diff": -1,
+     "config_solved_baseline_not": 1,
+     "baseline_solved_config_not": 2,
+     "exact_mcnemar_p": 1.0,
+     "mean_reward_diff": -0.09330143540669857,
+     "mean_reward_diff_95ci_bootstrap": [
+      -0.21710526315789475,
+      -0.0011961722488038266
+     ],
+     "est_cost_ratio_total": 1.1010188932894247,
+     "mean_wall_min_diff": 15.353684210526314,
+     "baseline": "plain-haiku",
+     "exact_mcnemar_p_holm": 1
+    },
+    "pstack-haiku": {
+     "tasks": 0,
+     "baseline": "plain-haiku"
+    },
+    "gstack-haiku": {
+     "tasks": 19,
+     "task_list": [
+      "dsl-2.1.0",
+      "dsl-2.2.0",
+      "fal-1.3.0",
+      "fal-2.0.0",
+      "fbr-2.27.0",
+      "fbr-2.37.0",
+      "fyn-2.1.0",
+      "glz-3.0.0",
+      "ktx-0.10.0",
+      "mko-3.0.0",
+      "opt-2.0.0",
+      "plr-1.0.0",
+      "prm-5.0.0",
+      "pyg-1.6.3",
+      "rat-0.21.0",
+      "slt-1.0.0",
+      "spc-3.1.0",
+      "tpl-3.0.0",
+      "vbt-1.1.0"
+     ],
+     "solved_config": 4,
+     "solved_baseline": 9,
+     "solved_diff": -5,
+     "config_solved_baseline_not": 1,
+     "baseline_solved_config_not": 6,
+     "exact_mcnemar_p": 0.125,
+     "mean_reward_diff": -0.3665073213336371,
+     "mean_reward_diff_95ci_bootstrap": [
+      -0.5242654970760234,
+      -0.20567897015265435
+     ],
+     "est_cost_ratio_total": 3.396328695845604,
+     "mean_wall_min_diff": 36.80789473684211,
+     "baseline": "plain-haiku",
+     "exact_mcnemar_p_holm": 0.625
+    },
+    "tstack-sonnet": {
+     "tasks": 19,
+     "task_list": [
+      "dsl-2.1.0",
+      "dsl-2.2.0",
+      "fal-1.3.0",
+      "fal-2.0.0",
+      "fbr-2.27.0",
+      "fbr-2.37.0",
+      "fyn-2.1.0",
+      "glz-3.0.0",
+      "ktx-0.10.0",
+      "mko-3.0.0",
+      "opt-2.0.0",
+      "plr-1.0.0",
+      "prm-5.0.0",
+      "pyg-1.6.3",
+      "rat-0.21.0",
+      "slt-1.0.0",
+      "spc-3.1.0",
+      "tpl-3.0.0",
+      "vbt-1.1.0"
+     ],
+     "solved_config": 15,
+     "solved_baseline": 14,
+     "solved_diff": 1,
+     "config_solved_baseline_not": 2,
+     "baseline_solved_config_not": 1,
+     "exact_mcnemar_p": 1.0,
+     "mean_reward_diff": -0.03435672514619883,
+     "mean_reward_diff_95ci_bootstrap": [
+      -0.16447368421052633,
+      0.06286549707602339
+     ],
+     "est_cost_ratio_total": 1.1577229309252612,
+     "mean_wall_min_diff": 1.2268421052631566,
+     "baseline": "plain-sonnet",
+     "exact_mcnemar_p_holm": 1
+    },
+    "pstack-cc-sonnet": {
+     "tasks": 19,
+     "task_list": [
+      "dsl-2.1.0",
+      "dsl-2.2.0",
+      "fal-1.3.0",
+      "fal-2.0.0",
+      "fbr-2.27.0",
+      "fbr-2.37.0",
+      "fyn-2.1.0",
+      "glz-3.0.0",
+      "ktx-0.10.0",
+      "mko-3.0.0",
+      "opt-2.0.0",
+      "plr-1.0.0",
+      "prm-5.0.0",
+      "pyg-1.6.3",
+      "rat-0.21.0",
+      "slt-1.0.0",
+      "spc-3.1.0",
+      "tpl-3.0.0",
+      "vbt-1.1.0"
+     ],
+     "solved_config": 13,
+     "solved_baseline": 14,
+     "solved_diff": -1,
+     "config_solved_baseline_not": 2,
+     "baseline_solved_config_not": 3,
+     "exact_mcnemar_p": 1.0,
+     "mean_reward_diff": -0.05921052631578947,
+     "mean_reward_diff_95ci_bootstrap": [
+      -0.19078947368421054,
+      0.039473684210526314
+     ],
+     "est_cost_ratio_total": 2.6943594966897284,
+     "mean_wall_min_diff": 34.120526315789476,
+     "baseline": "plain-sonnet",
+     "exact_mcnemar_p_holm": 1
+    },
+    "pstack-sonnet": {
+     "tasks": 0,
+     "baseline": "plain-sonnet"
+    },
+    "gstack-sonnet": {
+     "tasks": 19,
+     "task_list": [
+      "dsl-2.1.0",
+      "dsl-2.2.0",
+      "fal-1.3.0",
+      "fal-2.0.0",
+      "fbr-2.27.0",
+      "fbr-2.37.0",
+      "fyn-2.1.0",
+      "glz-3.0.0",
+      "ktx-0.10.0",
+      "mko-3.0.0",
+      "opt-2.0.0",
+      "plr-1.0.0",
+      "prm-5.0.0",
+      "pyg-1.6.3",
+      "rat-0.21.0",
+      "slt-1.0.0",
+      "spc-3.1.0",
+      "tpl-3.0.0",
+      "vbt-1.1.0"
+     ],
+     "solved_config": 7,
+     "solved_baseline": 14,
+     "solved_diff": -7,
+     "config_solved_baseline_not": 0,
+     "baseline_solved_config_not": 7,
+     "exact_mcnemar_p": 0.015625,
+     "mean_reward_diff": -0.17461266803372066,
+     "mean_reward_diff_95ci_bootstrap": [
+      -0.2999829118250171,
+      -0.0729095465937571
+     ],
+     "est_cost_ratio_total": 6.49921373296732,
+     "mean_wall_min_diff": 73.69947368421053,
+     "baseline": "plain-sonnet",
+     "exact_mcnemar_p_holm": 0.09375
+    }
+   },
+   "opus_pstack_cc": {
+    "pstack-cc_vs_plain": {
+     "tasks": 19,
+     "task_list": [
+      "dsl-2.1.0",
+      "dsl-2.2.0",
+      "fal-1.3.0",
+      "fal-2.0.0",
+      "fbr-2.27.0",
+      "fbr-2.37.0",
+      "fyn-2.1.0",
+      "glz-3.0.0",
+      "ktx-0.10.0",
+      "mko-3.0.0",
+      "opt-2.0.0",
+      "plr-1.0.0",
+      "prm-5.0.0",
+      "pyg-1.6.3",
+      "rat-0.21.0",
+      "slt-1.0.0",
+      "spc-3.1.0",
+      "tpl-3.0.0",
+      "vbt-1.1.0"
+     ],
+     "solved_config": 13,
+     "solved_baseline": 16,
+     "solved_diff": -3,
+     "config_solved_baseline_not": 0,
+     "baseline_solved_config_not": 3,
+     "exact_mcnemar_p": 0.25,
+     "mean_reward_diff": -0.039285714285714285,
+     "mean_reward_diff_95ci_bootstrap": [
+      -0.09078947368421053,
+      0.0
+     ],
+     "est_cost_ratio_total": 2.2319354846123263,
+     "mean_wall_min_diff": 11.288947368421052,
+     "config": "pstack-cc",
+     "baseline": "plain",
+     "exact_mcnemar_p_holm": 0.75
+    },
+    "pstack-cc_vs_pstack": {
+     "tasks": 19,
+     "task_list": [
+      "dsl-2.1.0",
+      "dsl-2.2.0",
+      "fal-1.3.0",
+      "fal-2.0.0",
+      "fbr-2.27.0",
+      "fbr-2.37.0",
+      "fyn-2.1.0",
+      "glz-3.0.0",
+      "ktx-0.10.0",
+      "mko-3.0.0",
+      "opt-2.0.0",
+      "plr-1.0.0",
+      "prm-5.0.0",
+      "pyg-1.6.3",
+      "rat-0.21.0",
+      "slt-1.0.0",
+      "spc-3.1.0",
+      "tpl-3.0.0",
+      "vbt-1.1.0"
+     ],
+     "solved_config": 13,
+     "solved_baseline": 14,
+     "solved_diff": -1,
+     "config_solved_baseline_not": 1,
+     "baseline_solved_config_not": 2,
+     "exact_mcnemar_p": 1.0,
+     "mean_reward_diff": -0.01180033416875522,
+     "mean_reward_diff_95ci_bootstrap": [
+      -0.06296992481203008,
+      0.03132832080200501
+     ],
+     "est_cost_ratio_total": 1.1280749725288128,
+     "mean_wall_min_diff": -0.7921052631578946,
+     "config": "pstack-cc",
+     "baseline": "pstack",
+     "exact_mcnemar_p_holm": 1
+    },
+    "pstack_vs_plain": {
+     "tasks": 19,
+     "task_list": [
+      "dsl-2.1.0",
+      "dsl-2.2.0",
+      "fal-1.3.0",
+      "fal-2.0.0",
+      "fbr-2.27.0",
+      "fbr-2.37.0",
+      "fyn-2.1.0",
+      "glz-3.0.0",
+      "ktx-0.10.0",
+      "mko-3.0.0",
+      "opt-2.0.0",
+      "plr-1.0.0",
+      "prm-5.0.0",
+      "pyg-1.6.3",
+      "rat-0.21.0",
+      "slt-1.0.0",
+      "spc-3.1.0",
+      "tpl-3.0.0",
+      "vbt-1.1.0"
+     ],
+     "solved_config": 14,
+     "solved_baseline": 16,
+     "solved_diff": -2,
+     "config_solved_baseline_not": 0,
+     "baseline_solved_config_not": 2,
+     "exact_mcnemar_p": 0.5,
+     "mean_reward_diff": -0.027485380116959068,
+     "mean_reward_diff_95ci_bootstrap": [
+      -0.07076023391812866,
+      0.0
+     ],
+     "est_cost_ratio_total": 1.978534706437979,
+     "mean_wall_min_diff": 12.081052631578947,
+     "config": "pstack",
+     "baseline": "plain",
+     "exact_mcnemar_p_holm": 1
+    },
+    "matched_tasks": 19,
+    "note": "pstack and plain are the main Opus arms from runs_main.csv (PC); pstack-cc is from the VM. All three comparisons use the same task set."
+   },
+   "grid": {
+    "rows": [
+     "haiku",
+     "sonnet",
+     "opus"
+    ],
+    "cols": [
+     "plain",
+     "tstack",
+     "pstack-cc",
+     "gstack",
+     "pstack-cursor"
+    ],
+    "matched_across_small_models": {
+     "tasks": 19,
+     "task_list": [
+      "dsl-2.1.0",
+      "dsl-2.2.0",
+      "fal-1.3.0",
+      "fal-2.0.0",
+      "fbr-2.27.0",
+      "fbr-2.37.0",
+      "fyn-2.1.0",
+      "glz-3.0.0",
+      "ktx-0.10.0",
+      "mko-3.0.0",
+      "opt-2.0.0",
+      "plr-1.0.0",
+      "prm-5.0.0",
+      "pyg-1.6.3",
+      "rat-0.21.0",
+      "slt-1.0.0",
+      "spc-3.1.0",
+      "tpl-3.0.0",
+      "vbt-1.1.0"
+     ],
+     "cells": {
+      "haiku": {
+       "plain": 0.47368421052631576,
+       "tstack": 0.47368421052631576,
+       "pstack-cc": 0.42105263157894735,
+       "gstack": 0.21052631578947367
+      },
+      "sonnet": {
+       "plain": 0.7368421052631579,
+       "tstack": 0.7894736842105263,
+       "pstack-cc": 0.6842105263157895,
+       "gstack": 0.3684210526315789
+      }
+     }
+    },
+    "matched_per_model": {
+     "haiku": {
+      "tasks": 19,
+      "cells": {
+       "plain": 0.47368421052631576,
+       "tstack": 0.47368421052631576,
+       "pstack-cc": 0.42105263157894735,
+       "gstack": 0.21052631578947367,
+       "pstack-cursor": {
+        "tasks": 0,
+        "solve_rate": null,
+        "plain_solve_rate_same_tasks": null
+       }
+      }
+     },
+     "sonnet": {
+      "tasks": 19,
+      "cells": {
+       "plain": 0.7368421052631579,
+       "tstack": 0.7894736842105263,
+       "pstack-cc": 0.6842105263157895,
+       "gstack": 0.3684210526315789,
+       "pstack-cursor": {
+        "tasks": 0,
+        "solve_rate": null,
+        "plain_solve_rate_same_tasks": null
+       }
+      }
+     },
+     "opus": {
+      "tasks": 19,
+      "cells": {
+       "plain": 0.8421052631578947,
+       "pstack-cc": 0.6842105263157895,
+       "gstack": 0.5789473684210527,
+       "pstack-cursor": 0.7368421052631579
+      },
+      "note": "tstack cell left empty: the Opus tstack arms are versioned (v4g..v4k) and reported by build_data.py."
+     }
+    }
+   },
+   "paired_vs_plain_same_model_holm_family": [
+    "gstack-haiku",
+    "gstack-sonnet",
+    "pstack-cc-haiku",
+    "pstack-cc-sonnet",
+    "tstack-haiku",
+    "tstack-sonnet"
+   ]
+  }
+ },
+ "sensitivity_including_pin_violations": {
+  "SWE-Bench Pro": {
+   "configs": {
+    "plain-haiku": {
+     "graded": 47,
+     "solved": 42,
+     "solve_rate": 0.8936170212765957,
+     "solve_rate_95ci_wilson": [
+      0.7740546030798721,
+      0.9536959004448007
+     ],
+     "mean_reward": 0.8936170212765957,
+     "timeouts": 0,
+     "est_cost_per_run": 0.11187446808510638,
+     "est_cost_per_solve": 0.12519285714285713,
+     "est_cost_per_solve_haiku_long_upper": 0.3021809523809524,
+     "mean_wall_min": 10.582340425531914,
+     "wall_min_by_machine": {
+      "pc": {
+       "n": 14,
+       "mean_wall_min": 15.683571428571428
+      },
+      "vm": {
+       "n": 33,
+       "mean_wall_min": 8.418181818181818
+      }
+     },
+     "tokens_output_mean": 39670.36170212766,
+     "model": "haiku",
+     "family": "plain",
+     "family_public": "Plain Claude Code"
+    },
+    "tstack-haiku": {
+     "graded": 47,
+     "solved": 42,
+     "solve_rate": 0.8936170212765957,
+     "solve_rate_95ci_wilson": [
+      0.7740546030798721,
+      0.9536959004448007
+     ],
+     "mean_reward": 0.8936170212765957,
+     "timeouts": 0,
+     "est_cost_per_run": 0.3006106382978723,
+     "est_cost_per_solve": 0.33639761904761906,
+     "est_cost_per_solve_haiku_long_upper": 0.6736619047619048,
+     "mean_wall_min": 14.205531914893617,
+     "wall_min_by_machine": {
+      "pc": {
+       "n": 14,
+       "mean_wall_min": 14.725714285714286
+      },
+      "vm": {
+       "n": 33,
+       "mean_wall_min": 13.984848484848484
+      }
+     },
+     "tokens_output_mean": 82499.12765957447,
+     "model": "haiku",
+     "family": "tstack",
+     "family_public": "HippoStack (tstack)"
+    },
+    "pstack-cc-haiku": {
+     "graded": 47,
+     "solved": 40,
+     "solve_rate": 0.851063829787234,
+     "solve_rate_95ci_wilson": [
+      0.7231410342888723,
+      0.925933739125025
+     ],
+     "mean_reward": 0.851063829787234,
+     "timeouts": 2,
+     "est_cost_per_run": 0.21323617021276595,
+     "est_cost_per_solve": 0.2505525,
+     "est_cost_per_solve_haiku_long_upper": 0.483995,
+     "mean_wall_min": 16.679574468085107,
+     "wall_min_by_machine": {
+      "pc": {
+       "n": 14,
+       "mean_wall_min": 34.96928571428571
+      },
+      "vm": {
+       "n": 33,
+       "mean_wall_min": 8.92030303030303
+      }
+     },
+     "tokens_output_mean": 50740.68085106383,
+     "model": "haiku",
+     "family": "pstack-cc",
+     "family_public": "pstack (Claude Code build)"
+    },
+    "pstack-haiku": {
+     "graded": 9,
+     "solved": 8,
+     "solve_rate": 0.8888888888888888,
+     "solve_rate_95ci_wilson": [
+      0.5649937852319399,
+      0.9801096286728695
+     ],
+     "mean_reward": 0.8888888888888888,
+     "timeouts": 0,
+     "est_cost_per_run": 0.0805,
+     "est_cost_per_solve": 0.0905625,
+     "est_cost_per_solve_haiku_long_upper": 0.3532625,
+     "mean_wall_min": 20.79111111111111,
+     "wall_min_by_machine": {
+      "pc": {
+       "n": 9,
+       "mean_wall_min": 20.79111111111111
+      }
+     },
+     "tokens_output_mean": 47288.11111111111,
+     "model": "haiku",
+     "family": "pstack-cursor",
+     "family_public": "pstack (Cursor source tree)"
+    },
+    "gstack-haiku": {
+     "graded": 47,
+     "solved": 41,
+     "solve_rate": 0.8723404255319149,
+     "solve_rate_95ci_wilson": [
+      0.7482578662713097,
+      0.9401547721979753
+     ],
+     "mean_reward": 0.8723404255319149,
+     "timeouts": 1,
+     "est_cost_per_run": 0.49331276595744683,
+     "est_cost_per_solve": 0.5655048780487805,
+     "est_cost_per_solve_haiku_long_upper": 0.7963560975609756,
+     "mean_wall_min": 23.38212765957447,
+     "wall_min_by_machine": {
+      "pc": {
+       "n": 14,
+       "mean_wall_min": 29.370714285714286
+      },
+      "vm": {
+       "n": 33,
+       "mean_wall_min": 20.84151515151515
+      }
+     },
+     "tokens_output_mean": 75143.4255319149,
+     "model": "haiku",
+     "family": "gstack",
+     "family_public": "gstack"
+    },
+    "plain-sonnet": {
+     "graded": 47,
+     "solved": 46,
+     "solve_rate": 0.9787234042553191,
+     "solve_rate_95ci_wilson": [
+      0.8888676347566887,
+      0.9962343289895351
+     ],
+     "mean_reward": 0.9787234042553191,
+     "timeouts": 0,
+     "est_cost_per_run": 0.4669191489361702,
+     "est_cost_per_solve": 0.4770695652173913,
+     "est_cost_per_solve_haiku_long_upper": 0.4770695652173913,
+     "mean_wall_min": 11.086595744680851,
+     "wall_min_by_machine": {
+      "pc": {
+       "n": 14,
+       "mean_wall_min": 16.027857142857144
+      },
+      "vm": {
+       "n": 33,
+       "mean_wall_min": 8.99030303030303
+      }
+     },
+     "tokens_output_mean": 18991.212765957447,
+     "model": "sonnet",
+     "family": "plain",
+     "family_public": "Plain Claude Code"
+    },
+    "tstack-sonnet": {
+     "graded": 47,
+     "solved": 45,
+     "solve_rate": 0.9574468085106383,
+     "solve_rate_95ci_wilson": [
+      0.8575121280614056,
+      0.9882519706294303
+     ],
+     "mean_reward": 0.9574468085106383,
+     "timeouts": 0,
+     "est_cost_per_run": 1.0475489361702128,
+     "est_cost_per_solve": 1.0941066666666666,
+     "est_cost_per_solve_haiku_long_upper": 1.0941066666666666,
+     "mean_wall_min": 14.900851063829787,
+     "wall_min_by_machine": {
+      "pc": {
+       "n": 14,
+       "mean_wall_min": 19.902857142857144
+      },
+      "vm": {
+       "n": 33,
+       "mean_wall_min": 12.77878787878788
+      }
+     },
+     "tokens_output_mean": 39728.04255319149,
+     "model": "sonnet",
+     "family": "tstack",
+     "family_public": "HippoStack (tstack)"
+    },
+    "pstack-cc-sonnet": {
+     "graded": 47,
+     "solved": 43,
+     "solve_rate": 0.9148936170212766,
+     "solve_rate_95ci_wilson": [
+      0.8006819480497736,
+      0.9664064205302869
+     ],
+     "mean_reward": 0.9148936170212766,
+     "timeouts": 2,
+     "est_cost_per_run": 1.3420148936170213,
+     "est_cost_per_solve": 1.466853488372093,
+     "est_cost_per_solve_haiku_long_upper": 1.466853488372093,
+     "mean_wall_min": 21.88553191489362,
+     "wall_min_by_machine": {
+      "pc": {
+       "n": 14,
+       "mean_wall_min": 38.02
+      },
+      "vm": {
+       "n": 33,
+       "mean_wall_min": 15.040606060606061
+      }
+     },
+     "tokens_output_mean": 49459.574468085106,
+     "model": "sonnet",
+     "family": "pstack-cc",
+     "family_public": "pstack (Claude Code build)"
+    },
+    "pstack-sonnet": {
+     "graded": 9,
+     "solved": 8,
+     "solve_rate": 0.8888888888888888,
+     "solve_rate_95ci_wilson": [
+      0.5649937852319399,
+      0.9801096286728695
+     ],
+     "mean_reward": 0.8888888888888888,
+     "timeouts": 1,
+     "est_cost_per_run": 1.2094777777777777,
+     "est_cost_per_solve": 1.3606624999999999,
+     "est_cost_per_solve_haiku_long_upper": 1.3606624999999999,
+     "mean_wall_min": 33.89333333333333,
+     "wall_min_by_machine": {
+      "pc": {
+       "n": 9,
+       "mean_wall_min": 33.89333333333333
+      }
+     },
+     "tokens_output_mean": 41360.88888888889,
+     "model": "sonnet",
+     "family": "pstack-cursor",
+     "family_public": "pstack (Cursor source tree)"
+    },
+    "gstack-sonnet": {
+     "graded": 47,
+     "solved": 40,
+     "solve_rate": 0.851063829787234,
+     "solve_rate_95ci_wilson": [
+      0.7231410342888723,
+      0.925933739125025
+     ],
+     "mean_reward": 0.851063829787234,
+     "timeouts": 9,
+     "est_cost_per_run": 6.0629638297872335,
+     "est_cost_per_solve": 7.123982499999999,
+     "est_cost_per_solve_haiku_long_upper": 7.123982499999999,
+     "mean_wall_min": 51.4468085106383,
+     "wall_min_by_machine": {
+      "pc": {
+       "n": 14,
+       "mean_wall_min": 55.520714285714284
+      },
+      "vm": {
+       "n": 33,
+       "mean_wall_min": 49.71848484848485
+      }
+     },
+     "tokens_output_mean": 195215.085106383,
+     "model": "sonnet",
+     "family": "gstack",
+     "family_public": "gstack"
+    },
+    "pstack-cc": {
+     "graded": 47,
+     "solved": 44,
+     "solve_rate": 0.9361702127659575,
+     "solve_rate_95ci_wilson": [
+      0.828371220656221,
+      0.9780550129792271
+     ],
+     "mean_reward": 0.9361702127659575,
+     "timeouts": 0,
+     "est_cost_per_run": 1.9361127659574466,
+     "est_cost_per_solve": 2.0681204545454546,
+     "est_cost_per_solve_haiku_long_upper": 2.0681204545454546,
+     "mean_wall_min": 14.059574468085106,
+     "wall_min_by_machine": {
+      "vm": {
+       "n": 47,
+       "mean_wall_min": 14.059574468085106
+      }
+     },
+     "tokens_output_mean": 33305.8085106383,
+     "model": "opus",
+     "family": "pstack-cc",
+     "family_public": "pstack (Claude Code build)"
+    }
+   },
+   "coverage": {
+    "tasks_total": 47,
+    "tasks_graded": {
+     "plain-haiku": 47,
+     "tstack-haiku": 47,
+     "pstack-cc-haiku": 47,
+     "pstack-haiku": 9,
+     "gstack-haiku": 47,
+     "plain-sonnet": 47,
+     "tstack-sonnet": 47,
+     "pstack-cc-sonnet": 47,
+     "pstack-sonnet": 9,
+     "gstack-sonnet": 47,
+     "pstack-cc": 47
+    },
+    "arms_with_zero_rows": [],
+    "partial": true
+   },
+   "paired_vs_plain_same_model": {
+    "tstack-haiku": {
+     "tasks": 47,
+     "task_list": [
+      "NodeBB-8168c6c4",
+      "ansible-b748edea",
+      "ansible-c1f2df47",
+      "ansible-d33bedc4",
+      "ansible-d62496fe",
+      "ansible-de5858f4",
+      "ansible-e9e60012",
+      "element-web-5dfde12c",
+      "element-web-66d0b318",
+      "element-web-772df302",
+      "element-web-ecfd1736",
+      "flipt-2ca5dfb3",
+      "flipt-3d5a345f",
+      "flipt-524f2773",
+      "flipt-c188284f",
+      "flipt-cd18e54a",
+      "flipt-e2bd19da",
+      "navidrome-69e0a266",
+      "navidrome-874b17b8",
+      "navidrome-bf2bcb12",
+      "openlibrary-0dc5b20f",
+      "openlibrary-322d7a46",
+      "openlibrary-53d376b1",
+      "openlibrary-6e889f4a",
+      "openlibrary-7cbfb812",
+      "openlibrary-a48fd6ba",
+      "openlibrary-b67138b3",
+      "qutebrowser-3e21c821",
+      "qutebrowser-c09e1439",
+      "qutebrowser-deeb15d6",
+      "qutebrowser-e70f5b03",
+      "teleport-1316e672",
+      "teleport-2b15263e",
+      "teleport-65438e6e",
+      "teleport-7744f72c",
+      "teleport-eda668c3",
+      "teleport-f432a71a",
+      "tutanota-f373ac38",
+      "vuls-5af1a227",
+      "vuls-ca3f6b1d",
+      "vuls-e1fab805",
+      "vuls-ef2be3d6",
+      "webclients-08bb0991",
+      "webclients-5f0745dd",
+      "webclients-715dbd4e",
+      "webclients-c5a2089c",
+      "webclients-e65cc5f3"
+     ],
+     "solved_config": 42,
+     "solved_baseline": 42,
+     "solved_diff": 0,
+     "config_solved_baseline_not": 2,
+     "baseline_solved_config_not": 2,
+     "exact_mcnemar_p": 1.0,
+     "mean_reward_diff": 0.0,
+     "mean_reward_diff_95ci_bootstrap": [
+      -0.0851063829787234,
+      0.0851063829787234
+     ],
+     "est_cost_ratio_total": 2.687035240866473,
+     "mean_wall_min_diff": 3.623191489361702,
+     "baseline": "plain-haiku",
+     "exact_mcnemar_p_holm": 1
+    },
+    "pstack-cc-haiku": {
+     "tasks": 47,
+     "task_list": [
+      "NodeBB-8168c6c4",
+      "ansible-b748edea",
+      "ansible-c1f2df47",
+      "ansible-d33bedc4",
+      "ansible-d62496fe",
+      "ansible-de5858f4",
+      "ansible-e9e60012",
+      "element-web-5dfde12c",
+      "element-web-66d0b318",
+      "element-web-772df302",
+      "element-web-ecfd1736",
+      "flipt-2ca5dfb3",
+      "flipt-3d5a345f",
+      "flipt-524f2773",
+      "flipt-c188284f",
+      "flipt-cd18e54a",
+      "flipt-e2bd19da",
+      "navidrome-69e0a266",
+      "navidrome-874b17b8",
+      "navidrome-bf2bcb12",
+      "openlibrary-0dc5b20f",
+      "openlibrary-322d7a46",
+      "openlibrary-53d376b1",
+      "openlibrary-6e889f4a",
+      "openlibrary-7cbfb812",
+      "openlibrary-a48fd6ba",
+      "openlibrary-b67138b3",
+      "qutebrowser-3e21c821",
+      "qutebrowser-c09e1439",
+      "qutebrowser-deeb15d6",
+      "qutebrowser-e70f5b03",
+      "teleport-1316e672",
+      "teleport-2b15263e",
+      "teleport-65438e6e",
+      "teleport-7744f72c",
+      "teleport-eda668c3",
+      "teleport-f432a71a",
+      "tutanota-f373ac38",
+      "vuls-5af1a227",
+      "vuls-ca3f6b1d",
+      "vuls-e1fab805",
+      "vuls-ef2be3d6",
+      "webclients-08bb0991",
+      "webclients-5f0745dd",
+      "webclients-715dbd4e",
+      "webclients-c5a2089c",
+      "webclients-e65cc5f3"
+     ],
+     "solved_config": 40,
+     "solved_baseline": 42,
+     "solved_diff": -2,
+     "config_solved_baseline_not": 1,
+     "baseline_solved_config_not": 3,
+     "exact_mcnemar_p": 0.625,
+     "mean_reward_diff": -0.0425531914893617,
+     "mean_reward_diff_95ci_bootstrap": [
+      -0.1276595744680851,
+      0.0425531914893617
+     ],
+     "est_cost_ratio_total": 1.9060306954983741,
+     "mean_wall_min_diff": 6.0972340425531915,
+     "baseline": "plain-haiku",
+     "exact_mcnemar_p_holm": 1
+    },
+    "pstack-haiku": {
+     "tasks": 9,
+     "task_list": [
+      "ansible-d62496fe",
+      "ansible-e9e60012",
+      "element-web-772df302",
+      "element-web-ecfd1736",
+      "flipt-524f2773",
+      "flipt-e2bd19da",
+      "navidrome-69e0a266",
+      "teleport-65438e6e",
+      "vuls-5af1a227"
+     ],
+     "solved_config": 8,
+     "solved_baseline": 8,
+     "solved_diff": 0,
+     "config_solved_baseline_not": 0,
+     "baseline_solved_config_not": 0,
+     "exact_mcnemar_p": 1.0,
+     "mean_reward_diff": 0,
+     "mean_reward_diff_95ci_bootstrap": [
+      0,
+      0
+     ],
+     "est_cost_ratio_total": 1.5867279894875166,
+     "mean_wall_min_diff": 3.5644444444444447,
+     "baseline": "plain-haiku",
+     "exact_mcnemar_p_holm": 1
+    },
+    "gstack-haiku": {
+     "tasks": 47,
+     "task_list": [
+      "NodeBB-8168c6c4",
+      "ansible-b748edea",
+      "ansible-c1f2df47",
+      "ansible-d33bedc4",
+      "ansible-d62496fe",
+      "ansible-de5858f4",
+      "ansible-e9e60012",
+      "element-web-5dfde12c",
+      "element-web-66d0b318",
+      "element-web-772df302",
+      "element-web-ecfd1736",
+      "flipt-2ca5dfb3",
+      "flipt-3d5a345f",
+      "flipt-524f2773",
+      "flipt-c188284f",
+      "flipt-cd18e54a",
+      "flipt-e2bd19da",
+      "navidrome-69e0a266",
+      "navidrome-874b17b8",
+      "navidrome-bf2bcb12",
+      "openlibrary-0dc5b20f",
+      "openlibrary-322d7a46",
+      "openlibrary-53d376b1",
+      "openlibrary-6e889f4a",
+      "openlibrary-7cbfb812",
+      "openlibrary-a48fd6ba",
+      "openlibrary-b67138b3",
+      "qutebrowser-3e21c821",
+      "qutebrowser-c09e1439",
+      "qutebrowser-deeb15d6",
+      "qutebrowser-e70f5b03",
+      "teleport-1316e672",
+      "teleport-2b15263e",
+      "teleport-65438e6e",
+      "teleport-7744f72c",
+      "teleport-eda668c3",
+      "teleport-f432a71a",
+      "tutanota-f373ac38",
+      "vuls-5af1a227",
+      "vuls-ca3f6b1d",
+      "vuls-e1fab805",
+      "vuls-ef2be3d6",
+      "webclients-08bb0991",
+      "webclients-5f0745dd",
+      "webclients-715dbd4e",
+      "webclients-c5a2089c",
+      "webclients-e65cc5f3"
+     ],
+     "solved_config": 41,
+     "solved_baseline": 42,
+     "solved_diff": -1,
+     "config_solved_baseline_not": 2,
+     "baseline_solved_config_not": 3,
+     "exact_mcnemar_p": 1.0,
+     "mean_reward_diff": -0.02127659574468085,
+     "mean_reward_diff_95ci_bootstrap": [
+      -0.1276595744680851,
+      0.06382978723404255
+     ],
+     "est_cost_ratio_total": 4.409520549247827,
+     "mean_wall_min_diff": 12.799787234042553,
+     "baseline": "plain-haiku",
+     "exact_mcnemar_p_holm": 1
+    },
+    "tstack-sonnet": {
+     "tasks": 47,
+     "task_list": [
+      "NodeBB-8168c6c4",
+      "ansible-b748edea",
+      "ansible-c1f2df47",
+      "ansible-d33bedc4",
+      "ansible-d62496fe",
+      "ansible-de5858f4",
+      "ansible-e9e60012",
+      "element-web-5dfde12c",
+      "element-web-66d0b318",
+      "element-web-772df302",
+      "element-web-ecfd1736",
+      "flipt-2ca5dfb3",
+      "flipt-3d5a345f",
+      "flipt-524f2773",
+      "flipt-c188284f",
+      "flipt-cd18e54a",
+      "flipt-e2bd19da",
+      "navidrome-69e0a266",
+      "navidrome-874b17b8",
+      "navidrome-bf2bcb12",
+      "openlibrary-0dc5b20f",
+      "openlibrary-322d7a46",
+      "openlibrary-53d376b1",
+      "openlibrary-6e889f4a",
+      "openlibrary-7cbfb812",
+      "openlibrary-a48fd6ba",
+      "openlibrary-b67138b3",
+      "qutebrowser-3e21c821",
+      "qutebrowser-c09e1439",
+      "qutebrowser-deeb15d6",
+      "qutebrowser-e70f5b03",
+      "teleport-1316e672",
+      "teleport-2b15263e",
+      "teleport-65438e6e",
+      "teleport-7744f72c",
+      "teleport-eda668c3",
+      "teleport-f432a71a",
+      "tutanota-f373ac38",
+      "vuls-5af1a227",
+      "vuls-ca3f6b1d",
+      "vuls-e1fab805",
+      "vuls-ef2be3d6",
+      "webclients-08bb0991",
+      "webclients-5f0745dd",
+      "webclients-715dbd4e",
+      "webclients-c5a2089c",
+      "webclients-e65cc5f3"
+     ],
+     "solved_config": 45,
+     "solved_baseline": 46,
+     "solved_diff": -1,
+     "config_solved_baseline_not": 0,
+     "baseline_solved_config_not": 1,
+     "exact_mcnemar_p": 1.0,
+     "mean_reward_diff": -0.02127659574468085,
+     "mean_reward_diff_95ci_bootstrap": [
+      -0.06382978723404255,
+      0
+     ],
+     "est_cost_ratio_total": 2.243533893516578,
+     "mean_wall_min_diff": 3.8142553191489363,
+     "baseline": "plain-sonnet",
+     "exact_mcnemar_p_holm": 1
+    },
+    "pstack-cc-sonnet": {
+     "tasks": 47,
+     "task_list": [
+      "NodeBB-8168c6c4",
+      "ansible-b748edea",
+      "ansible-c1f2df47",
+      "ansible-d33bedc4",
+      "ansible-d62496fe",
+      "ansible-de5858f4",
+      "ansible-e9e60012",
+      "element-web-5dfde12c",
+      "element-web-66d0b318",
+      "element-web-772df302",
+      "element-web-ecfd1736",
+      "flipt-2ca5dfb3",
+      "flipt-3d5a345f",
+      "flipt-524f2773",
+      "flipt-c188284f",
+      "flipt-cd18e54a",
+      "flipt-e2bd19da",
+      "navidrome-69e0a266",
+      "navidrome-874b17b8",
+      "navidrome-bf2bcb12",
+      "openlibrary-0dc5b20f",
+      "openlibrary-322d7a46",
+      "openlibrary-53d376b1",
+      "openlibrary-6e889f4a",
+      "openlibrary-7cbfb812",
+      "openlibrary-a48fd6ba",
+      "openlibrary-b67138b3",
+      "qutebrowser-3e21c821",
+      "qutebrowser-c09e1439",
+      "qutebrowser-deeb15d6",
+      "qutebrowser-e70f5b03",
+      "teleport-1316e672",
+      "teleport-2b15263e",
+      "teleport-65438e6e",
+      "teleport-7744f72c",
+      "teleport-eda668c3",
+      "teleport-f432a71a",
+      "tutanota-f373ac38",
+      "vuls-5af1a227",
+      "vuls-ca3f6b1d",
+      "vuls-e1fab805",
+      "vuls-ef2be3d6",
+      "webclients-08bb0991",
+      "webclients-5f0745dd",
+      "webclients-715dbd4e",
+      "webclients-c5a2089c",
+      "webclients-e65cc5f3"
+     ],
+     "solved_config": 43,
+     "solved_baseline": 46,
+     "solved_diff": -3,
+     "config_solved_baseline_not": 0,
+     "baseline_solved_config_not": 3,
+     "exact_mcnemar_p": 0.25,
+     "mean_reward_diff": -0.06382978723404255,
+     "mean_reward_diff_95ci_bootstrap": [
+      -0.14893617021276595,
+      0
+     ],
+     "est_cost_ratio_total": 2.874191167088931,
+     "mean_wall_min_diff": 10.798936170212766,
+     "baseline": "plain-sonnet",
+     "exact_mcnemar_p_holm": 1
+    },
+    "pstack-sonnet": {
+     "tasks": 9,
+     "task_list": [
+      "ansible-d62496fe",
+      "ansible-e9e60012",
+      "element-web-772df302",
+      "element-web-ecfd1736",
+      "flipt-524f2773",
+      "flipt-e2bd19da",
+      "navidrome-69e0a266",
+      "teleport-65438e6e",
+      "vuls-5af1a227"
+     ],
+     "solved_config": 8,
+     "solved_baseline": 9,
+     "solved_diff": -1,
+     "config_solved_baseline_not": 0,
+     "baseline_solved_config_not": 1,
+     "exact_mcnemar_p": 1.0,
+     "mean_reward_diff": -0.1111111111111111,
+     "mean_reward_diff_95ci_bootstrap": [
+      -0.3333333333333333,
+      0
+     ],
+     "est_cost_ratio_total": 3.5428152969894224,
+     "mean_wall_min_diff": 16.57111111111111,
+     "baseline": "plain-sonnet",
+     "exact_mcnemar_p_holm": 1
+    },
+    "gstack-sonnet": {
+     "tasks": 47,
+     "task_list": [
+      "NodeBB-8168c6c4",
+      "ansible-b748edea",
+      "ansible-c1f2df47",
+      "ansible-d33bedc4",
+      "ansible-d62496fe",
+      "ansible-de5858f4",
+      "ansible-e9e60012",
+      "element-web-5dfde12c",
+      "element-web-66d0b318",
+      "element-web-772df302",
+      "element-web-ecfd1736",
+      "flipt-2ca5dfb3",
+      "flipt-3d5a345f",
+      "flipt-524f2773",
+      "flipt-c188284f",
+      "flipt-cd18e54a",
+      "flipt-e2bd19da",
+      "navidrome-69e0a266",
+      "navidrome-874b17b8",
+      "navidrome-bf2bcb12",
+      "openlibrary-0dc5b20f",
+      "openlibrary-322d7a46",
+      "openlibrary-53d376b1",
+      "openlibrary-6e889f4a",
+      "openlibrary-7cbfb812",
+      "openlibrary-a48fd6ba",
+      "openlibrary-b67138b3",
+      "qutebrowser-3e21c821",
+      "qutebrowser-c09e1439",
+      "qutebrowser-deeb15d6",
+      "qutebrowser-e70f5b03",
+      "teleport-1316e672",
+      "teleport-2b15263e",
+      "teleport-65438e6e",
+      "teleport-7744f72c",
+      "teleport-eda668c3",
+      "teleport-f432a71a",
+      "tutanota-f373ac38",
+      "vuls-5af1a227",
+      "vuls-ca3f6b1d",
+      "vuls-e1fab805",
+      "vuls-ef2be3d6",
+      "webclients-08bb0991",
+      "webclients-5f0745dd",
+      "webclients-715dbd4e",
+      "webclients-c5a2089c",
+      "webclients-e65cc5f3"
+     ],
+     "solved_config": 40,
+     "solved_baseline": 46,
+     "solved_diff": -6,
+     "config_solved_baseline_not": 0,
+     "baseline_solved_config_not": 6,
+     "exact_mcnemar_p": 0.03125,
+     "mean_reward_diff": -0.1276595744680851,
+     "mean_reward_diff_95ci_bootstrap": [
+      -0.23404255319148937,
+      -0.0425531914893617
+     ],
+     "est_cost_ratio_total": 12.985040008749065,
+     "mean_wall_min_diff": 40.36021276595745,
+     "baseline": "plain-sonnet",
+     "exact_mcnemar_p_holm": 0.25
+    }
+   },
+   "opus_pstack_cc": {
+    "pstack-cc_vs_plain": {
+     "tasks": 47,
+     "task_list": [
+      "NodeBB-8168c6c4",
+      "ansible-b748edea",
+      "ansible-c1f2df47",
+      "ansible-d33bedc4",
+      "ansible-d62496fe",
+      "ansible-de5858f4",
+      "ansible-e9e60012",
+      "element-web-5dfde12c",
+      "element-web-66d0b318",
+      "element-web-772df302",
+      "element-web-ecfd1736",
+      "flipt-2ca5dfb3",
+      "flipt-3d5a345f",
+      "flipt-524f2773",
+      "flipt-c188284f",
+      "flipt-cd18e54a",
+      "flipt-e2bd19da",
+      "navidrome-69e0a266",
+      "navidrome-874b17b8",
+      "navidrome-bf2bcb12",
+      "openlibrary-0dc5b20f",
+      "openlibrary-322d7a46",
+      "openlibrary-53d376b1",
+      "openlibrary-6e889f4a",
+      "openlibrary-7cbfb812",
+      "openlibrary-a48fd6ba",
+      "openlibrary-b67138b3",
+      "qutebrowser-3e21c821",
+      "qutebrowser-c09e1439",
+      "qutebrowser-deeb15d6",
+      "qutebrowser-e70f5b03",
+      "teleport-1316e672",
+      "teleport-2b15263e",
+      "teleport-65438e6e",
+      "teleport-7744f72c",
+      "teleport-eda668c3",
+      "teleport-f432a71a",
+      "tutanota-f373ac38",
+      "vuls-5af1a227",
+      "vuls-ca3f6b1d",
+      "vuls-e1fab805",
+      "vuls-ef2be3d6",
+      "webclients-08bb0991",
+      "webclients-5f0745dd",
+      "webclients-715dbd4e",
+      "webclients-c5a2089c",
+      "webclients-e65cc5f3"
+     ],
+     "solved_config": 44,
+     "solved_baseline": 46,
+     "solved_diff": -2,
+     "config_solved_baseline_not": 0,
+     "baseline_solved_config_not": 2,
+     "exact_mcnemar_p": 0.5,
+     "mean_reward_diff": -0.0425531914893617,
+     "mean_reward_diff_95ci_bootstrap": [
+      -0.10638297872340426,
+      0.0
+     ],
+     "est_cost_ratio_total": 1.8896200712677858,
+     "mean_wall_min_diff": -0.5236170212765957,
+     "config": "pstack-cc",
+     "baseline": "plain",
+     "exact_mcnemar_p_holm": 1
+    },
+    "pstack-cc_vs_pstack": {
+     "tasks": 47,
+     "task_list": [
+      "NodeBB-8168c6c4",
+      "ansible-b748edea",
+      "ansible-c1f2df47",
+      "ansible-d33bedc4",
+      "ansible-d62496fe",
+      "ansible-de5858f4",
+      "ansible-e9e60012",
+      "element-web-5dfde12c",
+      "element-web-66d0b318",
+      "element-web-772df302",
+      "element-web-ecfd1736",
+      "flipt-2ca5dfb3",
+      "flipt-3d5a345f",
+      "flipt-524f2773",
+      "flipt-c188284f",
+      "flipt-cd18e54a",
+      "flipt-e2bd19da",
+      "navidrome-69e0a266",
+      "navidrome-874b17b8",
+      "navidrome-bf2bcb12",
+      "openlibrary-0dc5b20f",
+      "openlibrary-322d7a46",
+      "openlibrary-53d376b1",
+      "openlibrary-6e889f4a",
+      "openlibrary-7cbfb812",
+      "openlibrary-a48fd6ba",
+      "openlibrary-b67138b3",
+      "qutebrowser-3e21c821",
+      "qutebrowser-c09e1439",
+      "qutebrowser-deeb15d6",
+      "qutebrowser-e70f5b03",
+      "teleport-1316e672",
+      "teleport-2b15263e",
+      "teleport-65438e6e",
+      "teleport-7744f72c",
+      "teleport-eda668c3",
+      "teleport-f432a71a",
+      "tutanota-f373ac38",
+      "vuls-5af1a227",
+      "vuls-ca3f6b1d",
+      "vuls-e1fab805",
+      "vuls-ef2be3d6",
+      "webclients-08bb0991",
+      "webclients-5f0745dd",
+      "webclients-715dbd4e",
+      "webclients-c5a2089c",
+      "webclients-e65cc5f3"
+     ],
+     "solved_config": 44,
+     "solved_baseline": 46,
+     "solved_diff": -2,
+     "config_solved_baseline_not": 0,
+     "baseline_solved_config_not": 2,
+     "exact_mcnemar_p": 0.5,
+     "mean_reward_diff": -0.0425531914893617,
+     "mean_reward_diff_95ci_bootstrap": [
+      -0.10638297872340426,
+      0.0
+     ],
+     "est_cost_ratio_total": 0.8814894319842915,
+     "mean_wall_min_diff": -7.49531914893617,
+     "config": "pstack-cc",
+     "baseline": "pstack",
+     "exact_mcnemar_p_holm": 1
+    },
+    "pstack_vs_plain": {
+     "tasks": 47,
+     "task_list": [
+      "NodeBB-8168c6c4",
+      "ansible-b748edea",
+      "ansible-c1f2df47",
+      "ansible-d33bedc4",
+      "ansible-d62496fe",
+      "ansible-de5858f4",
+      "ansible-e9e60012",
+      "element-web-5dfde12c",
+      "element-web-66d0b318",
+      "element-web-772df302",
+      "element-web-ecfd1736",
+      "flipt-2ca5dfb3",
+      "flipt-3d5a345f",
+      "flipt-524f2773",
+      "flipt-c188284f",
+      "flipt-cd18e54a",
+      "flipt-e2bd19da",
+      "navidrome-69e0a266",
+      "navidrome-874b17b8",
+      "navidrome-bf2bcb12",
+      "openlibrary-0dc5b20f",
+      "openlibrary-322d7a46",
+      "openlibrary-53d376b1",
+      "openlibrary-6e889f4a",
+      "openlibrary-7cbfb812",
+      "openlibrary-a48fd6ba",
+      "openlibrary-b67138b3",
+      "qutebrowser-3e21c821",
+      "qutebrowser-c09e1439",
+      "qutebrowser-deeb15d6",
+      "qutebrowser-e70f5b03",
+      "teleport-1316e672",
+      "teleport-2b15263e",
+      "teleport-65438e6e",
+      "teleport-7744f72c",
+      "teleport-eda668c3",
+      "teleport-f432a71a",
+      "tutanota-f373ac38",
+      "vuls-5af1a227",
+      "vuls-ca3f6b1d",
+      "vuls-e1fab805",
+      "vuls-ef2be3d6",
+      "webclients-08bb0991",
+      "webclients-5f0745dd",
+      "webclients-715dbd4e",
+      "webclients-c5a2089c",
+      "webclients-e65cc5f3"
+     ],
+     "solved_config": 46,
+     "solved_baseline": 46,
+     "solved_diff": 0,
+     "config_solved_baseline_not": 0,
+     "baseline_solved_config_not": 0,
+     "exact_mcnemar_p": 1.0,
+     "mean_reward_diff": 0.0,
+     "mean_reward_diff_95ci_bootstrap": [
+      0.0,
+      0.0
+     ],
+     "est_cost_ratio_total": 2.1436673007118476,
+     "mean_wall_min_diff": 6.971702127659574,
+     "config": "pstack",
+     "baseline": "plain",
+     "exact_mcnemar_p_holm": 1
+    },
+    "matched_tasks": 47,
+    "note": "pstack and plain are the main Opus arms from runs_main.csv (PC); pstack-cc is from the VM. All three comparisons use the same task set."
+   },
+   "grid": {
+    "rows": [
+     "haiku",
+     "sonnet",
+     "opus"
+    ],
+    "cols": [
+     "plain",
+     "tstack",
+     "pstack-cc",
+     "gstack",
+     "pstack-cursor"
+    ],
+    "matched_across_small_models": {
+     "tasks": 47,
+     "task_list": [
+      "NodeBB-8168c6c4",
+      "ansible-b748edea",
+      "ansible-c1f2df47",
+      "ansible-d33bedc4",
+      "ansible-d62496fe",
+      "ansible-de5858f4",
+      "ansible-e9e60012",
+      "element-web-5dfde12c",
+      "element-web-66d0b318",
+      "element-web-772df302",
+      "element-web-ecfd1736",
+      "flipt-2ca5dfb3",
+      "flipt-3d5a345f",
+      "flipt-524f2773",
+      "flipt-c188284f",
+      "flipt-cd18e54a",
+      "flipt-e2bd19da",
+      "navidrome-69e0a266",
+      "navidrome-874b17b8",
+      "navidrome-bf2bcb12",
+      "openlibrary-0dc5b20f",
+      "openlibrary-322d7a46",
+      "openlibrary-53d376b1",
+      "openlibrary-6e889f4a",
+      "openlibrary-7cbfb812",
+      "openlibrary-a48fd6ba",
+      "openlibrary-b67138b3",
+      "qutebrowser-3e21c821",
+      "qutebrowser-c09e1439",
+      "qutebrowser-deeb15d6",
+      "qutebrowser-e70f5b03",
+      "teleport-1316e672",
+      "teleport-2b15263e",
+      "teleport-65438e6e",
+      "teleport-7744f72c",
+      "teleport-eda668c3",
+      "teleport-f432a71a",
+      "tutanota-f373ac38",
+      "vuls-5af1a227",
+      "vuls-ca3f6b1d",
+      "vuls-e1fab805",
+      "vuls-ef2be3d6",
+      "webclients-08bb0991",
+      "webclients-5f0745dd",
+      "webclients-715dbd4e",
+      "webclients-c5a2089c",
+      "webclients-e65cc5f3"
+     ],
+     "cells": {
+      "haiku": {
+       "plain": 0.8936170212765957,
+       "tstack": 0.8936170212765957,
+       "pstack-cc": 0.851063829787234,
+       "gstack": 0.8723404255319149
+      },
+      "sonnet": {
+       "plain": 0.9787234042553191,
+       "tstack": 0.9574468085106383,
+       "pstack-cc": 0.9148936170212766,
+       "gstack": 0.851063829787234
+      }
+     }
+    },
+    "matched_per_model": {
+     "haiku": {
+      "tasks": 47,
+      "cells": {
+       "plain": 0.8936170212765957,
+       "tstack": 0.8936170212765957,
+       "pstack-cc": 0.851063829787234,
+       "gstack": 0.8723404255319149,
+       "pstack-cursor": {
+        "tasks": 9,
+        "solve_rate": 0.8888888888888888,
+        "plain_solve_rate_same_tasks": 0.8888888888888888
+       }
+      }
+     },
+     "sonnet": {
+      "tasks": 47,
+      "cells": {
+       "plain": 0.9787234042553191,
+       "tstack": 0.9574468085106383,
+       "pstack-cc": 0.9148936170212766,
+       "gstack": 0.851063829787234,
+       "pstack-cursor": {
+        "tasks": 9,
+        "solve_rate": 0.8888888888888888,
+        "plain_solve_rate_same_tasks": 1.0
+       }
+      }
+     },
+     "opus": {
+      "tasks": 47,
+      "cells": {
+       "plain": 0.9787234042553191,
+       "pstack-cc": 0.9361702127659575,
+       "gstack": 0.9148936170212766,
+       "pstack-cursor": 0.9787234042553191
+      },
+      "note": "tstack cell left empty: the Opus tstack arms are versioned (v4g..v4k) and reported by build_data.py."
+     }
+    }
+   },
+   "paired_vs_plain_same_model_holm_family": [
+    "gstack-haiku",
+    "gstack-sonnet",
+    "pstack-cc-haiku",
+    "pstack-cc-sonnet",
+    "pstack-haiku",
+    "pstack-sonnet",
+    "tstack-haiku",
+    "tstack-sonnet"
+   ]
+  },
+  "RoadmapBench": {
+   "configs": {
+    "plain-haiku": {
+     "graded": 19,
+     "solved": 9,
+     "solve_rate": 0.47368421052631576,
+     "solve_rate_95ci_wilson": [
+      0.27329505487448547,
+      0.6829251748817489
+     ],
+     "mean_reward": 0.8083333333333333,
+     "timeouts": 0,
+     "est_cost_per_run": 1.088384210526316,
+     "est_cost_per_solve": 2.2977000000000003,
+     "est_cost_per_solve_haiku_long_upper": 2.850033333333333,
+     "mean_wall_min": 27.67842105263158,
+     "wall_min_by_machine": {
+      "vm": {
+       "n": 19,
+       "mean_wall_min": 27.67842105263158
+      }
+     },
+     "tokens_output_mean": 153217.94736842104,
+     "model": "haiku",
+     "family": "plain",
+     "family_public": "Plain Claude Code"
+    },
+    "tstack-haiku": {
+     "graded": 19,
+     "solved": 9,
+     "solve_rate": 0.47368421052631576,
+     "solve_rate_95ci_wilson": [
+      0.27329505487448547,
+      0.6829251748817489
+     ],
+     "mean_reward": 0.7257309941520468,
+     "timeouts": 0,
+     "est_cost_per_run": 1.1974263157894738,
+     "est_cost_per_solve": 2.5279000000000003,
+     "est_cost_per_solve_haiku_long_upper": 3.363611111111111,
+     "mean_wall_min": 26.57894736842105,
+     "wall_min_by_machine": {
+      "vm": {
+       "n": 19,
+       "mean_wall_min": 26.57894736842105
+      }
+     },
+     "tokens_output_mean": 186919.94736842104,
+     "model": "haiku",
+     "family": "tstack",
+     "family_public": "HippoStack (tstack)"
+    },
+    "pstack-cc-haiku": {
+     "graded": 19,
+     "solved": 8,
+     "solve_rate": 0.42105263157894735,
+     "solve_rate_95ci_wilson": [
+      0.2314162039203038,
+      0.6372444853483988
+     ],
+     "mean_reward": 0.7150318979266348,
+     "timeouts": 2,
+     "est_cost_per_run": 1.1983315789473685,
+     "est_cost_per_solve": 2.8460375,
+     "est_cost_per_solve_haiku_long_upper": 4.9599875,
+     "mean_wall_min": 43.032105263157895,
+     "wall_min_by_machine": {
+      "vm": {
+       "n": 19,
+       "mean_wall_min": 43.032105263157895
+      }
+     },
+     "tokens_output_mean": 277361.4736842105,
+     "model": "haiku",
+     "family": "pstack-cc",
+     "family_public": "pstack (Claude Code build)"
+    },
+    "pstack-haiku": {
+     "graded": 0,
+     "solved": 0,
+     "solve_rate": null,
+     "solve_rate_95ci_wilson": [
+      null,
+      null
+     ],
+     "mean_reward": null,
+     "timeouts": 0,
+     "est_cost_per_run": null,
+     "est_cost_per_solve": null,
+     "est_cost_per_solve_haiku_long_upper": null,
+     "mean_wall_min": null,
+     "wall_min_by_machine": {},
+     "tokens_output_mean": null,
+     "model": "haiku",
+     "family": "pstack-cursor",
+     "family_public": "pstack (Cursor source tree)"
+    },
+    "gstack-haiku": {
+     "graded": 19,
+     "solved": 4,
+     "solve_rate": 0.21052631578947367,
+     "solve_rate_95ci_wilson": [
+      0.08507538491591576,
+      0.43334714240266087
+     ],
+     "mean_reward": 0.4418260119996962,
+     "timeouts": 1,
+     "est_cost_per_run": 3.6965105263157896,
+     "est_cost_per_solve": 17.558425,
+     "est_cost_per_solve_haiku_long_upper": 22.204425,
+     "mean_wall_min": 64.48631578947368,
+     "wall_min_by_machine": {
+      "vm": {
+       "n": 19,
+       "mean_wall_min": 64.48631578947368
+      }
+     },
+     "tokens_output_mean": 589524.6315789474,
+     "model": "haiku",
+     "family": "gstack",
+     "family_public": "gstack"
+    },
+    "plain-sonnet": {
+     "graded": 19,
+     "solved": 14,
+     "solve_rate": 0.7368421052631579,
+     "solve_rate_95ci_wilson": [
+      0.5120803155892935,
+      0.8819376166045982
+     ],
+     "mean_reward": 0.8935672514619883,
+     "timeouts": 0,
+     "est_cost_per_run": 2.1186052631578947,
+     "est_cost_per_solve": 2.8752500000000003,
+     "est_cost_per_solve_haiku_long_upper": 2.8752500000000003,
+     "mean_wall_min": 32.119473684210526,
+     "wall_min_by_machine": {
+      "vm": {
+       "n": 19,
+       "mean_wall_min": 32.119473684210526
+      }
+     },
+     "tokens_output_mean": 80559.52631578948,
+     "model": "sonnet",
+     "family": "plain",
+     "family_public": "Plain Claude Code"
+    },
+    "tstack-sonnet": {
+     "graded": 19,
+     "solved": 15,
+     "solve_rate": 0.7894736842105263,
+     "solve_rate_95ci_wilson": [
+      0.5666528575973392,
+      0.9149246150840843
+     ],
+     "mean_reward": 0.8592105263157894,
+     "timeouts": 1,
+     "est_cost_per_run": 2.4527578947368425,
+     "est_cost_per_solve": 3.106826666666667,
+     "est_cost_per_solve_haiku_long_upper": 3.106826666666667,
+     "mean_wall_min": 33.346315789473685,
+     "wall_min_by_machine": {
+      "vm": {
+       "n": 19,
+       "mean_wall_min": 33.346315789473685
+      }
+     },
+     "tokens_output_mean": 90049.73684210527,
+     "model": "sonnet",
+     "family": "tstack",
+     "family_public": "HippoStack (tstack)"
+    },
+    "pstack-cc-sonnet": {
+     "graded": 19,
+     "solved": 13,
+     "solve_rate": 0.6842105263157895,
+     "solve_rate_95ci_wilson": [
+      0.4601001017506463,
+      0.846358289955714
+     ],
+     "mean_reward": 0.8343567251461989,
+     "timeouts": 3,
+     "est_cost_per_run": 5.708284210526315,
+     "est_cost_per_solve": 8.342876923076922,
+     "est_cost_per_solve_haiku_long_upper": 8.342876923076922,
+     "mean_wall_min": 66.24,
+     "wall_min_by_machine": {
+      "vm": {
+       "n": 19,
+       "mean_wall_min": 66.24
+      }
+     },
+     "tokens_output_mean": 171636.26315789475,
+     "model": "sonnet",
+     "family": "pstack-cc",
+     "family_public": "pstack (Claude Code build)"
+    },
+    "pstack-sonnet": {
+     "graded": 0,
+     "solved": 0,
+     "solve_rate": null,
+     "solve_rate_95ci_wilson": [
+      null,
+      null
+     ],
+     "mean_reward": null,
+     "timeouts": 0,
+     "est_cost_per_run": null,
+     "est_cost_per_solve": null,
+     "est_cost_per_solve_haiku_long_upper": null,
+     "mean_wall_min": null,
+     "wall_min_by_machine": {},
+     "tokens_output_mean": null,
+     "model": "sonnet",
+     "family": "pstack-cursor",
+     "family_public": "pstack (Cursor source tree)"
+    },
+    "gstack-sonnet": {
+     "graded": 19,
+     "solved": 7,
+     "solve_rate": 0.3684210526315789,
+     "solve_rate_95ci_wilson": [
+      0.19149272376273843,
+      0.5896084250184328
+     ],
+     "mean_reward": 0.7189545834282677,
+     "timeouts": 10,
+     "est_cost_per_run": 13.769268421052633,
+     "est_cost_per_solve": 37.37372857142857,
+     "est_cost_per_solve_haiku_long_upper": 37.37372857142857,
+     "mean_wall_min": 105.81894736842105,
+     "wall_min_by_machine": {
+      "vm": {
+       "n": 19,
+       "mean_wall_min": 105.81894736842105
+      }
+     },
+     "tokens_output_mean": 474460.7368421053,
+     "model": "sonnet",
+     "family": "gstack",
+     "family_public": "gstack"
+    },
+    "pstack-cc": {
+     "graded": 19,
+     "solved": 13,
+     "solve_rate": 0.6842105263157895,
+     "solve_rate_95ci_wilson": [
+      0.4601001017506463,
+      0.846358289955714
+     ],
+     "mean_reward": 0.8488721804511278,
+     "timeouts": 1,
+     "est_cost_per_run": 10.222757894736842,
+     "est_cost_per_solve": 14.940953846153848,
+     "est_cost_per_solve_haiku_long_upper": 14.940953846153848,
+     "mean_wall_min": 47.61105263157895,
+     "wall_min_by_machine": {
+      "vm": {
+       "n": 19,
+       "mean_wall_min": 47.61105263157895
+      }
+     },
+     "tokens_output_mean": 137205.68421052632,
+     "model": "opus",
+     "family": "pstack-cc",
+     "family_public": "pstack (Claude Code build)"
+    }
+   },
+   "coverage": {
+    "tasks_total": 19,
+    "tasks_graded": {
+     "plain-haiku": 19,
+     "tstack-haiku": 19,
+     "pstack-cc-haiku": 19,
+     "pstack-haiku": 0,
+     "gstack-haiku": 19,
+     "plain-sonnet": 19,
+     "tstack-sonnet": 19,
+     "pstack-cc-sonnet": 19,
+     "pstack-sonnet": 0,
+     "gstack-sonnet": 19,
+     "pstack-cc": 19
+    },
+    "arms_with_zero_rows": [
+     "pstack-haiku",
+     "pstack-sonnet"
+    ],
+    "partial": true
+   },
+   "paired_vs_plain_same_model": {
+    "tstack-haiku": {
+     "tasks": 19,
+     "task_list": [
+      "dsl-2.1.0",
+      "dsl-2.2.0",
+      "fal-1.3.0",
+      "fal-2.0.0",
+      "fbr-2.27.0",
+      "fbr-2.37.0",
+      "fyn-2.1.0",
+      "glz-3.0.0",
+      "ktx-0.10.0",
+      "mko-3.0.0",
+      "opt-2.0.0",
+      "plr-1.0.0",
+      "prm-5.0.0",
+      "pyg-1.6.3",
+      "rat-0.21.0",
+      "slt-1.0.0",
+      "spc-3.1.0",
+      "tpl-3.0.0",
+      "vbt-1.1.0"
+     ],
+     "solved_config": 9,
+     "solved_baseline": 9,
+     "solved_diff": 0,
+     "config_solved_baseline_not": 1,
+     "baseline_solved_config_not": 1,
+     "exact_mcnemar_p": 1.0,
+     "mean_reward_diff": -0.08260233918128654,
+     "mean_reward_diff_95ci_bootstrap": [
+      -0.21257309941520466,
+      0.030263157894736846
+     ],
+     "est_cost_ratio_total": 1.1001871436654045,
+     "mean_wall_min_diff": -1.0994736842105268,
+     "baseline": "plain-haiku",
+     "exact_mcnemar_p_holm": 1
+    },
+    "pstack-cc-haiku": {
+     "tasks": 19,
+     "task_list": [
+      "dsl-2.1.0",
+      "dsl-2.2.0",
+      "fal-1.3.0",
+      "fal-2.0.0",
+      "fbr-2.27.0",
+      "fbr-2.37.0",
+      "fyn-2.1.0",
+      "glz-3.0.0",
+      "ktx-0.10.0",
+      "mko-3.0.0",
+      "opt-2.0.0",
+      "plr-1.0.0",
+      "prm-5.0.0",
+      "pyg-1.6.3",
+      "rat-0.21.0",
+      "slt-1.0.0",
+      "spc-3.1.0",
+      "tpl-3.0.0",
+      "vbt-1.1.0"
+     ],
+     "solved_config": 8,
+     "solved_baseline": 9,
+     "solved_diff": -1,
+     "config_solved_baseline_not": 1,
+     "baseline_solved_config_not": 2,
+     "exact_mcnemar_p": 1.0,
+     "mean_reward_diff": -0.09330143540669857,
+     "mean_reward_diff_95ci_bootstrap": [
+      -0.21710526315789475,
+      -0.0011961722488038266
+     ],
+     "est_cost_ratio_total": 1.1010188932894247,
+     "mean_wall_min_diff": 15.353684210526314,
+     "baseline": "plain-haiku",
+     "exact_mcnemar_p_holm": 1
+    },
+    "pstack-haiku": {
+     "tasks": 0,
+     "baseline": "plain-haiku"
+    },
+    "gstack-haiku": {
+     "tasks": 19,
+     "task_list": [
+      "dsl-2.1.0",
+      "dsl-2.2.0",
+      "fal-1.3.0",
+      "fal-2.0.0",
+      "fbr-2.27.0",
+      "fbr-2.37.0",
+      "fyn-2.1.0",
+      "glz-3.0.0",
+      "ktx-0.10.0",
+      "mko-3.0.0",
+      "opt-2.0.0",
+      "plr-1.0.0",
+      "prm-5.0.0",
+      "pyg-1.6.3",
+      "rat-0.21.0",
+      "slt-1.0.0",
+      "spc-3.1.0",
+      "tpl-3.0.0",
+      "vbt-1.1.0"
+     ],
+     "solved_config": 4,
+     "solved_baseline": 9,
+     "solved_diff": -5,
+     "config_solved_baseline_not": 1,
+     "baseline_solved_config_not": 6,
+     "exact_mcnemar_p": 0.125,
+     "mean_reward_diff": -0.3665073213336371,
+     "mean_reward_diff_95ci_bootstrap": [
+      -0.5195357256778309,
+      -0.20817047922837398
+     ],
+     "est_cost_ratio_total": 3.396328695845604,
+     "mean_wall_min_diff": 36.80789473684211,
+     "baseline": "plain-haiku",
+     "exact_mcnemar_p_holm": 0.625
+    },
+    "tstack-sonnet": {
+     "tasks": 19,
+     "task_list": [
+      "dsl-2.1.0",
+      "dsl-2.2.0",
+      "fal-1.3.0",
+      "fal-2.0.0",
+      "fbr-2.27.0",
+      "fbr-2.37.0",
+      "fyn-2.1.0",
+      "glz-3.0.0",
+      "ktx-0.10.0",
+      "mko-3.0.0",
+      "opt-2.0.0",
+      "plr-1.0.0",
+      "prm-5.0.0",
+      "pyg-1.6.3",
+      "rat-0.21.0",
+      "slt-1.0.0",
+      "spc-3.1.0",
+      "tpl-3.0.0",
+      "vbt-1.1.0"
+     ],
+     "solved_config": 15,
+     "solved_baseline": 14,
+     "solved_diff": 1,
+     "config_solved_baseline_not": 2,
+     "baseline_solved_config_not": 1,
+     "exact_mcnemar_p": 1.0,
+     "mean_reward_diff": -0.03435672514619883,
+     "mean_reward_diff_95ci_bootstrap": [
+      -0.15935672514619884,
+      0.06286549707602339
+     ],
+     "est_cost_ratio_total": 1.1577229309252612,
+     "mean_wall_min_diff": 1.2268421052631566,
+     "baseline": "plain-sonnet",
+     "exact_mcnemar_p_holm": 1
+    },
+    "pstack-cc-sonnet": {
+     "tasks": 19,
+     "task_list": [
+      "dsl-2.1.0",
+      "dsl-2.2.0",
+      "fal-1.3.0",
+      "fal-2.0.0",
+      "fbr-2.27.0",
+      "fbr-2.37.0",
+      "fyn-2.1.0",
+      "glz-3.0.0",
+      "ktx-0.10.0",
+      "mko-3.0.0",
+      "opt-2.0.0",
+      "plr-1.0.0",
+      "prm-5.0.0",
+      "pyg-1.6.3",
+      "rat-0.21.0",
+      "slt-1.0.0",
+      "spc-3.1.0",
+      "tpl-3.0.0",
+      "vbt-1.1.0"
+     ],
+     "solved_config": 13,
+     "solved_baseline": 14,
+     "solved_diff": -1,
+     "config_solved_baseline_not": 2,
+     "baseline_solved_config_not": 3,
+     "exact_mcnemar_p": 1.0,
+     "mean_reward_diff": -0.05921052631578947,
+     "mean_reward_diff_95ci_bootstrap": [
+      -0.195906432748538,
+      0.039473684210526314
+     ],
+     "est_cost_ratio_total": 2.6943594966897284,
+     "mean_wall_min_diff": 34.120526315789476,
+     "baseline": "plain-sonnet",
+     "exact_mcnemar_p_holm": 1
+    },
+    "pstack-sonnet": {
+     "tasks": 0,
+     "baseline": "plain-sonnet"
+    },
+    "gstack-sonnet": {
+     "tasks": 19,
+     "task_list": [
+      "dsl-2.1.0",
+      "dsl-2.2.0",
+      "fal-1.3.0",
+      "fal-2.0.0",
+      "fbr-2.27.0",
+      "fbr-2.37.0",
+      "fyn-2.1.0",
+      "glz-3.0.0",
+      "ktx-0.10.0",
+      "mko-3.0.0",
+      "opt-2.0.0",
+      "plr-1.0.0",
+      "prm-5.0.0",
+      "pyg-1.6.3",
+      "rat-0.21.0",
+      "slt-1.0.0",
+      "spc-3.1.0",
+      "tpl-3.0.0",
+      "vbt-1.1.0"
+     ],
+     "solved_config": 7,
+     "solved_baseline": 14,
+     "solved_diff": -7,
+     "config_solved_baseline_not": 0,
+     "baseline_solved_config_not": 7,
+     "exact_mcnemar_p": 0.015625,
+     "mean_reward_diff": -0.17461266803372066,
+     "mean_reward_diff_95ci_bootstrap": [
+      -0.3014354066985646,
+      -0.07174185463659148
+     ],
+     "est_cost_ratio_total": 6.49921373296732,
+     "mean_wall_min_diff": 73.69947368421053,
+     "baseline": "plain-sonnet",
+     "exact_mcnemar_p_holm": 0.09375
+    }
+   },
+   "opus_pstack_cc": {
+    "pstack-cc_vs_plain": {
+     "tasks": 19,
+     "task_list": [
+      "dsl-2.1.0",
+      "dsl-2.2.0",
+      "fal-1.3.0",
+      "fal-2.0.0",
+      "fbr-2.27.0",
+      "fbr-2.37.0",
+      "fyn-2.1.0",
+      "glz-3.0.0",
+      "ktx-0.10.0",
+      "mko-3.0.0",
+      "opt-2.0.0",
+      "plr-1.0.0",
+      "prm-5.0.0",
+      "pyg-1.6.3",
+      "rat-0.21.0",
+      "slt-1.0.0",
+      "spc-3.1.0",
+      "tpl-3.0.0",
+      "vbt-1.1.0"
+     ],
+     "solved_config": 13,
+     "solved_baseline": 16,
+     "solved_diff": -3,
+     "config_solved_baseline_not": 0,
+     "baseline_solved_config_not": 3,
+     "exact_mcnemar_p": 0.25,
+     "mean_reward_diff": -0.039285714285714285,
+     "mean_reward_diff_95ci_bootstrap": [
+      -0.09454887218045113,
+      0.0
+     ],
+     "est_cost_ratio_total": 2.2319354846123263,
+     "mean_wall_min_diff": 11.288947368421052,
+     "config": "pstack-cc",
+     "baseline": "plain",
+     "exact_mcnemar_p_holm": 0.75
+    },
+    "pstack-cc_vs_pstack": {
+     "tasks": 19,
+     "task_list": [
+      "dsl-2.1.0",
+      "dsl-2.2.0",
+      "fal-1.3.0",
+      "fal-2.0.0",
+      "fbr-2.27.0",
+      "fbr-2.37.0",
+      "fyn-2.1.0",
+      "glz-3.0.0",
+      "ktx-0.10.0",
+      "mko-3.0.0",
+      "opt-2.0.0",
+      "plr-1.0.0",
+      "prm-5.0.0",
+      "pyg-1.6.3",
+      "rat-0.21.0",
+      "slt-1.0.0",
+      "spc-3.1.0",
+      "tpl-3.0.0",
+      "vbt-1.1.0"
+     ],
+     "solved_config": 13,
+     "solved_baseline": 14,
+     "solved_diff": -1,
+     "config_solved_baseline_not": 1,
+     "baseline_solved_config_not": 2,
+     "exact_mcnemar_p": 1.0,
+     "mean_reward_diff": -0.01180033416875522,
+     "mean_reward_diff_95ci_bootstrap": [
+      -0.06296992481203008,
+      0.027568922305764413
+     ],
+     "est_cost_ratio_total": 1.1280749725288128,
+     "mean_wall_min_diff": -0.7921052631578946,
+     "config": "pstack-cc",
+     "baseline": "pstack",
+     "exact_mcnemar_p_holm": 1
+    },
+    "pstack_vs_plain": {
+     "tasks": 19,
+     "task_list": [
+      "dsl-2.1.0",
+      "dsl-2.2.0",
+      "fal-1.3.0",
+      "fal-2.0.0",
+      "fbr-2.27.0",
+      "fbr-2.37.0",
+      "fyn-2.1.0",
+      "glz-3.0.0",
+      "ktx-0.10.0",
+      "mko-3.0.0",
+      "opt-2.0.0",
+      "plr-1.0.0",
+      "prm-5.0.0",
+      "pyg-1.6.3",
+      "rat-0.21.0",
+      "slt-1.0.0",
+      "spc-3.1.0",
+      "tpl-3.0.0",
+      "vbt-1.1.0"
+     ],
+     "solved_config": 14,
+     "solved_baseline": 16,
+     "solved_diff": -2,
+     "config_solved_baseline_not": 0,
+     "baseline_solved_config_not": 2,
+     "exact_mcnemar_p": 0.5,
+     "mean_reward_diff": -0.027485380116959068,
+     "mean_reward_diff_95ci_bootstrap": [
+      -0.07017543859649122,
+      0.0
+     ],
+     "est_cost_ratio_total": 1.978534706437979,
+     "mean_wall_min_diff": 12.081052631578947,
+     "config": "pstack",
+     "baseline": "plain",
+     "exact_mcnemar_p_holm": 1
+    },
+    "matched_tasks": 19,
+    "note": "pstack and plain are the main Opus arms from runs_main.csv (PC); pstack-cc is from the VM. All three comparisons use the same task set."
+   },
+   "grid": {
+    "rows": [
+     "haiku",
+     "sonnet",
+     "opus"
+    ],
+    "cols": [
+     "plain",
+     "tstack",
+     "pstack-cc",
+     "gstack",
+     "pstack-cursor"
+    ],
+    "matched_across_small_models": {
+     "tasks": 19,
+     "task_list": [
+      "dsl-2.1.0",
+      "dsl-2.2.0",
+      "fal-1.3.0",
+      "fal-2.0.0",
+      "fbr-2.27.0",
+      "fbr-2.37.0",
+      "fyn-2.1.0",
+      "glz-3.0.0",
+      "ktx-0.10.0",
+      "mko-3.0.0",
+      "opt-2.0.0",
+      "plr-1.0.0",
+      "prm-5.0.0",
+      "pyg-1.6.3",
+      "rat-0.21.0",
+      "slt-1.0.0",
+      "spc-3.1.0",
+      "tpl-3.0.0",
+      "vbt-1.1.0"
+     ],
+     "cells": {
+      "haiku": {
+       "plain": 0.47368421052631576,
+       "tstack": 0.47368421052631576,
+       "pstack-cc": 0.42105263157894735,
+       "gstack": 0.21052631578947367
+      },
+      "sonnet": {
+       "plain": 0.7368421052631579,
+       "tstack": 0.7894736842105263,
+       "pstack-cc": 0.6842105263157895,
+       "gstack": 0.3684210526315789
+      }
+     }
+    },
+    "matched_per_model": {
+     "haiku": {
+      "tasks": 19,
+      "cells": {
+       "plain": 0.47368421052631576,
+       "tstack": 0.47368421052631576,
+       "pstack-cc": 0.42105263157894735,
+       "gstack": 0.21052631578947367,
+       "pstack-cursor": {
+        "tasks": 0,
+        "solve_rate": null,
+        "plain_solve_rate_same_tasks": null
+       }
+      }
+     },
+     "sonnet": {
+      "tasks": 19,
+      "cells": {
+       "plain": 0.7368421052631579,
+       "tstack": 0.7894736842105263,
+       "pstack-cc": 0.6842105263157895,
+       "gstack": 0.3684210526315789,
+       "pstack-cursor": {
+        "tasks": 0,
+        "solve_rate": null,
+        "plain_solve_rate_same_tasks": null
+       }
+      }
+     },
+     "opus": {
+      "tasks": 19,
+      "cells": {
+       "plain": 0.8421052631578947,
+       "pstack-cc": 0.6842105263157895,
+       "gstack": 0.5789473684210527,
+       "pstack-cursor": 0.7368421052631579
+      },
+      "note": "tstack cell left empty: the Opus tstack arms are versioned (v4g..v4k) and reported by build_data.py."
+     }
+    }
+   },
+   "paired_vs_plain_same_model_holm_family": [
+    "gstack-haiku",
+    "gstack-sonnet",
+    "pstack-cc-haiku",
+    "pstack-cc-sonnet",
+    "tstack-haiku",
+    "tstack-sonnet"
+   ]
+  }
+ }
+}

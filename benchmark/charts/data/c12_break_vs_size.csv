@@ -1,0 +1,13 @@
+benchmark,model,half,broken,plain_solved,break_rate,median_gold_lines
+SWE-Bench Pro,Haiku 5.5,smaller,2,65,0.0308,212
+SWE-Bench Pro,Haiku 5.5,larger,5,60,0.0833,212
+SWE-Bench Pro,Sonnet 5.6,smaller,6,72,0.0833,212
+SWE-Bench Pro,Sonnet 5.6,larger,4,66,0.0606,212
+SWE-Bench Pro,Opus 5.6,smaller,2,72,0.0278,212
+SWE-Bench Pro,Opus 5.6,larger,3,66,0.0455,212
+RoadmapBench,Haiku 5.5,smaller,4,18,0.2222,4273
+RoadmapBench,Haiku 5.5,larger,5,9,0.5556,4273
+RoadmapBench,Sonnet 5.6,smaller,5,24,0.2083,4273
+RoadmapBench,Sonnet 5.6,larger,6,18,0.3333,4273
+RoadmapBench,Opus 5.6,smaller,7,30,0.2333,4273
+RoadmapBench,Opus 5.6,larger,3,18,0.1667,4273

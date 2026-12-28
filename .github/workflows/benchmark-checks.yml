@@ -1,0 +1,28 @@
+# Offline checks for the benchmark write-up. No secrets, no network calls after checkout, no model calls.
+name: benchmark-checks
+on:
+  pull_request:
+    paths: ['TECHNICAL_REPORT.md', 'README.md', 'benchmark/**', 'assets/**']
+  push:
+    branches: [main]
+    paths: ['TECHNICAL_REPORT.md', 'README.md', 'benchmark/**', 'assets/**']
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.14'
+      - run: pip install -r benchmark/requirements.txt
+      - name: Rebuild charts and tables from the published data
+        run: bash benchmark/rebuild.sh
+      - name: Audit statistics
+        run: python3 -I benchmark/analysis/audit_stats.py benchmark
+      - name: Consistency, rounding, chart and link checks
+        run: python3 -I benchmark/checks/check_all.py
+      - name: Data and chart numbers unchanged by the rebuild (PNG bytes depend on installed fonts, so they are not compared)
+        run: git diff --exit-code -- benchmark/charts/data benchmark/data benchmark/derived/capability_tables.md benchmark/NUMBERS.md

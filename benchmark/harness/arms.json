@@ -1,0 +1,207 @@
+{
+  "plain": {
+    "prompts": [
+      "{TASK}"
+    ]
+  },
+  "pstack": {
+    "prompts": [
+      "/pstack:poteto-mode {TASK}"
+    ]
+  },
+  "gstack": {
+    "prompts": [
+      "/autoplan {TASK}",
+      "Build it.",
+      "/review",
+      "/qa"
+    ]
+  },
+  "tstack-v4g": {
+    "prompts": [
+      "/tstack {TASK}"
+    ],
+    "home": "tstack-v4g",
+    "realModels": true,
+    "mainModel": "claude-haiku-5-5",
+    "effort": null,
+    "note": "tstack v4g (f053635) as its launcher starts it: Haiku session, default effort, real models"
+  },
+  "tstack-v4g-opus": {
+    "prompts": [
+      "/tstack {TASK}"
+    ],
+    "home": "tstack-v4g",
+    "note": "tstack v4g (f053635) pinned to Opus 5.6 for every role and the session, like plain/pstack/gstack"
+  },
+  "tstack-v4j": {
+    "prompts": [
+      "/tstack {TASK}"
+    ],
+    "home": "tstack-v4j",
+    "realModels": true,
+    "mainModel": "claude-haiku-5-5",
+    "effort": null,
+    "note": "standalone extra arm: tstack v4j (334d425) = v4g + fixes from the round-2 loss analysis; Haiku lead hands the coding to a Sonnet/Opus 5.6 developer"
+  },
+  "plain-haiku": {
+    "prompts": [
+      "{TASK}"
+    ],
+    "home": "plain",
+    "pinModel": "claude-haiku-5-5",
+    "note": "baseline: plain Claude Code, every model name pinned to Haiku 5.5, effort high"
+  },
+  "plain-sonnet": {
+    "prompts": [
+      "{TASK}"
+    ],
+    "home": "plain",
+    "pinModel": "claude-sonnet-5-6",
+    "note": "baseline: plain Claude Code, every model name pinned to Sonnet 5.6, effort high"
+  },
+  "tstack-haiku": {
+    "prompts": [
+      "/tstack {TASK}"
+    ],
+    "home": "tstack-v4g",
+    "pinModel": "claude-haiku-5-5",
+    "note": "tstack v4g (f053635), every role and the session pinned to claude-haiku-5-5, effort high"
+  },
+  "pstack-haiku": {
+    "prompts": [
+      "/pstack:poteto-mode {TASK}"
+    ],
+    "home": "pstack",
+    "pinModel": "claude-haiku-5-5",
+    "note": "pstack, every role and the session pinned to claude-haiku-5-5, effort high"
+  },
+  "gstack-haiku": {
+    "prompts": [
+      "/autoplan {TASK}",
+      "Build it.",
+      "/review",
+      "/qa"
+    ],
+    "home": "gstack",
+    "pinModel": "claude-haiku-5-5",
+    "note": "gstack, every role and the session pinned to claude-haiku-5-5, effort high"
+  },
+  "tstack-sonnet": {
+    "prompts": [
+      "/tstack {TASK}"
+    ],
+    "home": "tstack-v4g",
+    "pinModel": "claude-sonnet-5-6",
+    "note": "tstack v4g (f053635), every role and the session pinned to claude-sonnet-5-6, effort high"
+  },
+  "pstack-sonnet": {
+    "prompts": [
+      "/pstack:poteto-mode {TASK}"
+    ],
+    "home": "pstack",
+    "pinModel": "claude-sonnet-5-6",
+    "note": "pstack, every role and the session pinned to claude-sonnet-5-6, effort high"
+  },
+  "gstack-sonnet": {
+    "prompts": [
+      "/autoplan {TASK}",
+      "Build it.",
+      "/review",
+      "/qa"
+    ],
+    "home": "gstack",
+    "pinModel": "claude-sonnet-5-6",
+    "note": "gstack, every role and the session pinned to claude-sonnet-5-6, effort high"
+  },
+  "plain-parallel": {
+    "prompts": [
+      "{TASK}\n\nWork with parallel helpers. Use the Agent tool to run independent work at the same time, sending several Agent calls in one message: for example, at the start send two or three agents to explore different parts of the code at once, and when your change is done, send one agent to run the relevant tests while another re-reads the task and checks every requirement against your diff. You decide how to split the work."
+    ],
+    "home": "plain",
+    "note": "plain Claude Code pinned to Opus 5.6 like plain, plus one paragraph after the task asking it to use parallel helper agents (plain used none in 25 of 25 runs)"
+  },
+  "tstack-v4k": {
+    "prompts": [
+      "/tstack {TASK}"
+    ],
+    "home": "tstack-v4k",
+    "realModels": true,
+    "mainModel": "claude-haiku-5-5",
+    "effort": null,
+    "note": "standalone extra arm: tstack v4k (28b4001) = v4j + thin solo lane: Haiku lead hands the task's exact words to one Opus 5.6 developer at once, a PreToolUse hook blocks the lead from editing project files, review only on big jobs"
+  },
+  "pstack-cc": {
+    "prompts": [
+      "/pstack:poteto-mode {TASK}"
+    ],
+    "home": "pstack-cc",
+    "note": "pstack 0.15.51 Claude Code build (cursor/plugins harness/pstack/claude-code @37a77f7), added Dec 26 after finding the pstack arms loaded the Cursor source tree; otherwise identical to pstack"
+  },
+  "pstack-cc-haiku": {
+    "prompts": [
+      "/pstack:poteto-mode {TASK}"
+    ],
+    "home": "pstack-cc",
+    "pinModel": "claude-haiku-5-5",
+    "note": "pstack 0.15.51 Claude Code build (cursor/plugins harness/pstack/claude-code @37a77f7), added Dec 26 after finding the pstack arms loaded the Cursor source tree; otherwise identical to pstack-haiku"
+  },
+  "pstack-cc-sonnet": {
+    "prompts": [
+      "/pstack:poteto-mode {TASK}"
+    ],
+    "home": "pstack-cc",
+    "pinModel": "claude-sonnet-5-6",
+    "note": "pstack 0.15.51 Claude Code build (cursor/plugins harness/pstack/claude-code @37a77f7), added Dec 26 after finding the pstack arms loaded the Cursor source tree; otherwise identical to pstack-sonnet"
+  },
+  "gstack-full": {
+    "prompts": [
+      "/office-hours {TASK}",
+      "/autoplan",
+      "Build it.",
+      "/review",
+      "/qa",
+      "/gstack-ship"
+    ],
+    "home": "gstack",
+    "realModels": true,
+    "mainModel": "claude-opus-5-6",
+    "effort": null,
+    "codex": true,
+    "capMin": 240,
+    "note": "as designed (owner, Dec 26): gstack 1.113.1.0's documented loop /office-hours, /autoplan, build, /review, /qa, /gstack-ship; Codex 0.174.0 on the owner's ChatGPT plan as its outside voice; Opus 5.6 session at Claude Code's default effort; every model name means its own model; 240-min cap; Codex runs with gstack's GSTACK_CODEX_NO_SANDBOX=1 because Codex's bubblewrap sandbox cannot start in the run containers"
+  },
+  "pstack-cc-full": {
+    "prompts": [
+      "/pstack:poteto-mode {TASK}"
+    ],
+    "home": "pstack-cc-default",
+    "realModels": true,
+    "mainModel": "claude-opus-5-6",
+    "effort": null,
+    "capMin": 240,
+    "note": "as designed (owner, Dec 26): pstack 0.15.51 Claude Code build with no pstack-models rule, so its own defaults apply (code opus xhigh, panel seats fable high, opus high, and the Gemini seat on the session model per its Claude Code adapter); Opus 5.6 session at Claude Code's default effort; real models; 240-min cap"
+  },
+  "tstack-full": {
+    "prompts": [
+      "/tstack Use the full team. {TASK}"
+    ],
+    "home": "tstack-v4g-fix",
+    "realModels": true,
+    "mainModel": "claude-opus-5-6",
+    "effort": null,
+    "capMin": 240,
+    "note": "as designed (owner, Dec 26): tstack v4g (f053635) + router fix 86c2b43 (step 1 honors 'use the full team'), prompt '/tstack Use the full team. <task>', Opus 5.6 session as manager (chain.md full lane: Manager = main session, opus; on a Haiku session the validation run skipped most of the chain), default effort, real models (Fable CTO, Sonnet builders/testers as the skill spawns them); 240-min cap"
+  },
+  "plain-full": {
+    "prompts": [
+      "{TASK}"
+    ],
+    "realModels": true,
+    "mainModel": "claude-opus-5-6",
+    "effort": null,
+    "capMin": 240,
+    "note": "baseline for the as-designed arms (owner, Dec 26): plain Claude Code, Opus 5.6 session at Claude Code's default effort (medium, as observed), real models, 240-min cap",
+    "home": "plain"
+  }
+}

@@ -1,0 +1,4 @@
+{
+ "note": "SWE-Bench Pro tasks used to design HippoStack versions before the main (Opus 5.6) round. PREREG-56 (Dec 21): v4g was changed after diagnosing 3 of the 47 tasks in the earlier Opus 5.5 round; those 3 are reported separately from the other 44. v4j and v4k were designed from failures on all 47 SWE tasks (in-sample on SWE-Bench Pro); RoadmapBench is fresh for every version.",
+ "v4g": ["openlibrary-b67138b3", "openlibrary-322d7a46", "ansible-c1f2df47"]
+}

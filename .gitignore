@@ -2,3 +2,6 @@ node_modules/
 .hippostack/evidence/
 .hippostack/secrets.md
 journal.md
+.DS_Store
+__pycache__/
+*.pyc

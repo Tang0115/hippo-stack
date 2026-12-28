@@ -1,0 +1,1515 @@
+{
+ "note": "Paired against plain on the same model. solved = reward >= 1. Complexity halves split at the median gold-patch size (lines added + deleted) of the graded tasks in each benchmark.",
+ "median_gold_lines": {
+  "SWE-Bench Pro": 212,
+  "RoadmapBench": 4273
+ },
+ "pairs": [
+  {
+   "model": "Opus 5.6",
+   "config": "plain-parallel",
+   "arm": "plain-parallel",
+   "baseline": "plain",
+   "benchmark": "SWE-Bench Pro",
+   "paired_tasks": 47,
+   "all": {
+    "n": 47,
+    "rescued": 0,
+    "broken": 1,
+    "net": -1,
+    "plain_solved": 46,
+    "config_solved": 45,
+    "reward_diff_sum": -1.0,
+    "rescued_tasks": [],
+    "broken_tasks": [
+     "qutebrowser-3e21c821"
+    ]
+   },
+   "smaller": {
+    "n": 24,
+    "rescued": 0,
+    "broken": 1,
+    "net": -1,
+    "plain_solved": 24,
+    "config_solved": 23,
+    "reward_diff_sum": -1.0,
+    "rescued_tasks": [],
+    "broken_tasks": [
+     "qutebrowser-3e21c821"
+    ]
+   },
+   "larger": {
+    "n": 23,
+    "rescued": 0,
+    "broken": 0,
+    "net": 0,
+    "plain_solved": 22,
+    "config_solved": 22,
+    "reward_diff_sum": 0.0,
+    "rescued_tasks": [],
+    "broken_tasks": []
+   }
+  },
+  {
+   "model": "Opus 5.6",
+   "config": "plain-parallel",
+   "arm": "plain-parallel",
+   "baseline": "plain",
+   "benchmark": "RoadmapBench",
+   "paired_tasks": 19,
+   "all": {
+    "n": 19,
+    "rescued": 0,
+    "broken": 1,
+    "net": -1,
+    "plain_solved": 16,
+    "config_solved": 15,
+    "reward_diff_sum": -0.7,
+    "rescued_tasks": [],
+    "broken_tasks": [
+     "dsl-2.2.0"
+    ]
+   },
+   "smaller": {
+    "n": 10,
+    "rescued": 0,
+    "broken": 0,
+    "net": 0,
+    "plain_solved": 10,
+    "config_solved": 10,
+    "reward_diff_sum": 0.0,
+    "rescued_tasks": [],
+    "broken_tasks": []
+   },
+   "larger": {
+    "n": 9,
+    "rescued": 0,
+    "broken": 1,
+    "net": -1,
+    "plain_solved": 6,
+    "config_solved": 5,
+    "reward_diff_sum": -0.7,
+    "rescued_tasks": [],
+    "broken_tasks": [
+     "dsl-2.2.0"
+    ]
+   }
+  },
+  {
+   "model": "Opus 5.6",
+   "config": "pstack",
+   "arm": "pstack",
+   "baseline": "plain",
+   "benchmark": "SWE-Bench Pro",
+   "paired_tasks": 47,
+   "all": {
+    "n": 47,
+    "rescued": 0,
+    "broken": 0,
+    "net": 0,
+    "plain_solved": 46,
+    "config_solved": 46,
+    "reward_diff_sum": 0.0,
+    "rescued_tasks": [],
+    "broken_tasks": []
+   },
+   "smaller": {
+    "n": 24,
+    "rescued": 0,
+    "broken": 0,
+    "net": 0,
+    "plain_solved": 24,
+    "config_solved": 24,
+    "reward_diff_sum": 0.0,
+    "rescued_tasks": [],
+    "broken_tasks": []
+   },
+   "larger": {
+    "n": 23,
+    "rescued": 0,
+    "broken": 0,
+    "net": 0,
+    "plain_solved": 22,
+    "config_solved": 22,
+    "reward_diff_sum": 0.0,
+    "rescued_tasks": [],
+    "broken_tasks": []
+   }
+  },
+  {
+   "model": "Opus 5.6",
+   "config": "pstack",
+   "arm": "pstack",
+   "baseline": "plain",
+   "benchmark": "RoadmapBench",
+   "paired_tasks": 19,
+   "all": {
+    "n": 19,
+    "rescued": 0,
+    "broken": 2,
+    "net": -2,
+    "plain_solved": 16,
+    "config_solved": 14,
+    "reward_diff_sum": -0.522,
+    "rescued_tasks": [],
+    "broken_tasks": [
+     "fal-1.3.0",
+     "fyn-2.1.0"
+    ]
+   },
+   "smaller": {
+    "n": 10,
+    "rescued": 0,
+    "broken": 1,
+    "net": -1,
+    "plain_solved": 10,
+    "config_solved": 9,
+    "reward_diff_sum": -0.222,
+    "rescued_tasks": [],
+    "broken_tasks": [
+     "fal-1.3.0"
+    ]
+   },
+   "larger": {
+    "n": 9,
+    "rescued": 0,
+    "broken": 1,
+    "net": -1,
+    "plain_solved": 6,
+    "config_solved": 5,
+    "reward_diff_sum": -0.3,
+    "rescued_tasks": [],
+    "broken_tasks": [
+     "fyn-2.1.0"
+    ]
+   }
+  },
+  {
+   "model": "Opus 5.6",
+   "config": "pstack-cc",
+   "arm": "pstack-cc",
+   "baseline": "plain",
+   "benchmark": "SWE-Bench Pro",
+   "paired_tasks": 47,
+   "all": {
+    "n": 47,
+    "rescued": 0,
+    "broken": 2,
+    "net": -2,
+    "plain_solved": 46,
+    "config_solved": 44,
+    "reward_diff_sum": -2.0,
+    "rescued_tasks": [],
+    "broken_tasks": [
+     "ansible-c1f2df47",
+     "openlibrary-322d7a46"
+    ]
+   },
+   "smaller": {
+    "n": 24,
+    "rescued": 0,
+    "broken": 0,
+    "net": 0,
+    "plain_solved": 24,
+    "config_solved": 24,
+    "reward_diff_sum": 0.0,
+    "rescued_tasks": [],
+    "broken_tasks": []
+   },
+   "larger": {
+    "n": 23,
+    "rescued": 0,
+    "broken": 2,
+    "net": -2,
+    "plain_solved": 22,
+    "config_solved": 20,
+    "reward_diff_sum": -2.0,
+    "rescued_tasks": [],
+    "broken_tasks": [
+     "ansible-c1f2df47",
+     "openlibrary-322d7a46"
+    ]
+   }
+  },
+  {
+   "model": "Opus 5.6",
+   "config": "pstack-cc",
+   "arm": "pstack-cc",
+   "baseline": "plain",
+   "benchmark": "RoadmapBench",
+   "paired_tasks": 19,
+   "all": {
+    "n": 19,
+    "rescued": 0,
+    "broken": 3,
+    "net": -3,
+    "plain_solved": 16,
+    "config_solved": 13,
+    "reward_diff_sum": -0.746,
+    "rescued_tasks": [],
+    "broken_tasks": [
+     "fal-2.0.0",
+     "fbr-2.37.0",
+     "fyn-2.1.0"
+    ]
+   },
+   "smaller": {
+    "n": 10,
+    "rescued": 0,
+    "broken": 2,
+    "net": -2,
+    "plain_solved": 10,
+    "config_solved": 8,
+    "reward_diff_sum": -0.446,
+    "rescued_tasks": [],
+    "broken_tasks": [
+     "fal-2.0.0",
+     "fbr-2.37.0"
+    ]
+   },
+   "larger": {
+    "n": 9,
+    "rescued": 0,
+    "broken": 1,
+    "net": -1,
+    "plain_solved": 6,
+    "config_solved": 5,
+    "reward_diff_sum": -0.3,
+    "rescued_tasks": [],
+    "broken_tasks": [
+     "fyn-2.1.0"
+    ]
+   }
+  },
+  {
+   "model": "Opus 5.6",
+   "config": "gstack",
+   "arm": "gstack",
+   "baseline": "plain",
+   "benchmark": "SWE-Bench Pro",
+   "paired_tasks": 47,
+   "all": {
+    "n": 47,
+    "rescued": 0,
+    "broken": 3,
+    "net": -3,
+    "plain_solved": 46,
+    "config_solved": 43,
+    "reward_diff_sum": -3.0,
+    "rescued_tasks": [],
+    "broken_tasks": [
+     "element-web-772df302",
+     "openlibrary-322d7a46",
+     "openlibrary-6e889f4a"
+    ]
+   },
+   "smaller": {
+    "n": 24,
+    "rescued": 0,
+    "broken": 2,
+    "net": -2,
+    "plain_solved": 24,
+    "config_solved": 22,
+    "reward_diff_sum": -2.0,
+    "rescued_tasks": [],
+    "broken_tasks": [
+     "element-web-772df302",
+     "openlibrary-6e889f4a"
+    ]
+   },
+   "larger": {
+    "n": 23,
+    "rescued": 0,
+    "broken": 1,
+    "net": -1,
+    "plain_solved": 22,
+    "config_solved": 21,
+    "reward_diff_sum": -1.0,
+    "rescued_tasks": [],
+    "broken_tasks": [
+     "openlibrary-322d7a46"
+    ]
+   }
+  },
+  {
+   "model": "Opus 5.6",
+   "config": "gstack",
+   "arm": "gstack",
+   "baseline": "plain",
+   "benchmark": "RoadmapBench",
+   "paired_tasks": 19,
+   "all": {
+    "n": 19,
+    "rescued": 0,
+    "broken": 5,
+    "net": -5,
+    "plain_solved": 16,
+    "config_solved": 11,
+    "reward_diff_sum": -2.369,
+    "rescued_tasks": [],
+    "broken_tasks": [
+     "fal-1.3.0",
+     "fbr-2.37.0",
+     "fyn-2.1.0",
+     "prm-5.0.0",
+     "spc-3.1.0"
+    ]
+   },
+   "smaller": {
+    "n": 10,
+    "rescued": 0,
+    "broken": 4,
+    "net": -4,
+    "plain_solved": 10,
+    "config_solved": 6,
+    "reward_diff_sum": -1.819,
+    "rescued_tasks": [],
+    "broken_tasks": [
+     "fal-1.3.0",
+     "fbr-2.37.0",
+     "prm-5.0.0",
+     "spc-3.1.0"
+    ]
+   },
+   "larger": {
+    "n": 9,
+    "rescued": 0,
+    "broken": 1,
+    "net": -1,
+    "plain_solved": 6,
+    "config_solved": 5,
+    "reward_diff_sum": -0.55,
+    "rescued_tasks": [],
+    "broken_tasks": [
+     "fyn-2.1.0"
+    ]
+   }
+  },
+  {
+   "model": "Opus 5.6",
+   "config": "tstack-v4g-opus",
+   "arm": "tstack-v4g-opus",
+   "baseline": "plain",
+   "benchmark": "SWE-Bench Pro",
+   "paired_tasks": 47,
+   "all": {
+    "n": 47,
+    "rescued": 0,
+    "broken": 0,
+    "net": 0,
+    "plain_solved": 46,
+    "config_solved": 46,
+    "reward_diff_sum": 0.0,
+    "rescued_tasks": [],
+    "broken_tasks": []
+   },
+   "smaller": {
+    "n": 24,
+    "rescued": 0,
+    "broken": 0,
+    "net": 0,
+    "plain_solved": 24,
+    "config_solved": 24,
+    "reward_diff_sum": 0.0,
+    "rescued_tasks": [],
+    "broken_tasks": []
+   },
+   "larger": {
+    "n": 23,
+    "rescued": 0,
+    "broken": 0,
+    "net": 0,
+    "plain_solved": 22,
+    "config_solved": 22,
+    "reward_diff_sum": 0.0,
+    "rescued_tasks": [],
+    "broken_tasks": []
+   }
+  },
+  {
+   "model": "Opus 5.6",
+   "config": "tstack-v4g-opus",
+   "arm": "tstack-v4g-opus",
+   "baseline": "plain",
+   "benchmark": "RoadmapBench",
+   "paired_tasks": 19,
+   "all": {
+    "n": 19,
+    "rescued": 0,
+    "broken": 2,
+    "net": -2,
+    "plain_solved": 16,
+    "config_solved": 14,
+    "reward_diff_sum": -0.675,
+    "rescued_tasks": [],
+    "broken_tasks": [
+     "fbr-2.37.0",
+     "fyn-2.1.0"
+    ]
+   },
+   "smaller": {
+    "n": 10,
+    "rescued": 0,
+    "broken": 1,
+    "net": -1,
+    "plain_solved": 10,
+    "config_solved": 9,
+    "reward_diff_sum": -0.375,
+    "rescued_tasks": [],
+    "broken_tasks": [
+     "fbr-2.37.0"
+    ]
+   },
+   "larger": {
+    "n": 9,
+    "rescued": 0,
+    "broken": 1,
+    "net": -1,
+    "plain_solved": 6,
+    "config_solved": 5,
+    "reward_diff_sum": -0.3,
+    "rescued_tasks": [],
+    "broken_tasks": [
+     "fyn-2.1.0"
+    ]
+   }
+  },
+  {
+   "model": "mixed (vs plain Opus)",
+   "config": "tstack-v4g",
+   "arm": "tstack-v4g",
+   "baseline": "plain",
+   "benchmark": "SWE-Bench Pro",
+   "paired_tasks": 47,
+   "all": {
+    "n": 47,
+    "rescued": 0,
+    "broken": 5,
+    "net": -5,
+    "plain_solved": 46,
+    "config_solved": 41,
+    "reward_diff_sum": -5.0,
+    "rescued_tasks": [],
+    "broken_tasks": [
+     "ansible-c1f2df47",
+     "flipt-2ca5dfb3",
+     "navidrome-874b17b8",
+     "openlibrary-b67138b3",
+     "qutebrowser-e70f5b03"
+    ]
+   },
+   "smaller": {
+    "n": 24,
+    "rescued": 0,
+    "broken": 2,
+    "net": -2,
+    "plain_solved": 24,
+    "config_solved": 22,
+    "reward_diff_sum": -2.0,
+    "rescued_tasks": [],
+    "broken_tasks": [
+     "navidrome-874b17b8",
+     "qutebrowser-e70f5b03"
+    ]
+   },
+   "larger": {
+    "n": 23,
+    "rescued": 0,
+    "broken": 3,
+    "net": -3,
+    "plain_solved": 22,
+    "config_solved": 19,
+    "reward_diff_sum": -3.0,
+    "rescued_tasks": [],
+    "broken_tasks": [
+     "ansible-c1f2df47",
+     "flipt-2ca5dfb3",
+     "openlibrary-b67138b3"
+    ]
+   }
+  },
+  {
+   "model": "mixed (vs plain Opus)",
+   "config": "tstack-v4g",
+   "arm": "tstack-v4g",
+   "baseline": "plain",
+   "benchmark": "RoadmapBench",
+   "paired_tasks": 19,
+   "all": {
+    "n": 19,
+    "rescued": 1,
+    "broken": 7,
+    "net": -6,
+    "plain_solved": 16,
+    "config_solved": 10,
+    "reward_diff_sum": -2.086,
+    "rescued_tasks": [
+     "dsl-2.1.0"
+    ],
+    "broken_tasks": [
+     "dsl-2.2.0",
+     "fal-1.3.0",
+     "fbr-2.37.0",
+     "fyn-2.1.0",
+     "glz-3.0.0",
+     "opt-2.0.0",
+     "spc-3.1.0"
+    ]
+   },
+   "smaller": {
+    "n": 10,
+    "rescued": 0,
+    "broken": 3,
+    "net": -3,
+    "plain_solved": 10,
+    "config_solved": 7,
+    "reward_diff_sum": -1.153,
+    "rescued_tasks": [],
+    "broken_tasks": [
+     "fal-1.3.0",
+     "fbr-2.37.0",
+     "spc-3.1.0"
+    ]
+   },
+   "larger": {
+    "n": 9,
+    "rescued": 1,
+    "broken": 4,
+    "net": -3,
+    "plain_solved": 6,
+    "config_solved": 3,
+    "reward_diff_sum": -0.933,
+    "rescued_tasks": [
+     "dsl-2.1.0"
+    ],
+    "broken_tasks": [
+     "dsl-2.2.0",
+     "fyn-2.1.0",
+     "glz-3.0.0",
+     "opt-2.0.0"
+    ]
+   }
+  },
+  {
+   "model": "mixed (vs plain Opus)",
+   "config": "tstack-v4j",
+   "arm": "tstack-v4j",
+   "baseline": "plain",
+   "benchmark": "SWE-Bench Pro",
+   "paired_tasks": 47,
+   "all": {
+    "n": 47,
+    "rescued": 0,
+    "broken": 5,
+    "net": -5,
+    "plain_solved": 46,
+    "config_solved": 41,
+    "reward_diff_sum": -5.0,
+    "rescued_tasks": [],
+    "broken_tasks": [
+     "element-web-ecfd1736",
+     "flipt-2ca5dfb3",
+     "openlibrary-53d376b1",
+     "openlibrary-6e889f4a",
+     "qutebrowser-e70f5b03"
+    ]
+   },
+   "smaller": {
+    "n": 24,
+    "rescued": 0,
+    "broken": 4,
+    "net": -4,
+    "plain_solved": 24,
+    "config_solved": 20,
+    "reward_diff_sum": -4.0,
+    "rescued_tasks": [],
+    "broken_tasks": [
+     "element-web-ecfd1736",
+     "openlibrary-53d376b1",
+     "openlibrary-6e889f4a",
+     "qutebrowser-e70f5b03"
+    ]
+   },
+   "larger": {
+    "n": 23,
+    "rescued": 0,
+    "broken": 1,
+    "net": -1,
+    "plain_solved": 22,
+    "config_solved": 21,
+    "reward_diff_sum": -1.0,
+    "rescued_tasks": [],
+    "broken_tasks": [
+     "flipt-2ca5dfb3"
+    ]
+   }
+  },
+  {
+   "model": "mixed (vs plain Opus)",
+   "config": "tstack-v4j",
+   "arm": "tstack-v4j",
+   "baseline": "plain",
+   "benchmark": "RoadmapBench",
+   "paired_tasks": 19,
+   "all": {
+    "n": 19,
+    "rescued": 1,
+    "broken": 5,
+    "net": -4,
+    "plain_solved": 16,
+    "config_solved": 12,
+    "reward_diff_sum": -2.196,
+    "rescued_tasks": [
+     "dsl-2.1.0"
+    ],
+    "broken_tasks": [
+     "fal-1.3.0",
+     "fbr-2.27.0",
+     "fyn-2.1.0",
+     "glz-3.0.0",
+     "opt-2.0.0"
+    ]
+   },
+   "smaller": {
+    "n": 10,
+    "rescued": 0,
+    "broken": 2,
+    "net": -2,
+    "plain_solved": 10,
+    "config_solved": 8,
+    "reward_diff_sum": -0.487,
+    "rescued_tasks": [],
+    "broken_tasks": [
+     "fal-1.3.0",
+     "fbr-2.27.0"
+    ]
+   },
+   "larger": {
+    "n": 9,
+    "rescued": 1,
+    "broken": 3,
+    "net": -2,
+    "plain_solved": 6,
+    "config_solved": 4,
+    "reward_diff_sum": -1.708,
+    "rescued_tasks": [
+     "dsl-2.1.0"
+    ],
+    "broken_tasks": [
+     "fyn-2.1.0",
+     "glz-3.0.0",
+     "opt-2.0.0"
+    ]
+   }
+  },
+  {
+   "model": "mixed (vs plain Opus)",
+   "config": "tstack-v4k",
+   "arm": "tstack-v4k",
+   "baseline": "plain",
+   "benchmark": "SWE-Bench Pro",
+   "paired_tasks": 47,
+   "all": {
+    "n": 47,
+    "rescued": 0,
+    "broken": 1,
+    "net": -1,
+    "plain_solved": 46,
+    "config_solved": 45,
+    "reward_diff_sum": -1.0,
+    "rescued_tasks": [],
+    "broken_tasks": [
+     "navidrome-69e0a266"
+    ]
+   },
+   "smaller": {
+    "n": 24,
+    "rescued": 0,
+    "broken": 1,
+    "net": -1,
+    "plain_solved": 24,
+    "config_solved": 23,
+    "reward_diff_sum": -1.0,
+    "rescued_tasks": [],
+    "broken_tasks": [
+     "navidrome-69e0a266"
+    ]
+   },
+   "larger": {
+    "n": 23,
+    "rescued": 0,
+    "broken": 0,
+    "net": 0,
+    "plain_solved": 22,
+    "config_solved": 22,
+    "reward_diff_sum": 0.0,
+    "rescued_tasks": [],
+    "broken_tasks": []
+   }
+  },
+  {
+   "model": "mixed (vs plain Opus)",
+   "config": "tstack-v4k",
+   "arm": "tstack-v4k",
+   "baseline": "plain",
+   "benchmark": "RoadmapBench",
+   "paired_tasks": 19,
+   "all": {
+    "n": 19,
+    "rescued": 0,
+    "broken": 1,
+    "net": -1,
+    "plain_solved": 16,
+    "config_solved": 15,
+    "reward_diff_sum": -0.222,
+    "rescued_tasks": [],
+    "broken_tasks": [
+     "fal-1.3.0"
+    ]
+   },
+   "smaller": {
+    "n": 10,
+    "rescued": 0,
+    "broken": 1,
+    "net": -1,
+    "plain_solved": 10,
+    "config_solved": 9,
+    "reward_diff_sum": -0.222,
+    "rescued_tasks": [],
+    "broken_tasks": [
+     "fal-1.3.0"
+    ]
+   },
+   "larger": {
+    "n": 9,
+    "rescued": 0,
+    "broken": 0,
+    "net": 0,
+    "plain_solved": 6,
+    "config_solved": 6,
+    "reward_diff_sum": 0.0,
+    "rescued_tasks": [],
+    "broken_tasks": []
+   }
+  },
+  {
+   "model": "Haiku 5.5",
+   "config": "tstack",
+   "arm": "tstack-haiku",
+   "baseline": "plain-haiku",
+   "benchmark": "SWE-Bench Pro",
+   "paired_tasks": 47,
+   "all": {
+    "n": 47,
+    "rescued": 2,
+    "broken": 2,
+    "net": 0,
+    "plain_solved": 42,
+    "config_solved": 42,
+    "reward_diff_sum": 0.0,
+    "rescued_tasks": [
+     "element-web-ecfd1736",
+     "openlibrary-322d7a46"
+    ],
+    "broken_tasks": [
+     "qutebrowser-e70f5b03",
+     "webclients-e65cc5f3"
+    ]
+   },
+   "smaller": {
+    "n": 24,
+    "rescued": 1,
+    "broken": 2,
+    "net": -1,
+    "plain_solved": 22,
+    "config_solved": 21,
+    "reward_diff_sum": -1.0,
+    "rescued_tasks": [
+     "element-web-ecfd1736"
+    ],
+    "broken_tasks": [
+     "qutebrowser-e70f5b03",
+     "webclients-e65cc5f3"
+    ]
+   },
+   "larger": {
+    "n": 23,
+    "rescued": 1,
+    "broken": 0,
+    "net": 1,
+    "plain_solved": 20,
+    "config_solved": 21,
+    "reward_diff_sum": 1.0,
+    "rescued_tasks": [
+     "openlibrary-322d7a46"
+    ],
+    "broken_tasks": []
+   }
+  },
+  {
+   "model": "Haiku 5.5",
+   "config": "tstack",
+   "arm": "tstack-haiku",
+   "baseline": "plain-haiku",
+   "benchmark": "RoadmapBench",
+   "paired_tasks": 19,
+   "all": {
+    "n": 19,
+    "rescued": 1,
+    "broken": 1,
+    "net": 0,
+    "plain_solved": 9,
+    "config_solved": 9,
+    "reward_diff_sum": -1.569,
+    "rescued_tasks": [
+     "glz-3.0.0"
+    ],
+    "broken_tasks": [
+     "dsl-2.1.0"
+    ]
+   },
+   "smaller": {
+    "n": 10,
+    "rescued": 0,
+    "broken": 0,
+    "net": 0,
+    "plain_solved": 6,
+    "config_solved": 6,
+    "reward_diff_sum": -0.819,
+    "rescued_tasks": [],
+    "broken_tasks": []
+   },
+   "larger": {
+    "n": 9,
+    "rescued": 1,
+    "broken": 1,
+    "net": 0,
+    "plain_solved": 3,
+    "config_solved": 3,
+    "reward_diff_sum": -0.75,
+    "rescued_tasks": [
+     "glz-3.0.0"
+    ],
+    "broken_tasks": [
+     "dsl-2.1.0"
+    ]
+   }
+  },
+  {
+   "model": "Haiku 5.5",
+   "config": "pstack-cc",
+   "arm": "pstack-cc-haiku",
+   "baseline": "plain-haiku",
+   "benchmark": "SWE-Bench Pro",
+   "paired_tasks": 45,
+   "all": {
+    "n": 45,
+    "rescued": 0,
+    "broken": 2,
+    "net": -2,
+    "plain_solved": 41,
+    "config_solved": 39,
+    "reward_diff_sum": -2.0,
+    "rescued_tasks": [],
+    "broken_tasks": [
+     "ansible-c1f2df47",
+     "flipt-cd18e54a"
+    ]
+   },
+   "smaller": {
+    "n": 22,
+    "rescued": 0,
+    "broken": 0,
+    "net": 0,
+    "plain_solved": 21,
+    "config_solved": 21,
+    "reward_diff_sum": 0.0,
+    "rescued_tasks": [],
+    "broken_tasks": []
+   },
+   "larger": {
+    "n": 23,
+    "rescued": 0,
+    "broken": 2,
+    "net": -2,
+    "plain_solved": 20,
+    "config_solved": 18,
+    "reward_diff_sum": -2.0,
+    "rescued_tasks": [],
+    "broken_tasks": [
+     "ansible-c1f2df47",
+     "flipt-cd18e54a"
+    ]
+   }
+  },
+  {
+   "model": "Haiku 5.5",
+   "config": "pstack-cc",
+   "arm": "pstack-cc-haiku",
+   "baseline": "plain-haiku",
+   "benchmark": "RoadmapBench",
+   "paired_tasks": 19,
+   "all": {
+    "n": 19,
+    "rescued": 1,
+    "broken": 2,
+    "net": -1,
+    "plain_solved": 9,
+    "config_solved": 8,
+    "reward_diff_sum": -1.773,
+    "rescued_tasks": [
+     "prm-5.0.0"
+    ],
+    "broken_tasks": [
+     "dsl-2.1.0",
+     "ktx-0.10.0"
+    ]
+   },
+   "smaller": {
+    "n": 10,
+    "rescued": 1,
+    "broken": 0,
+    "net": 1,
+    "plain_solved": 6,
+    "config_solved": 7,
+    "reward_diff_sum": 0.125,
+    "rescued_tasks": [
+     "prm-5.0.0"
+    ],
+    "broken_tasks": []
+   },
+   "larger": {
+    "n": 9,
+    "rescued": 0,
+    "broken": 2,
+    "net": -2,
+    "plain_solved": 3,
+    "config_solved": 1,
+    "reward_diff_sum": -1.898,
+    "rescued_tasks": [],
+    "broken_tasks": [
+     "dsl-2.1.0",
+     "ktx-0.10.0"
+    ]
+   }
+  },
+  {
+   "model": "Haiku 5.5",
+   "config": "pstack-cursor-tree",
+   "arm": "pstack-haiku",
+   "baseline": "plain-haiku",
+   "benchmark": "SWE-Bench Pro",
+   "paired_tasks": 9,
+   "all": {
+    "n": 9,
+    "rescued": 0,
+    "broken": 0,
+    "net": 0,
+    "plain_solved": 8,
+    "config_solved": 8,
+    "reward_diff_sum": 0.0,
+    "rescued_tasks": [],
+    "broken_tasks": []
+   },
+   "smaller": {
+    "n": 8,
+    "rescued": 0,
+    "broken": 0,
+    "net": 0,
+    "plain_solved": 7,
+    "config_solved": 7,
+    "reward_diff_sum": 0.0,
+    "rescued_tasks": [],
+    "broken_tasks": []
+   },
+   "larger": {
+    "n": 1,
+    "rescued": 0,
+    "broken": 0,
+    "net": 0,
+    "plain_solved": 1,
+    "config_solved": 1,
+    "reward_diff_sum": 0.0,
+    "rescued_tasks": [],
+    "broken_tasks": []
+   }
+  },
+  {
+   "model": "Haiku 5.5",
+   "config": "gstack",
+   "arm": "gstack-haiku",
+   "baseline": "plain-haiku",
+   "benchmark": "SWE-Bench Pro",
+   "paired_tasks": 47,
+   "all": {
+    "n": 47,
+    "rescued": 2,
+    "broken": 3,
+    "net": -1,
+    "plain_solved": 42,
+    "config_solved": 41,
+    "reward_diff_sum": -1.0,
+    "rescued_tasks": [
+     "element-web-ecfd1736",
+     "openlibrary-b67138b3"
+    ],
+    "broken_tasks": [
+     "ansible-c1f2df47",
+     "flipt-2ca5dfb3",
+     "flipt-cd18e54a"
+    ]
+   },
+   "smaller": {
+    "n": 24,
+    "rescued": 1,
+    "broken": 0,
+    "net": 1,
+    "plain_solved": 22,
+    "config_solved": 23,
+    "reward_diff_sum": 1.0,
+    "rescued_tasks": [
+     "element-web-ecfd1736"
+    ],
+    "broken_tasks": []
+   },
+   "larger": {
+    "n": 23,
+    "rescued": 1,
+    "broken": 3,
+    "net": -2,
+    "plain_solved": 20,
+    "config_solved": 18,
+    "reward_diff_sum": -2.0,
+    "rescued_tasks": [
+     "openlibrary-b67138b3"
+    ],
+    "broken_tasks": [
+     "ansible-c1f2df47",
+     "flipt-2ca5dfb3",
+     "flipt-cd18e54a"
+    ]
+   }
+  },
+  {
+   "model": "Haiku 5.5",
+   "config": "gstack",
+   "arm": "gstack-haiku",
+   "baseline": "plain-haiku",
+   "benchmark": "RoadmapBench",
+   "paired_tasks": 19,
+   "all": {
+    "n": 19,
+    "rescued": 1,
+    "broken": 6,
+    "net": -5,
+    "plain_solved": 9,
+    "config_solved": 4,
+    "reward_diff_sum": -6.964,
+    "rescued_tasks": [
+     "dsl-2.2.0"
+    ],
+    "broken_tasks": [
+     "dsl-2.1.0",
+     "fal-2.0.0",
+     "fbr-2.27.0",
+     "pyg-1.6.3",
+     "rat-0.21.0",
+     "vbt-1.1.0"
+    ]
+   },
+   "smaller": {
+    "n": 10,
+    "rescued": 0,
+    "broken": 4,
+    "net": -4,
+    "plain_solved": 6,
+    "config_solved": 2,
+    "reward_diff_sum": -4.48,
+    "rescued_tasks": [],
+    "broken_tasks": [
+     "fal-2.0.0",
+     "fbr-2.27.0",
+     "rat-0.21.0",
+     "vbt-1.1.0"
+    ]
+   },
+   "larger": {
+    "n": 9,
+    "rescued": 1,
+    "broken": 2,
+    "net": -1,
+    "plain_solved": 3,
+    "config_solved": 2,
+    "reward_diff_sum": -2.483,
+    "rescued_tasks": [
+     "dsl-2.2.0"
+    ],
+    "broken_tasks": [
+     "dsl-2.1.0",
+     "pyg-1.6.3"
+    ]
+   }
+  },
+  {
+   "model": "Sonnet 5.6",
+   "config": "tstack",
+   "arm": "tstack-sonnet",
+   "baseline": "plain-sonnet",
+   "benchmark": "SWE-Bench Pro",
+   "paired_tasks": 47,
+   "all": {
+    "n": 47,
+    "rescued": 0,
+    "broken": 1,
+    "net": -1,
+    "plain_solved": 46,
+    "config_solved": 45,
+    "reward_diff_sum": -1.0,
+    "rescued_tasks": [],
+    "broken_tasks": [
+     "openlibrary-322d7a46"
+    ]
+   },
+   "smaller": {
+    "n": 24,
+    "rescued": 0,
+    "broken": 0,
+    "net": 0,
+    "plain_solved": 24,
+    "config_solved": 24,
+    "reward_diff_sum": 0.0,
+    "rescued_tasks": [],
+    "broken_tasks": []
+   },
+   "larger": {
+    "n": 23,
+    "rescued": 0,
+    "broken": 1,
+    "net": -1,
+    "plain_solved": 22,
+    "config_solved": 21,
+    "reward_diff_sum": -1.0,
+    "rescued_tasks": [],
+    "broken_tasks": [
+     "openlibrary-322d7a46"
+    ]
+   }
+  },
+  {
+   "model": "Sonnet 5.6",
+   "config": "tstack",
+   "arm": "tstack-sonnet",
+   "baseline": "plain-sonnet",
+   "benchmark": "RoadmapBench",
+   "paired_tasks": 19,
+   "all": {
+    "n": 19,
+    "rescued": 2,
+    "broken": 1,
+    "net": 1,
+    "plain_solved": 14,
+    "config_solved": 15,
+    "reward_diff_sum": -0.653,
+    "rescued_tasks": [
+     "fal-1.3.0",
+     "fbr-2.37.0"
+    ],
+    "broken_tasks": [
+     "dsl-2.1.0"
+    ]
+   },
+   "smaller": {
+    "n": 10,
+    "rescued": 2,
+    "broken": 0,
+    "net": 2,
+    "plain_solved": 8,
+    "config_solved": 10,
+    "reward_diff_sum": 0.597,
+    "rescued_tasks": [
+     "fal-1.3.0",
+     "fbr-2.37.0"
+    ],
+    "broken_tasks": []
+   },
+   "larger": {
+    "n": 9,
+    "rescued": 0,
+    "broken": 1,
+    "net": -1,
+    "plain_solved": 6,
+    "config_solved": 5,
+    "reward_diff_sum": -1.25,
+    "rescued_tasks": [],
+    "broken_tasks": [
+     "dsl-2.1.0"
+    ]
+   }
+  },
+  {
+   "model": "Sonnet 5.6",
+   "config": "pstack-cc",
+   "arm": "pstack-cc-sonnet",
+   "baseline": "plain-sonnet",
+   "benchmark": "SWE-Bench Pro",
+   "paired_tasks": 47,
+   "all": {
+    "n": 47,
+    "rescued": 0,
+    "broken": 3,
+    "net": -3,
+    "plain_solved": 46,
+    "config_solved": 43,
+    "reward_diff_sum": -3.0,
+    "rescued_tasks": [],
+    "broken_tasks": [
+     "flipt-524f2773",
+     "navidrome-69e0a266",
+     "openlibrary-322d7a46"
+    ]
+   },
+   "smaller": {
+    "n": 24,
+    "rescued": 0,
+    "broken": 2,
+    "net": -2,
+    "plain_solved": 24,
+    "config_solved": 22,
+    "reward_diff_sum": -2.0,
+    "rescued_tasks": [],
+    "broken_tasks": [
+     "flipt-524f2773",
+     "navidrome-69e0a266"
+    ]
+   },
+   "larger": {
+    "n": 23,
+    "rescued": 0,
+    "broken": 1,
+    "net": -1,
+    "plain_solved": 22,
+    "config_solved": 21,
+    "reward_diff_sum": -1.0,
+    "rescued_tasks": [],
+    "broken_tasks": [
+     "openlibrary-322d7a46"
+    ]
+   }
+  },
+  {
+   "model": "Sonnet 5.6",
+   "config": "pstack-cc",
+   "arm": "pstack-cc-sonnet",
+   "baseline": "plain-sonnet",
+   "benchmark": "RoadmapBench",
+   "paired_tasks": 19,
+   "all": {
+    "n": 19,
+    "rescued": 2,
+    "broken": 3,
+    "net": -1,
+    "plain_solved": 14,
+    "config_solved": 13,
+    "reward_diff_sum": -1.125,
+    "rescued_tasks": [
+     "fal-1.3.0",
+     "fbr-2.37.0"
+    ],
+    "broken_tasks": [
+     "dsl-2.1.0",
+     "opt-2.0.0",
+     "spc-3.1.0"
+    ]
+   },
+   "smaller": {
+    "n": 10,
+    "rescued": 2,
+    "broken": 1,
+    "net": 1,
+    "plain_solved": 8,
+    "config_solved": 9,
+    "reward_diff_sum": 0.375,
+    "rescued_tasks": [
+     "fal-1.3.0",
+     "fbr-2.37.0"
+    ],
+    "broken_tasks": [
+     "spc-3.1.0"
+    ]
+   },
+   "larger": {
+    "n": 9,
+    "rescued": 0,
+    "broken": 2,
+    "net": -2,
+    "plain_solved": 6,
+    "config_solved": 4,
+    "reward_diff_sum": -1.5,
+    "rescued_tasks": [],
+    "broken_tasks": [
+     "dsl-2.1.0",
+     "opt-2.0.0"
+    ]
+   }
+  },
+  {
+   "model": "Sonnet 5.6",
+   "config": "pstack-cursor-tree",
+   "arm": "pstack-sonnet",
+   "baseline": "plain-sonnet",
+   "benchmark": "SWE-Bench Pro",
+   "paired_tasks": 9,
+   "all": {
+    "n": 9,
+    "rescued": 0,
+    "broken": 1,
+    "net": -1,
+    "plain_solved": 9,
+    "config_solved": 8,
+    "reward_diff_sum": -1.0,
+    "rescued_tasks": [],
+    "broken_tasks": [
+     "navidrome-69e0a266"
+    ]
+   },
+   "smaller": {
+    "n": 8,
+    "rescued": 0,
+    "broken": 1,
+    "net": -1,
+    "plain_solved": 8,
+    "config_solved": 7,
+    "reward_diff_sum": -1.0,
+    "rescued_tasks": [],
+    "broken_tasks": [
+     "navidrome-69e0a266"
+    ]
+   },
+   "larger": {
+    "n": 1,
+    "rescued": 0,
+    "broken": 0,
+    "net": 0,
+    "plain_solved": 1,
+    "config_solved": 1,
+    "reward_diff_sum": 0.0,
+    "rescued_tasks": [],
+    "broken_tasks": []
+   }
+  },
+  {
+   "model": "Sonnet 5.6",
+   "config": "gstack",
+   "arm": "gstack-sonnet",
+   "baseline": "plain-sonnet",
+   "benchmark": "SWE-Bench Pro",
+   "paired_tasks": 47,
+   "all": {
+    "n": 47,
+    "rescued": 0,
+    "broken": 6,
+    "net": -6,
+    "plain_solved": 46,
+    "config_solved": 40,
+    "reward_diff_sum": -6.0,
+    "rescued_tasks": [],
+    "broken_tasks": [
+     "ansible-de5858f4",
+     "navidrome-69e0a266",
+     "openlibrary-322d7a46",
+     "qutebrowser-e70f5b03",
+     "teleport-eda668c3",
+     "tutanota-f373ac38"
+    ]
+   },
+   "smaller": {
+    "n": 24,
+    "rescued": 0,
+    "broken": 4,
+    "net": -4,
+    "plain_solved": 24,
+    "config_solved": 20,
+    "reward_diff_sum": -4.0,
+    "rescued_tasks": [],
+    "broken_tasks": [
+     "navidrome-69e0a266",
+     "qutebrowser-e70f5b03",
+     "teleport-eda668c3",
+     "tutanota-f373ac38"
+    ]
+   },
+   "larger": {
+    "n": 23,
+    "rescued": 0,
+    "broken": 2,
+    "net": -2,
+    "plain_solved": 22,
+    "config_solved": 20,
+    "reward_diff_sum": -2.0,
+    "rescued_tasks": [],
+    "broken_tasks": [
+     "ansible-de5858f4",
+     "openlibrary-322d7a46"
+    ]
+   }
+  },
+  {
+   "model": "Sonnet 5.6",
+   "config": "gstack",
+   "arm": "gstack-sonnet",
+   "baseline": "plain-sonnet",
+   "benchmark": "RoadmapBench",
+   "paired_tasks": 19,
+   "all": {
+    "n": 19,
+    "rescued": 0,
+    "broken": 7,
+    "net": -7,
+    "plain_solved": 14,
+    "config_solved": 7,
+    "reward_diff_sum": -3.318,
+    "rescued_tasks": [],
+    "broken_tasks": [
+     "dsl-2.1.0",
+     "fal-2.0.0",
+     "ktx-0.10.0",
+     "opt-2.0.0",
+     "prm-5.0.0",
+     "rat-0.21.0",
+     "spc-3.1.0"
+    ]
+   },
+   "smaller": {
+    "n": 10,
+    "rescued": 0,
+    "broken": 4,
+    "net": -4,
+    "plain_solved": 8,
+    "config_solved": 4,
+    "reward_diff_sum": -1.17,
+    "rescued_tasks": [],
+    "broken_tasks": [
+     "fal-2.0.0",
+     "prm-5.0.0",
+     "rat-0.21.0",
+     "spc-3.1.0"
+    ]
+   },
+   "larger": {
+    "n": 9,
+    "rescued": 0,
+    "broken": 3,
+    "net": -3,
+    "plain_solved": 6,
+    "config_solved": 3,
+    "reward_diff_sum": -2.148,
+    "rescued_tasks": [],
+    "broken_tasks": [
+     "dsl-2.1.0",
+     "ktx-0.10.0",
+     "opt-2.0.0"
+    ]
+   }
+  }
+ ]
+}

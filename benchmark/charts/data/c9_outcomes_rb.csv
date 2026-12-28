@@ -1,0 +1,9 @@
+config,fully_solved,near_miss,partial,zero,graded
+plain,16,1,0,2,19
+plain-parallel,15,1,1,2,19
+pstack,14,2,1,2,19
+gstack,11,2,3,3,19
+tstack-v4g,10,1,7,1,19
+tstack-v4g-opus,14,1,2,2,19
+tstack-v4j,12,1,4,2,19
+tstack-v4k,15,2,0,2,19

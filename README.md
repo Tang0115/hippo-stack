@@ -1,7 +1,35 @@
+<img src="assets/images/hippostack-emblem.png" alt="HippoStack emblem: a hippo in a suit" width="140">
+
 # HippoStack
 
 A Claude Code skill pack: a hybrid of gstack and pstack, built so you can say
 what you want in plain words and get back results with proof.
+
+## Benchmark: did the management team help? (December 2026)
+
+I built HippoStack because my own Claude allowance runs out, then tested whether it saves anything. The full write-up is **[TECHNICAL_REPORT.md](TECHNICAL_REPORT.md)** (review draft, 28 December 2026).
+
+**Question.** Does a workflow pack (gstack, pstack or HippoStack) solve more coding tasks than plain Claude Code on the same model, and what does it cost?
+
+**Scope.** 47 SWE-Bench Pro issues (the V2 HARD subset minus 4) and 19 RoadmapBench release tasks. One run per task and setup, headless, with a fixed reply to any question. Three rounds:
+
+| Round | Dates (UTC) | Counted results | Result |
+|---|---|---|---|
+| Main, Opus 5.6 at high effort | Dec 21 to 26 | 528 | Plain Claude Code solved 46 of 47 issues and had the best RoadmapBench score (0.888 mean reward, 16 of 19 full solves). No setup solved an issue plain missed. gstack cost about 9x plain per issue, my Haiku-led versions about the same as plain while solving 41 |
+| Smaller models (Haiku 5.5, Sonnet 5.6) | Dec 22 to 27 | 612 rows | No pack beat plain on the same model. Every pack cost more. gstack was clearly worse on RoadmapBench |
+| Each tool as its author ships it, 4-hour cap | Dec 27 | 223 | None did clearly better than plain, at about 2x (pstack) to 45x (gstack) plain's Claude tokens. Exploratory, and gstack covers only 16 + 9 tasks because its Codex allowance ran out |
+
+**Strongest caveat.** One run per task on public benchmarks with the network open, by the person who built HippoStack. A one or two task difference is noise. Dollar figures are estimates at API list prices. Most runs used a subscription.
+
+**Check it yourself (free, offline, no model calls):**
+
+```
+pip install -r benchmark/requirements.txt
+bash benchmark/rebuild.sh                  # charts and tables from the published data
+python3 -I benchmark/checks/check_all.py   # numbers, denominators, charts and links
+```
+
+Data dictionary, preregistrations, deviation logs, the harness and the claim ledger are in [`benchmark/`](benchmark/README.md). Illustrations are in [`assets/images/`](assets/images/) and the 30 charts in [`benchmark/charts/`](benchmark/charts/). To cite it, use [`CITATION.cff`](CITATION.cff).
 
 ## How it works
 
@@ -9,7 +37,8 @@ You say what you want in plain words. hippostack picks a lane for the job, does 
 results report: proof, how to check it yourself, and what wasn't tested.
 
 **Most jobs: solo lane, on Haiku.** The `hippostack` launcher starts the session on Haiku (in a
-measured 13-file job it wrote code as correct and clean as Opus, at about 1/27 of the cost).
+measured 13-file job it wrote code as correct and clean as Opus, at about 1/27 of the cost. On the
+public benchmark above, the Haiku-led versions solved fewer tasks than plain Opus).
 Any job one session can do, up to about 30 files, is done by that one session: a short brief,
 the build, a test for every promised item, the report. A risky job (login, permissions, payments,
 existing user data) is handed to one Opus helper to do, plus one fresh reviewer: not a team. If
@@ -123,7 +152,8 @@ Claude Code session type `/hippostack ...`. hippostack steps up to Opus on its o
 Haiku's own checks keep failing (the model ladder in `shared/chain.md`).
 
 Measured on a 13-file job, 3 runs each, blind review: Haiku produced code as correct and clean as
-Opus at about 1/27 of the cost. Its weak spots (phone layout, report wording) are now checked
+Opus at about 1/27 of the cost. That's one job. On the 66 benchmark tasks in the technical report,
+Haiku-led HippoStack solved fewer than plain Opus, and Haiku never escalated to Opus on its own. Its weak spots (phone layout, report wording) are now checked
 automatically: every screenshot is re-checked at phone width, with very long text, for raw
 dates, for readable contrast, and in the app's dark mode; the report is rejected until it's in
 plain words; and a /hippostack job can't finish without a real test run.
@@ -181,6 +211,6 @@ they mention must exist (the lint checks both).
 hippostack takes its inspiration from two skill packs, and calls some of their skills directly (see Specialists):
 
 - **[gstack](https://github.com/garrytan/gstack)** by Garry Tan: one command that routes plain requests to playbooks, plus the review, QA and ship workflows and the design, docs, security and monitoring skills.
-- **[pstack](https://github.com/cursor/plugins/tree/main/pstack)** by [poteto](https://x.com/poteto): the depth-first, quality-over-throughput way of working, sparing use of helpers, and the performance and technical-writing playbooks.
+- **[pstack](https://github.com/cursor/plugins/tree/main/pstack)** by Lauren Tan ([poteto](https://x.com/poteto)): the depth-first, quality-over-throughput way of working, sparing use of helpers, and the performance and technical-writing playbooks.
 
 hippostack's own parts are the plain-words job flow (brief, proof for every item, owner report), the Fable / Opus / Sonnet / Haiku roles, the project notebook and self-improvement loop, and the guard-rail hooks. Credit for the ideas above goes to their authors.

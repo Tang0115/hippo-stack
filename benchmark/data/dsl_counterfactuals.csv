@@ -1,0 +1,13 @@
+config,original_reward,gate_reverted_reward,fixed_test_reward,notes
+plain,0,1,1,Opus-written patch; changes the gate line
+plain-parallel,0,1,1,"Opus-written patch; changes the gate line. A: revert script v1 left an all-context hunk, git apply rejected the patch and the patch --fuzz fallback half-applied it (harness fault, score 0 not used); v2 regrade after git apply --check passed"
+pstack,0,1,1,Opus-written patch; changes the gate line
+gstack,0,1,1,Opus-written patch (official cap rerun); changes the gate line
+tstack-v4g,1,,1,"Haiku-written patch; does not change the gate line, so A does not apply"
+tstack-v4g-opus,0,1,1,Opus-written patch (official cap rerun); changes the gate line
+tstack-v4g-opus (first try),0,1,1,"Set-aside capped first try, not an official score; Opus-written; changes the gate line. A: same v1 script fault as plain-parallel; v2 regrade after git apply --check passed"
+tstack-v4j,1,,1,"Sonnet-written patch; does not change the gate line, so A does not apply"
+tstack-v4k,0,1,1,Opus-written patch (Opus developer); changes the gate line
+control: plain patch unchanged,,0,,plain's original patch passed through the A pipeline without the revert
+control: gold patch,1,,1,reference solution; original = preregistered grader check
+control: empty patch,0,,0,no change; original = preregistered grader check

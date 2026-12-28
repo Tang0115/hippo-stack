@@ -1,0 +1,13 @@
+benchmark,task,config,machine,official_reward,official_graded_at,idle_regrade_1,idle_load_1,idle_regrade_2,idle_load_2,corrected_reward,changed
+RoadmapBench,ktx-0.10.0,gstack,pc,0.9091,2026-12-25T17:39:35.441Z,1.0,17.12,1.0,6.01,1.0,1
+RoadmapBench,ktx-0.10.0,plain-parallel,pc,0.8182,2026-12-25T21:14:20.200Z,1.0,19.43,1.0,6.43,1.0,1
+RoadmapBench,pyg-1.6.3,gstack-haiku,vm,0.6667,2026-12-26T16:28:13.504Z,0.7778,2.78,0.6667,1.59,0.6667,0
+SWE-Bench Pro,element-web-66d0b318,tstack-haiku,pc,0.0,2026-12-26T17:39:57.464Z,1.0,2.23,1.0,3.95,1.0,1
+SWE-Bench Pro,element-web-772df302,tstack-haiku,pc,0.0,2026-12-24T19:24:18.430Z,1.0,1.88,1.0,2.25,1.0,1
+SWE-Bench Pro,flipt-2ca5dfb3,gstack,pc,0.0,2026-12-23T01:51:10.156Z,1.0,6.84,1.0,8.15,1.0,1
+SWE-Bench Pro,flipt-524f2773,plain-parallel,pc,0.0,2026-12-23T07:57:05.203Z,1.0,3.54,1.0,2.12,1.0,1
+SWE-Bench Pro,flipt-524f2773,pstack-cc-haiku,pc,0.0,2026-12-26T09:37:06.186Z,1.0,3.87,1.0,1.99,1.0,1
+SWE-Bench Pro,flipt-524f2773,tstack-sonnet,pc,0.0,2026-12-24T23:14:06.166Z,1.0,3.06,1.0,1.72,1.0,1
+SWE-Bench Pro,flipt-524f2773,tstack-v4j,pc,0.0,2026-12-21T23:38:38.418Z,1.0,4.73,1.0,1.69,1.0,1
+SWE-Bench Pro,flipt-524f2773,tstack-v4k,pc,0.0,2026-12-23T07:07:51.516Z,1.0,3.12,1.0,1.97,1.0,1
+SWE-Bench Pro,webclients-715dbd4e,tstack-v4k,pc,0.0,2026-12-24T17:29:03.694Z,1.0,3.12,1.0,1.88,1.0,1

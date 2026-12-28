@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use these results or this data, please cite the technical report."
+title: "I gave Claude Code a management team. Was that a mistake? HippoStack benchmark technical report"
+type: report
+authors:
+  - family-names: Tang
+    given-names: Tom
+repository-code: "https://github.com/Tang0115/hippo-stack"
+version: "review-draft-2026-12-28"
+keywords:
+  - Claude Code
+  - coding agents
+  - SWE-Bench Pro
+  - RoadmapBench
+  - agent orchestration

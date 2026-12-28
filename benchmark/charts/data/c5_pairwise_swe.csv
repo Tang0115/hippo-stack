@@ -1,0 +1,9 @@
+row_solved_col_not,plain,plain-parallel,pstack,gstack,tstack-v4g,tstack-v4g-opus,tstack-v4j,tstack-v4k
+plain,0,1,0,3,5,0,5,1
+plain-parallel,0,0,0,3,5,0,5,1
+pstack,0,1,0,3,5,0,5,1
+gstack,0,1,0,0,5,0,4,1
+tstack-v4g,0,1,0,3,0,0,3,1
+tstack-v4g-opus,0,1,0,3,5,0,5,1
+tstack-v4j,0,1,0,2,3,0,0,1
+tstack-v4k,0,1,0,3,5,0,5,0

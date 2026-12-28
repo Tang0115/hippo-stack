@@ -1,0 +1,6 @@
+benchmark,strategy,solved,tasks,est_cost_usd,min_per_task
+RoadmapBench,Plain alone,16,19,87.02420000000001,36.322105263157894
+RoadmapBench,Perfect signal (sees hidden tests),17,19,92.18059999999998,51.90368421052633
+RoadmapBench,Escalate on time cap,10,19,54.755,41.957894736842114
+RoadmapBench,Cap or report admits gaps,11,19,63.17980000000001,44.304210526315806
+RoadmapBench,Never escalate,10,19,45.598800000000004,36.33526315789474

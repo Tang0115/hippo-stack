@@ -1,0 +1,7 @@
+benchmark,setup,tokens_vs_plain,tasks
+SWE-Bench Pro,pstack,2.11,47
+SWE-Bench Pro,HippoStack full team,10.71,47
+SWE-Bench Pro,gstack (Codex on),45.37,16
+RoadmapBench,pstack,2.15,19
+RoadmapBench,HippoStack full team,4.87,19
+RoadmapBench,gstack (Codex on),14.83,9

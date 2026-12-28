@@ -1,0 +1,25 @@
+benchmark,model,setup,est_cost_per_solve,accuracy,graded
+SWE-Bench Pro,Haiku 5.5,plain,0.125,0.8936,47
+SWE-Bench Pro,Sonnet 5.6,plain,0.477,0.9787,47
+SWE-Bench Pro,Opus 5.6,plain,1.047,0.9787,47
+SWE-Bench Pro,Haiku 5.5,tstack,0.336,0.8936,47
+SWE-Bench Pro,Sonnet 5.6,tstack,1.094,0.9574,47
+SWE-Bench Pro,Opus 5.6,tstack,2.275,0.9787,47
+SWE-Bench Pro,Haiku 5.5,pstack-cc,0.175,0.8667,45
+SWE-Bench Pro,Sonnet 5.6,pstack-cc,1.467,0.9149,47
+SWE-Bench Pro,Opus 5.6,pstack-cc,2.068,0.9362,47
+SWE-Bench Pro,Haiku 5.5,gstack,0.566,0.8723,47
+SWE-Bench Pro,Sonnet 5.6,gstack,7.124,0.8511,47
+SWE-Bench Pro,Opus 5.6,gstack,10.442,0.9149,47
+RoadmapBench,Haiku 5.5,plain,2.298,0.4737,19
+RoadmapBench,Sonnet 5.6,plain,2.875,0.7368,19
+RoadmapBench,Opus 5.6,plain,5.439,0.8421,19
+RoadmapBench,Haiku 5.5,tstack,2.528,0.4737,19
+RoadmapBench,Sonnet 5.6,tstack,3.107,0.7895,19
+RoadmapBench,Opus 5.6,tstack,8.187,0.7368,19
+RoadmapBench,Haiku 5.5,pstack-cc,2.846,0.4211,19
+RoadmapBench,Sonnet 5.6,pstack-cc,8.343,0.6842,19
+RoadmapBench,Opus 5.6,pstack-cc,14.941,0.6842,19
+RoadmapBench,Haiku 5.5,gstack,17.558,0.2105,19
+RoadmapBench,Sonnet 5.6,gstack,37.374,0.3684,19
+RoadmapBench,Opus 5.6,gstack,38.685,0.5789,19
