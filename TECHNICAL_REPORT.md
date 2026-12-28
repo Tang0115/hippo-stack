@@ -20,7 +20,7 @@ So over Christmas I took the parts I liked from Garry Tan's gstack and Lauren Ta
 - **Smaller models didn't do better with a pack either.** On Haiku 5.5 and Sonnet 5.6 every pack cost more than plain on the same model, and gstack was clearly worse on RoadmapBench's main measure.
 - **Run the way their authors meant, none did clearly better than plain** (exploratory, four-hour round). They used about 2x (pstack), 5x to 14x (HippoStack) and 15x to 45x (gstack) plain's Claude tokens, depending on the task set.
 
-The strongest caveat: one run per task and setup, on public benchmarks with an open network, by someone who built one of the setups. A one or two task difference is inside the noise.
+The strongest caveat: I built one of the setups, and I gave each setup one go per task on public benchmarks with the network open. A one or two task difference is inside the noise.
 
 ## Contents
 

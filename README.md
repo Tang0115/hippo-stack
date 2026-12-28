@@ -19,7 +19,7 @@ I built HippoStack because my own Claude allowance runs out, then tested whether
 | Smaller models (Haiku 5.5, Sonnet 5.6) | Dec 22 to 27 | 612 rows | No pack beat plain on the same model. Every pack cost more. gstack was clearly worse on RoadmapBench |
 | Each tool as its author ships it, 4-hour cap | Dec 27 | 223 | None did clearly better than plain, at about 2x (pstack) to 45x (gstack) plain's Claude tokens. Exploratory, and gstack covers only 16 + 9 tasks because its Codex allowance ran out |
 
-**Strongest caveat.** One run per task on public benchmarks with the network open, by the person who built HippoStack. A one or two task difference is noise. Dollar figures are estimates at API list prices. Most runs used a subscription.
+**Strongest caveat.** I built HippoStack, and I ran one go per task on public benchmarks with the network open. A one or two task difference is noise. Dollar figures are estimates at API list prices. Most runs used a subscription.
 
 **Check it yourself (free, offline, no model calls):**
 
