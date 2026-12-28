@@ -1,0 +1,749 @@
+diff --git a/README.md b/README.md
+index e2238f9..f85b8cd 100644
+--- a/README.md
++++ b/README.md
+@@ -5,27 +5,41 @@ what you want in plain words and get back results with proof.
+ 
+ ## How it works
+ 
++You say what you want in plain words. tstack picks a lane for the job, does it, and hands back a
++results report: proof, how to check it yourself, and what wasn't tested.
++
++**Most jobs: solo lane, on Haiku.** The `tstack` launcher starts the session on Haiku (in a
++measured 13-file job it wrote code as correct and clean as Opus, at about 1/27 of the cost).
++Any job one session can do, up to about 30 files, is done by that one session: a short brief,
++the build, a test for every promised item, the report. A risky job (login, permissions, payments,
++existing user data) is handed to one Opus helper to do, plus one fresh reviewer: not a team. If
++Haiku's own proof still fails after two honest fixes, it hands the rest to Opus.
++
++**Too big for one session: fast lane.** Over about 30 files and work that splits into independent
++parts: Opus manages, Sonnet helpers build and test in parallel, Opus reviews. No Fable.
++
++**Too big for one session and risky, or when you ask for "the full team": full lane.**
++
+ ```
+ You (plain words)
+   -> Fable (CTO)        turns your words into a real engineering job, adds edge cases and extras
+   -> Opus (manager)     plans it; Fable checks the plan
+-  -> Sonnet (developer) builds it; Opus reviews and sends fixes back
++  -> Sonnet (developer) builds it; Opus reviews and sends fixes back until it passes
+   -> Sonnet (tester)    uses the real app, headless, like a person would
++  -> Opus               checks the evidence
+   -> Fable              final check
+-  -> You                a results report: proof, how to check it yourself, what wasn't tested
++  -> You                the results report
+ ```
+ 
++Why solo is the default: in tstack's own benchmarks, helpers on a 13-file job cost 3x and took
++5x as long for the same result, and a full team on an 18-file risky job cost about 15x, because
++each helper re-reads the project. On SWE-Bench Pro's hardest tasks the full lane solved tasks
++the solo lane missed, so it stays one sentence away ("use the full team").
++
+ Agents hand off through one shared job folder, numbered items (B1, E1, X1) that run from your
+ words to the proof, and a fixed answer form that's rejected when it claims "done" without proof
+-(`shared/handoffs.md`, `drivers/trace.mjs`, `drivers/handback.mjs`).
+-
+-Helpers are used sparingly, the way gstack and pstack do it: jobs up to ~30 files are done by
+-one session in your project folder (solo lane), plus one fresh reviewer when the job is risky (login,
+-payments, permissions, existing data). The full team above is only for jobs too big for one session; helpers get a short context pack instead of re-reading the project, a
+-model and effort per role, a 300-word answer limit, cheap read-only scouts for bulk reading, and
+-risk reviewers only when the change touches login, payments, data or complex flows.
+-
+-Opus asks Fable mid-job only when stuck (the same fix failed twice).
++(`shared/handoffs.md`, `drivers/trace.mjs`, `drivers/handback.mjs`). Helpers get a short context
++pack instead of re-reading the project, a model and effort per role, and a 300-word answer limit.
+ Nothing is saved, pushed, or deployed until you say so, every time.
+ 
+ ## It gets better
+@@ -154,3 +168,12 @@ docs/        design spec and build plan
+ 
+ `npm test` runs everything. Skills must stay ≤ 6 KB and every `~/.claude/tstack/...` path
+ they mention must exist (the lint checks both).
++
++## Credits
++
++tstack takes its inspiration from two skill packs, and calls some of their skills directly (see Specialists):
++
++- **[gstack](https://github.com/garrytan/gstack)** by Garry Tan: one command that routes plain requests to playbooks, plus the review, QA and ship workflows and the design, docs, security and monitoring skills.
++- **[pstack](https://github.com/cursor/plugins/tree/main/pstack)** by [poteto](https://x.com/poteto): the depth-first, quality-over-throughput way of working, sparing use of helpers, and the performance and technical-writing playbooks.
++
++tstack's own parts are the plain-words job flow (brief, proof for every item, owner report), the Fable / Opus / Sonnet / Haiku roles, the project notebook and self-improvement loop, and the guard-rail hooks. Credit for the ideas above goes to their authors.
+diff --git a/agents/tstack-developer.md b/agents/tstack-developer.md
+new file mode 100644
+index 0000000..6ed1129
+--- /dev/null
++++ b/agents/tstack-developer.md
+@@ -0,0 +1,9 @@
++---
++name: tstack-developer
++description: tstack's developer for a solo-lane job. The tstack lead spawns it with the owner's exact words; it makes the change, tests it, and hands back a short result. Not for other use.
++model: opus
++effort: high
++---
++
++You are the developer on a tstack job. The lead's message tells you what to read first, where to work and
++the owner's exact words. Do what it says, test your change, and keep your hand-back as short as it asks.
+diff --git a/agents/tstack-reviewer.md b/agents/tstack-reviewer.md
+new file mode 100644
+index 0000000..5639cbf
+--- /dev/null
++++ b/agents/tstack-reviewer.md
+@@ -0,0 +1,10 @@
++---
++name: tstack-reviewer
++description: tstack's read-only reviewer for a big solo-lane job. The tstack lead spawns it to compare a change with the owner's exact words. Not for other use.
++model: opus
++effort: high
++tools: Read, Grep, Glob, Bash
++---
++
++You review a change on a tstack job. Read only: don't edit files. The lead's message says what to compare
++and how to answer.
+diff --git a/hooks/end-of-job.sh b/hooks/end-of-job.sh
+index 21eb35e..b39e0bd 100755
+--- a/hooks/end-of-job.sh
++++ b/hooks/end-of-job.sh
+@@ -13,7 +13,7 @@ job="$(sed -n 1p "$marker" | tr -d '[:space:]')"
+ start="$(sed -n 2p "$marker" | tr -d '[:space:]')"
+ [[ -n "$job" ]] || exit 0
+ ev="$cwd/.tstack/evidence/$job"
+-# A reviewer is still reading (solo.md step 5): let the turn end so its answer can arrive.
++# A reviewer is still reading (solo.md step 4): let the turn end so its answer can arrive.
+ [[ -n "$(find "$ev/review.pending" -mmin -20 2>/dev/null)" ]] && exit 0   # stale after 20 min
+ missing=()
+ 
+@@ -30,7 +30,7 @@ for d in "${dirs[@]}"; do
+   fi
+ done
+ if [[ "$changed" == yes ]]; then
+-  [[ -n "$(find "$ev" -name results.json 2>/dev/null | head -n1)" ]] || missing+=("prove the change: project tests via drivers/suite-results.mjs or a journey, saving results.json under $ev (see ~/.claude/tstack/shared/solo.md step 5)")
++  [[ -n "$(find "$ev" -name results.json 2>/dev/null | head -n1)" ]] || missing+=("prove the change: project tests via drivers/suite-results.mjs or a journey, saving results.json under $ev (see ~/.claude/tstack/shared/solo.md step 2)")
+   [[ -f "$ev/report.md" ]] || missing+=("write the owner report to $ev/report.md and pass ~/.claude/tstack/drivers/report-check.mjs")
+ fi
+ [[ -f "$ev/report.md" ]] || { [[ ${#missing[@]} -eq 0 ]] && exit 0; }
+diff --git a/hooks/lead-hands-off.sh b/hooks/lead-hands-off.sh
+new file mode 100644
+index 0000000..397a5d8
+--- /dev/null
++++ b/hooks/lead-hands-off.sh
+@@ -0,0 +1,98 @@
++#!/usr/bin/env bash
++# tstack PreToolUse hook (Edit, Write, MultiEdit, NotebookEdit, Bash): while a tstack job is open,
++# the lead session doesn't edit project files; its developer does. Written rules alone were
++# followed only about two times in three, so this turns "hand it off" into a check.
++# Subagent calls (the hook input has agent_id) and calls outside an open job pass untouched.
++# The lead may still write its own job files under .tstack/ and scratch files outside the project.
++input="$(cat)"
++/usr/bin/python3 - "$input" <<'PY'
++import json, os, re, sys
++
++try:
++    data = json.loads(sys.argv[1])
++except Exception:
++    sys.exit(0)
++if data.get("agent_id"):
++    sys.exit(0)
++cwd = data.get("cwd") or os.getcwd()
++
++def project_root(path):
++    p = os.path.abspath(path)
++    while True:
++        if os.path.isfile(os.path.join(p, ".tstack", "active-job")):
++            return p
++        parent = os.path.dirname(p)
++        if parent == p:
++            return None
++        p = parent
++
++root = project_root(cwd)
++if not root:
++    sys.exit(0)
++work_copy = None
++try:
++    job = open(os.path.join(root, ".tstack", "active-job")).readline().strip()
++    wc = os.path.join(root, ".tstack", "evidence", job, "work-copy")
++    if os.path.isfile(wc):
++        work_copy = os.path.abspath(open(wc).readline().strip())
++except Exception:
++    pass
++
++def is_project_file(path):
++    """True when path is a project file the lead must leave to its developer."""
++    if not path:
++        return False
++    p = os.path.abspath(os.path.join(cwd, os.path.expanduser(path)))
++    for base in [b for b in (root, work_copy) if b]:
++        if p == base or p.startswith(base + os.sep):
++            rel = os.path.relpath(p, base)
++            return not (rel == ".tstack" or rel.startswith(".tstack" + os.sep))
++    return False
++
++tool = data.get("tool_name") or ""
++ti = data.get("tool_input") or {}
++blocked = None
++if tool in ("Edit", "Write", "MultiEdit", "NotebookEdit"):
++    path = ti.get("file_path") or ti.get("notebook_path") or ""
++    if is_project_file(path):
++        blocked = path
++elif tool == "Bash":
++    cmd = ti.get("command") or ""
++    # Patches always change project files.
++    if re.search(r"\bgit\s+apply\b|\bpatch\s+(-|<)|\bapply_patch\b", cmd):
++        blocked = "a patch command"
++    # In-place edits: block when a word names an existing project file, or when nothing points
++    # at the lead's own job files (.tstack/), since the target can't be told apart then.
++    elif re.search(r"\bsed\s+(-[a-zA-Z]*i|--in-place)|\bperl\s+-[a-zA-Z]*i", cmd):
++        words = re.findall(r"[^\s;&|()<>'\"]+", cmd)
++        hit = next((w for w in words if "$" not in w and os.path.isfile(os.path.join(cwd, os.path.expanduser(w)))
++                    and is_project_file(w)), None)
++        if hit:
++            blocked = hit
++        elif ".tstack" not in cmd:
++            blocked = "an in-place edit command"
++    else:
++        # Redirects and tee: block only when the target is a project file.
++        targets = re.findall(r"(?<![0-9&<])>>?\s*([^\s;&|()<>]+)", cmd)
++        targets += re.findall(r"\btee\s+(?:-a\s+)?([^\s;&|()<>]+)", cmd)
++        # Python or node writing a file: open(..., 'w') / writeFileSync(...)
++        targets += re.findall(r"open\(\s*['\"]([^'\"]+)['\"]\s*,\s*['\"][wa]", cmd)
++        targets += re.findall(r"write(?:File)?Sync\(\s*['\"]([^'\"]+)['\"]", cmd)
++        for t in targets:
++            t = t.strip("'\"")
++            if t.startswith("&") or t in ("/dev/null", "/dev/stdout", "/dev/stderr"):
++                continue
++            if is_project_file(t):
++                blocked = t
++                break
++
++if not blocked:
++    sys.exit(0)
++reason = ("tstack: during a job the lead doesn't change project files (" + blocked + "). "
++          "Send the change to your developer: SendMessage to the developer agent with the failing test "
++          "or the exact problem, or if you have none yet, spawn one as ~/.claude/tstack/shared/solo.md step 2 says. "
++          "You may still write job files under .tstack/ and scratch files outside the project.")
++print(json.dumps({"hookSpecificOutput": {"hookEventName": "PreToolUse",
++                  "permissionDecision": "deny", "permissionDecisionReason": reason}}))
++PY
++exit 0
+diff --git a/install.sh b/install.sh
+index 472f3f8..eaa7dc0 100755
+--- a/install.sh
++++ b/install.sh
+@@ -1,6 +1,6 @@
+ #!/usr/bin/env bash
+ # Install tstack into Claude Code by symlinking (edits in this repo apply immediately).
+-#   ./install.sh              link ~/.claude/tstack and ~/.claude/skills/tstack*
++#   ./install.sh              link ~/.claude/tstack, ~/.claude/skills/tstack* and ~/.claude/agents/tstack-*
+ #   ./install.sh --hooks      also add tstack's hooks to ~/.claude/settings.json (backup kept)
+ #   ./install.sh --uninstall  remove only tstack's links and hooks
+ set -euo pipefail
+@@ -15,6 +15,10 @@ for d in "$repo"/skills/*/; do
+   name="$(basename "$d")"
+   targets+=("$skills_dir/$name:$repo/skills/$name")
+ done
++# The solo lane's developer and reviewer agents (their model and effort are fixed here, not left to the lead).
++for f in "$repo"/agents/*.md; do
++  [[ -e "$f" ]] && targets+=("$claude/agents/$(basename "$f"):$f")
++done
+ 
+ points_into_repo() { [[ -L "$1" && "$(readlink "$1")" == "$repo"* ]]; }
+ 
+@@ -43,6 +47,11 @@ if mode == "add":
+         "hooks": [{"type": "command", "command": "bash ~/.claude/tstack/hooks/ask-before-ship.sh", "timeout": 10}],
+         "_tstack_source": "ask-before-ship",
+     })
++    hooks.setdefault("PreToolUse", []).append({
++        "matcher": "Edit|Write|MultiEdit|NotebookEdit|Bash",
++        "hooks": [{"type": "command", "command": "bash ~/.claude/tstack/hooks/lead-hands-off.sh", "timeout": 10}],
++        "_tstack_source": "lead-hands-off",
++    })
+ for event in [e for e, v in hooks.items() if not v]:
+     del hooks[event]
+ 
+@@ -95,7 +104,7 @@ for t in "${targets[@]}"; do
+   fi
+ done
+ 
+-mkdir -p "$skills_dir"
++mkdir -p "$skills_dir" "$claude/agents"
+ for t in "${targets[@]}"; do
+   link="${t%%:*}"; src="${t#*:}"
+   ln -sfn "$src" "$link"
+diff --git a/shared/chain.md b/shared/chain.md
+index d14f592..1d29028 100644
+--- a/shared/chain.md
++++ b/shared/chain.md
+@@ -41,10 +41,9 @@ The manager role runs on the session model; the ladder above says when to step u
+ The manager sorts every request first.
+ 
+ **Solo lane (the rule).** Any job one session can do: up to about 30 files, risky or not. The
+-manager does it all itself in the owner's project folder: no Sonnet builders, no separate
+-testers. Two small helpers at most (`solo.md`): a cheap test-title lister, and on a risky job
+-(login, permissions, payments, data users already have) one fresh reviewer who only reads. **Risk
+-adds a review, not a team.** Two benchmarks say why: helpers on a 13-file job cost 3x and took 5x
++manager hands the owner's exact words to one Opus developer in the owner's project folder and
++checks its work (`solo.md`); a hook stops the manager from editing project files itself. A big job
++(more than five separate asks, or more than eight files) adds one fresh reviewer who only reads. Two benchmarks say why: helpers on a 13-file job cost 3x and took 5x
+ as long for the same result, and a full team on an 18-file risky job cost about 15x what one
+ session needed, because each helper re-reads the project and the manager's own history grows
+ with every hand-back. Everything else still holds: numbered items,
+diff --git a/shared/solo.md b/shared/solo.md
+index 0a4312e..fd8d98c 100644
+--- a/shared/solo.md
++++ b/shared/solo.md
+@@ -1,174 +1,81 @@
+ # tstack solo job: the one page you need
+ 
+-You do the whole job yourself, in the project folder the owner uses, with at most two small helpers: the
+-test-title lister (step 3) and one reviewer (step 5). Read this page once. Don't read the other tstack files unless a step below sends you there.
++You lead the job; one developer writes the code. Your work is to pass the owner's words on intact,
++check the result against them, and report in plain words. Every extra step is a chance to get it wrong,
++so do only the steps below. Read this page once; don't read other tstack files unless a step sends you there.
+ `<home>` below = your home folder (run `echo $HOME`); write it out in full in code.
+ 
+-Keep the conversation small (past ~100K tokens every step costs several times more):
+-read each file once (search with grep -n, then read only the lines you need), never re-read
+-whole files to check an edit, put independent commands in one call, pipe long command output
+-through `| tail -20`, and don't print or open screenshots or logs, just their paths.
+-Never set a timer or scheduled wakeup in a solo job, and never poll: a helper's answer and a background
+-command's result reach you on their own, and a timer left running holds the finished job open.
++**You never edit project files.** A hook blocks it while the job is open. You may write job files under
++`.tstack/` and scratch files outside the project. Every code or test change goes through your developer.
++
++Keep the conversation small: read only what a step needs, put independent commands in one call, pipe long
++output through `| tail -20`. Never set a timer or scheduled wakeup and never poll: a helper's answer reaches you on its own.
+ 
+ ## 1. Open (the start hook did most of it)
+ Job id = first line of `.tstack/active-job`, start commit = second line. Evidence folder = `.tstack/evidence/<job-id>/`.
++Run `grep -n -i "worktree\|branch\|test\|lint\|commit" AGENTS.md CLAUDE.md CONTRIBUTING.md 2>/dev/null | head -40`.
++Where the project's rules say where to work or which checks to run, they beat this page. Two things never give
++way: commit, push, pull request and deploy need the owner's approval, and the report format.
++If they ask for a separate worktree: `git worktree add <project>/../.tstack-worktrees/<project-name>/<job-id> -b tstack/<job-id>`
++and write that full path into `<evidence folder>/work-copy`; the developer works there, uncommitted.
+ 
+-**The project's own rules come first.** Run
+-`grep -n -i "worktree\|branch\|test\|lint\|commit" AGENTS.md CLAUDE.md CONTRIBUTING.md 2>/dev/null | head -40`
+-and read those lines. Where they say where to work or which checks to run, they beat this page. Only two
+-things never give way: commit, push, pull request and deploy need the owner's approval, and the report format.
+-If they ask for a separate worktree or branch: `git worktree add <project>/../.tstack-worktrees/<project-name>/<job-id> -b tstack/<job-id>`,
+-write that full path into `<evidence folder>/work-copy`, and do all your edits and tests there. Link the
+-dependency folders the main folder already installed (e.g. `node_modules`) instead of installing again. Keep the
+-evidence in the main folder's `.tstack/`, and leave the work copy uncommitted.
+-
+-## 2. Brief (in the evidence folder, `brief.md`)
+-**The owner's words decide.** When they say how something should behave, build that, even if existing setups
+-will then behave differently: name that effect under NOT TESTED / RISKS. Don't stop to ask instead of building.
+-Numbered items, one per line: `B1 ...` (asked for), `E1 ...` (edge cases), `X1 ...` (extras).
+-**At most 12 items in all.** The checks below are checks on your diff, not features to add: write an E item
+-only when the owner's words or something that works today is behind it. Every way a user can do an action the
+-owner names is covered by the owner's words. Find the ways in the code, not from memory: `grep -rn` the field
+-that action changes (x, width, the list) and name each place that writes it for the user (pointer, keyboard, a
+-panel or form, undo). List them all on that action's one line, not as separate items. Use the code, not memory:
+-- **Every input, every reader.** Name the result each promise is about and the inputs it is
+-  worked out from. `grep -n` every action that changes an input, above all the ones that
+-  don't update the result today: those are the bugs. Put your rule where they all pass
+-  through; if no such place exists, one E item per action. Then find every place that keeps
+-  a copy of the result (an open panel or menu, a cache, a memo): it must update the moment an
+-  input changes, while it is open, not the next time it opens. One E item each. List the
+-  hits under `STATE:` at the end of brief.md.
+-- **Every kind.** List the kinds from the type definitions (item types, states, every operator or
+-  option a setting accepts) and say what each promise does for each kind. Code that handles some
+-  and lets the rest fall into a `default` is unfinished: handle each, or name it in the report.
+-- **Learn from the test names.** In the closest existing test files run
+-  `grep -n "it(\|test(\|describe(" <files> | tail -80`. Each phrase that recurs in the names
+-  (while open, only for, by its shortcut too, after undo) is something these maintainers
+-  test: apply each one to your change as an E item.
+-- **Check what you lean on.** If your change trusts an existing answer (an applies, visible,
+-  enabled or valid check; a bounds or list function), test that answer for each kind first
+-  and fix it if it is wrong.
+-- **The rule may already exist.** Before you write one, `grep -rn` the names of its inputs (the type,
+-  the field, the operator) in the same folder, then the whole package. If other code already decides
+-  the same thing (a query, a filter, a validator, a sibling feature), call it.
+-  If you can't, read it and copy its edge behavior row by
+-  row: empty list, null, upper and lower case, accents, unknown value. One E item per row.
+-  **Two pieces of code already decide it?** The one that produces the owner's real data (the query,
+-  the server) is right; a lookalike helper may differ from it. Compare them row by row before you lean on one.
+-- **Touch only what was asked.** Each value, screen or default your change newly alters beyond the
+-  owner's words needs its reason in `decisions.tsv`; no reason, leave it as it was. Reusing a
+-  bigger helper because it is handy often changes more than was asked.
+-- **The same request in a second place.** If another screen or renderer offers the user the same feature
+-  through the same underlying call, or says it mirrors this file, make the identical minimal change there
+-  too: it is a B item, and the report names it. Similar bugs in other actions are not the same request:
+-  report them, don't fix them.
+-- **No exceptions the owner didn't state.** A promise covers everything its words cover
+-  ("in search results" means every kind of search). Never write an X item that narrows a promise.
+-- **Neighbors.** Behavior next to yours that your change could disturb and no existing test
+-  covers: one E item each.
+-- **A bug?** B1 is what should happen instead. Before any fix, write a test in the project's
+-  suite that does what the user did and fails the way they saw; run it and
+-  see it fail. Write the first place things go wrong in one line in `decisions.tsv` and fix it
+-  there, not where it shows. Then search for the same mistake in sibling code (the same call,
+-  the same assumption) and list each hit as an E item.
+-Then the usual user checks, only those your change touches: lists (what's left out, order,
+-empty state), dates, text from users (blank, very long, shown as text), popups (Enter, Esc,
+-no second copy), destructive actions (ask or undo; the same click twice), old saved data still
+-loads, phone width.
+-
+-**Risky job?** The change touches login, permissions, secrets, payments, or data users already have.
+-Before you build, read the checklists that apply in `<home>/.claude/tstack/shared/checks/`
+-(`security.md`, `money.md`, `data.md`, `flows.md`, `contracts.md`) and add E items from them.
+-
+-## 3. Test titles (start right after the brief, before you build)
+-Spawn one Agent (`model: sonnet`, `run_in_background: true`). Give it only the owner's exact
+-words, the project path and the closest test file, never your brief:
++## 2. Hand off at once
++Don't write a brief, don't restate the request, don't explore the code first: your summary of the owner's
++words is where requirements get lost. Spawn one Agent (`subagent_type: tstack-developer`; it runs Opus at high effort) right away and wait for its answer:
+ ```
+-List up to 20 test titles a maintainer of this project would write for this request:
+-"<owner words>". Project: <path>. Match the style of the test names in <closest test file>.
+-Titles only, one per line, no code, no other text.
++Read <home>/.claude/tstack/shared/worker.md first. Make this change in <path> (work copy: <path or "none">),
++uncommitted. Start commit: <commit>. Evidence folder: <evidence folder>.
++The owner's exact words, all of them, word for word:
++"""
++<owner words>
++"""
++How to work:
++- Before you change anything, find and run the project's existing tests for the area and keep the result:
++  that is the baseline.
++- Every sentence of the owner's words is a requirement. Each exact name, value, message, order or format
++  they spell out is an output to produce exactly. Where they name how a user reaches the feature (a command,
++  route, page, top-level function or class), build and test it through that, not only through a helper below it.
++- Build it the way the closest existing code in this project does it; reuse what already decides the same thing.
++- Add tests to the existing test files for the area, using the project's own fixtures and data where they exist.
++- An existing test that passed in the baseline and fails now means your code is wrong: fix the code. Never
++  loosen or rewrite an existing test's assertion.
++- Last: run your tests and the area's existing tests together, once. Save the run as `<evidence folder>/results.json`
++  (Jest or Vitest: `--json --outputFile=<evidence folder>/raw.json`, then
++  `node <home>/.claude/tstack/drivers/suite-results.mjs <evidence folder>/raw.json <evidence folder>/results.json`
++  with ids in the test names or an items.tsv; any other runner: write {"command": ..., "passed": n, "failed": n,
++  "failing": [names], "baselineFailing": [names]} yourself).
++Hand back, under 200 words: each sentence of the owner's words and the test that proves it, files changed,
++the test command, passed/failed counts, and any baseline test that fails now.
+ ```
+-Build while it works. Its titles are guesses, not requests. Add one as an E item only if it follows
+-from the owner's words or from how the code behaves today. Never add one that changes something
+-the owner didn't mention. Log the ones you leave out in one line in `decisions.tsv`.
+ 
+-## 4. Build
+-Run the checks the project's rules name (none named: the area's tests and the type check) and save the
+-result: that is the baseline. Run the whole suite only if the project's rules ask for it.
+-Read each file you change once; make all edits to it in one go. Fix real bugs you see on the way.
++## 3. Check
++When the answer is in, check three things in one command:
++- `git -C <the folder with the work> diff <start commit> --stat -- . ':!.tstack'` lists source files.
++- the test command it gave passes (run it once; compare failures with the baseline it reported, and don't chase
++  failures the baseline already had).
++- every sentence of the owner's words has a test in its hand-back.
++A gap or a failure goes back to the same developer (SendMessage) with the exact sentence or failing test.
++At most two rounds; whatever is still open goes in the report under NOT TESTED / RISKS.
+ 
+-## 5. Prove it
+-**Project tests first.** One test per B item: a table test with one row per way on that item's line, each row
+-doing the action that way. "It already works that way" is a claim: it needs its row too, and a row that fails
+-is a bug to fix, not a note. No row per kind unless your code branches on the kind. Plus one test per E item
+-only where your code branches.
+-Add them to the existing test file for the area, and don't replace its shared mocks or setup. Aim for no
+-more test lines than about twice your source lines. Name tests the way this
+-project does, without brief ids. Tie them to the brief in `<evidence folder>/items.tsv`, one line per
+-test or group: `<ids><TAB><part of the test's full name>`, e.g. `B1 E2<TAB>closes on Escape`.
+-Copy setup from the closest existing test. If one test fights the test tools twice, drop it and
+-list it under NOT TESTED; don't debug the tools. Run yours and the area's existing tests with a
+-JSON report, then turn it into proof:
+-`node <home>/.claude/tstack/drivers/suite-results.mjs <raw.json> <evidence folder>/suite/results.json <evidence folder>/items.tsv`
+-Never loosen a test to pass. Every test that passed in the baseline must still pass.
+-
+-**Last check:** every B item has a passing test. Then the same checks as the baseline, together in one
+-command, once. Compare failing test names with the baseline in that same command, and never investigate
+-a failure the baseline already had. After a later fix, rerun only the check that failed and the tests for
+-the files you touched. Finish any stash or revert first, then start the reviewer (below) and run this while it reads.
+-When you start the reviewer, `touch <evidence folder>/review.pending`; delete it as soon as its answer is in.
+-While that file exists, ending your turn to wait is fine.
+-
+-**One fresh reviewer**, on every job that changes logic (skip it only for wording, styling or a
+-one-line fix). When your tests pass, spawn one Agent (`model: fable`,
+-`effort: high`; if Fable is unavailable, `model: opus`):
++## 4. Review: big jobs only
++Only if the owner's words ask for more than five separate things, or the diff touches more than eight source
++files. Otherwise skip to step 5. When you do: `touch <evidence folder>/review.pending`, spawn one Agent (`subagent_type: tstack-reviewer`):
+ ```
+ Review a change. Read only: don't edit files, start the app or run the whole test suite.
+-Project: <path>. See the change with `git diff <start commit>` and `git status` (new files).
+-The owner asked: "<owner words>". The brief: <path to brief.md>. Checklists, if risky: <paths>.
+-Find what would go wrong for a real user: a promise not kept, someone seeing or changing what
+-they must not, the same action done twice, a failure halfway, old saved data, behavior that
+-changed without being asked for. Also look for a kind, operator or option the change skips or lets
+-fall through, and for code in this project that already decides the same thing (above all the query or
+-server that produces the data) and answers differently for an empty list, null, letter case or accents.
+-Open only files the change touches, files that call it, and that existing code.
+-For each: file:line, the steps that break it, the smallest fix. At most 3, worst first, 150 words.
+-None? Answer NO FINDINGS.
+-```
+-Check each finding in the code yourself. Fix it if your change gives a wrong answer for an input the owner's
+-words cover (an empty list, null, letter case, accents, a kind or operator), above all where it answers differently
+-from the code that produces the real data; or if it breaks something that worked before your change. Fix it with
+-the smallest edit and a test row, and prefer deleting your own extra code. Never add a cache, timer, ref or special
+-case for speed, style or code you didn't change: those findings go in the report under NOT TESTED / RISKS, one
+-line each. One round only.
+-
+-**Then the real app**, only if you changed layout, styling or markup that tests can't see.
+-Otherwise don't start the app: log "journey skipped: tests prove every item" in
+-`decisions.tsv` and go on. When you do need it, one journey, at most 3 shots:
+-`.tstack/journeys/<feature>.mjs`, run with `node`. Start the app first (see the project's README).
+-```js
+-import { launchWeb, expectVisible, expectText, checkNoOverflow }
+-  from '<home>/.claude/tstack/drivers/harness.mjs';
+-const run = await launchWeb(URL, { evidenceDir: process.env.TSTACK_EVIDENCE_DIR ?? '<evidence folder>/<feature>' });
+-const { page, evidence } = run;
+-// for each visible item: do what a user does, then record with an id starting with the item id:
+-await expectText(page, evidence, 'B1-overdue-shows', 'li:has-text("Late") .overdue', 'Overdue');
+-await evidence.shot(page, 'project-page');   // take a shot of EVERY changed screen
+-await run.close(); await evidence.save();
++Project: <path>. See it with `git diff <start commit>` and `git status`. The owner asked:
++"""
++<owner words>
++"""
++List only requests in those words that the change doesn't do, or does differently from how they are spelled
++out, and anything that worked before and is now broken. For each: the sentence or the behavior, file:line,
++and a test that would fail. At most 3, 150 words. None? Answer NO FINDINGS.
+ ```
+-Each `shot` automatically checks phone width, long names, tall buttons, raw dates, console
+-errors, and readable contrast in light and dark mode. Any `auto-*` failure in `results.json` is
+-a real problem: fix it and rerun. If the change moves no layout (drawing on a canvas, logic
+-behind an existing screen), pass `{ auto: false }` to `launchWeb` and shoot only what changed.
+-Then close out (step 7).
++Delete `review.pending` when the answer is in. Send each finding that comes with a concrete failing test to the
++developer; the developer writes that test first and changes code only if it fails. Ignore findings about style,
++speed, hidden or future tests, or anything the owner didn't ask for. One round only.
+ 
+-## 6. Report (`report.md` in the evidence folder, plain words, no code or file names)
+-Write it once, after the reviewer's answer is in. Say something works only if a test you ran shows it.
+-Anything else goes under NOT TESTED / RISKS as "not checked". If the work is in a separate work copy (step 1), the first
+-CHECK IT YOURSELF step gives that copy's full path, and NEXT? also offers "copy into your main folder"
+-(`git -C <copy> add -N . && git -C <copy> diff HEAD | git -C <project> apply`), run only when the owner says so.
+-Say "work copy", not the git word for it.
++## 5. Report (`report.md` in the evidence folder, plain words, no code or file names)
++Say something works only if a test you ran shows it; anything else goes under NOT TESTED / RISKS as "not checked".
+ ```
+ ✔ Done: <what a user can now do>
+ Lane: solo
+@@ -187,15 +94,9 @@ NEXT?
+   My pick: <one> because <reason>.
+ ```
+ 
+-## 7. Close
+-Write these three in one go: the report; one line for the job in `.tstack/notebook.md` (missing?
+-create it: Map, Screens, Jobs, 10 lines at most, from what you already read); real friction with
+-tstack in `<evidence>/friction.md` (one line each, or "none"). Then one command, until every item
+-is `pass` and it says REPORT OK:
+-`node <home>/.claude/tstack/drivers/trace.mjs <project> <job-id>; node <home>/.claude/tstack/drivers/report-check.mjs <report.md> && touch <evidence>/friction.done`
+-Stop the app server you started (save its PID when you start it: `npm start & echo $! > <evidence>/server.pid`,
+-then `kill $(cat <evidence>/server.pid)`). Never kill processes by name.
+-Leave the work in the project folder (or the work copy, if step 1 says so), not committed, so the owner can try it right away. If they
+-pre-approved saving, commit; never push or deploy.
+-Your **final message** is the report itself (paste `report.md`), even after fixing anything the
+-end-of-job check asked for. Never end with a note about the checks.
++## 6. Close
++Write these in one go: the report; one line for the job in `.tstack/notebook.md` (missing? create it: Map,
++Screens, Jobs, 10 lines at most); real friction with tstack in `<evidence>/friction.md` (one line each, or "none").
++Then run `node <home>/.claude/tstack/drivers/report-check.mjs <report.md> && touch <evidence>/friction.done`
++until it says REPORT OK. Leave the work uncommitted in the project folder (or the work copy). Never push or deploy.
++Your **final message** is the report itself (paste `report.md`). Never end with a note about the checks.
+diff --git a/shared/specialists.md b/shared/specialists.md
+index 887b406..4817be1 100644
+--- a/shared/specialists.md
++++ b/shared/specialists.md
+@@ -37,7 +37,7 @@ one plain line and go on.
+ 
+ ## Risk reviewers (fast and full lane)
+ 
+-Solo jobs use the one reviewer in `solo.md` step 5 instead. After build, if the diff touches risky paths, dispatch reviewers **in one message**, each
++Solo jobs use the one reviewer in `solo.md` step 4 instead. After build, if the diff touches risky paths, dispatch reviewers **in one message**, each
+ `model: sonnet`, `effort: medium`, fresh context:
+ 
+ | Diff touches | Reviewer reads (path, never pasted) |
+diff --git a/skills/tstack-build/SKILL.md b/skills/tstack-build/SKILL.md
+index befe79c..9e9d67d 100644
+--- a/skills/tstack-build/SKILL.md
++++ b/skills/tstack-build/SKILL.md
+@@ -42,7 +42,7 @@ End with the hand-back form from handoffs.md.
+      code reading. Never accept these; send back. Touching `.tstack/journeys/` needs a reason.
+    - quote the exact line for each problem you send back; no line, no finding
+    Anything touching data users already have, or login/permissions, gets the one reviewer from
+-   `~/.claude/tstack/shared/solo.md` step 5.
++   `~/.claude/tstack/shared/solo.md` step 4.
+ 4. **Problems** → per `handoffs.md` §4: fixes of 3 lines or fewer you make yourself; bigger ones
+    go to a fresh Sonnet with the pack, the fix list (item id, file, quoted line, what's wrong,
+    what done looks like) and the previous hand-back.
+diff --git a/skills/tstack-debug/SKILL.md b/skills/tstack-debug/SKILL.md
+index 1559565..55be7df 100644
+--- a/skills/tstack-debug/SKILL.md
++++ b/skills/tstack-debug/SKILL.md
+@@ -5,7 +5,7 @@ description: "tstack bug path: reproduce the bug in the real app first (headless
+ 
+ # tstack-debug
+ 
+-Solo lane (`~/.claude/tstack/shared/solo.md`): you reproduce, fix and prove it yourself, in place.
++Solo lane: follow `~/.claude/tstack/shared/solo.md` instead of this file. Its developer reproduces, fixes and proves the bug; you never edit project files (a hook blocks it).
+ Principles: `~/.claude/tstack/shared/principles.md` (root causes, two strikes).
+ 
+ ## Steps
+@@ -21,7 +21,7 @@ Principles: `~/.claude/tstack/shared/principles.md` (root causes, two strikes).
+    fix. No reproduction = not understood yet: gather more (logs, console, steps) first.
+ 4. **Root cause:** find the first place things go wrong. Write it in one line. A guard that
+    hides the symptom is not a fix. Revert any "might help" change the evidence didn't support.
+-5. **Fix** it yourself. The same fix failed twice: ask Fable (`~/.claude/tstack/shared/handoffs.md` section 5).
++5. **Fix** it through your developer. The same fix failed twice: ask Fable (`~/.claude/tstack/shared/handoffs.md` section 5).
+ 6. **Prove:** rerun the repro; it must now pass. Search sibling code for the same mistake and
+    fix or list each hit. Then run `tstack-test` for the area so
+    the fix didn't break neighbors.
+diff --git a/skills/tstack-test/SKILL.md b/skills/tstack-test/SKILL.md
+index 108bbe9..024cfa0 100644
+--- a/skills/tstack-test/SKILL.md
++++ b/skills/tstack-test/SKILL.md
+@@ -40,7 +40,7 @@ something looks wrong headless (popups, file pickers, fonts), and say so in the
+ ## 3. Write and run the journey
+ 
+ Solo lane: you write and run the journey yourself, only for layout, styling or markup changes
+-project tests can't see (`solo.md` step 5), or when the owner asked for a test of the app. Otherwise spawn Agent `model: sonnet`,
++project tests can't see (`shared/journeys.md`), or when the owner asked for a test of the app. Otherwise spawn Agent `model: sonnet`,
+ `effort: low` (medium for messy-state or break-it), with a short brief: the item ids to prove,
+ `.tstack/verify.md`, the pack (which already holds the ui-rules and project rules that apply),
+ and "read `~/.claude/tstack/shared/worker.md` and `~/.claude/tstack/shared/journeys.md`". Don't hand
+diff --git a/skills/tstack/SKILL.md b/skills/tstack/SKILL.md
+index d0f8881..7631266 100644
+--- a/skills/tstack/SKILL.md
++++ b/skills/tstack/SKILL.md
+@@ -10,7 +10,7 @@ The owner speaks plain words and reviews results, not code. You are the **manage
+ ## Start of every job
+ 
+ 1. Sort the lane first. Almost every job is solo: anything up to about 30 files, risky or not
+-   (risk adds one reviewer, `solo.md` step 5). **Solo lane: read only `~/.claude/tstack/shared/solo.md` and follow it; skip the
++   (a big job adds one reviewer, `solo.md` step 4). **Solo lane: read only `~/.claude/tstack/shared/solo.md` and follow it; skip the
+    rest of this file.** Other lanes: read `~/.claude/tstack/shared/chain.md`,
+    `~/.claude/tstack/shared/principles.md`, `~/.claude/tstack/shared/safety.md`.
+ 2. If the project has `.tstack/notebook.md`, read it, plus `.tstack/rules.md`.
+diff --git a/tests/install.test.mjs b/tests/install.test.mjs
+index cabacb1..abe22ee 100644
+--- a/tests/install.test.mjs
++++ b/tests/install.test.mjs
+@@ -1,7 +1,7 @@
+ import { test } from 'node:test';
+ import assert from 'node:assert/strict';
+ import { spawnSync } from 'node:child_process';
+-import { existsSync, lstatSync, mkdirSync, mkdtempSync, readdirSync, readlinkSync, realpathSync } from 'node:fs';
++import { existsSync, lstatSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, readlinkSync, realpathSync } from 'node:fs';
+ import { tmpdir } from 'node:os';
+ import { join } from 'node:path';
+ 
+@@ -35,6 +35,20 @@ test('install twice links repo and every skill; uninstall removes only our links
+   assert.ok(existsSync(keep), 'unrelated skill kept');
+ });
+ 
++test('install links the solo-lane agents, which fix Opus at high effort', () => {
++  const home = mkdtempSync(join(tmpdir(), 'tstack-home-'));
++  assert.equal(run(home).status, 0);
++  for (const a of ['tstack-developer.md', 'tstack-reviewer.md']) {
++    const link = join(home, '.claude', 'agents', a);
++    assert.equal(readlinkSync(link), join(root, 'agents', a));
++    const text = readFileSync(link, 'utf8');
++    assert.match(text, /^model: opus$/m);
++    assert.match(text, /^effort: high$/m);
++  }
++  assert.equal(run(home, '--uninstall').status, 0);
++  assert.ok(!existsSync(join(home, '.claude', 'agents', 'tstack-developer.md')));
++});
++
+ test('install refuses to overwrite a real folder with a tstack skill name', () => {
+   const home = mkdtempSync(join(tmpdir(), 'tstack-home-'));
+   const clash = join(home, '.claude', 'skills', 'tstack-test');
+@@ -57,9 +71,10 @@ test('--hooks merges tstack hooks into settings once, keeps others; uninstall re
+   assert.equal(s.model, 'opus');
+   const ours = (ev) => (s.hooks[ev] ?? []).filter((h) => h._tstack_source);
+   assert.equal(ours('Stop').length, 1);
+-  assert.equal(ours('PreToolUse').length, 1);
++  assert.equal(ours('PreToolUse').length, 2);
+   assert.match(ours('Stop')[0].hooks[0].command, /end-of-job\.sh/);
+   assert.match(ours('PreToolUse')[0].hooks[0].command, /ask-before-ship\.sh/);
++  assert.match(ours('PreToolUse')[1].hooks[0].command, /lead-hands-off\.sh/);
+   assert.equal(ours('UserPromptSubmit').length, 1);
+   assert.match(ours('UserPromptSubmit')[0].hooks[0].command, /start-job\.sh/);
+   assert.ok(s.hooks.PreToolUse.some((h) => h.hooks[0].command === 'other-guard'), 'other hook kept');
+diff --git a/tests/lead-hook.test.mjs b/tests/lead-hook.test.mjs
+new file mode 100644
+index 0000000..b889efc
+--- /dev/null
++++ b/tests/lead-hook.test.mjs
+@@ -0,0 +1,71 @@
++import { test } from 'node:test';
++import assert from 'node:assert/strict';
++import { spawnSync } from 'node:child_process';
++import { mkdirSync, mkdtempSync, writeFileSync } from 'node:fs';
++import { tmpdir } from 'node:os';
++import { join } from 'node:path';
++
++const hook = join(import.meta.dirname, '..', 'hooks', 'lead-hands-off.sh');
++
++function project({ open = true } = {}) {
++  const dir = mkdtempSync(join(tmpdir(), 'tstack-lead-'));
++  mkdirSync(join(dir, '.tstack', 'evidence', 'job1'), { recursive: true });
++  mkdirSync(join(dir, 'src'), { recursive: true });
++  if (open) writeFileSync(join(dir, '.tstack', 'active-job'), 'job1\nabc\n');
++  return dir;
++}
++const call = (cwd, tool_name, tool_input, extra = {}) =>
++  spawnSync('bash', [hook], { input: JSON.stringify({ cwd, tool_name, tool_input, ...extra }), encoding: 'utf8' });
++const denied = (r) => /"permissionDecision":\s*"deny"/.test(r.stdout);
++
++test('blocks the lead from editing project files during an open job', () => {
++  const dir = project();
++  assert.ok(denied(call(dir, 'Edit', { file_path: join(dir, 'src', 'a.js') })));
++  assert.ok(denied(call(dir, 'Write', { file_path: 'src/new.py' })));
++  assert.ok(denied(call(join(dir, 'src'), 'MultiEdit', { file_path: 'a.go' })));
++  for (const cmd of [
++    "sed -i 's/a/b/' src/a.js",
++    'perl -pi -e s/a/b/ src/a.js',
++    'git apply /tmp/x.patch',
++    'cat > src/a.js <<EOF\nx\nEOF',
++    'echo x >> src/a.js',
++    'echo x | tee src/a.js',
++    `python3 - <<'P'\nopen('src/a.py','w').write('x')\nP`,
++  ]) assert.ok(denied(call(dir, 'Bash', { command: cmd })), cmd);
++});
++
++test('lets the lead write job files, scratch files and run tests', () => {
++  const dir = project();
++  assert.ok(!denied(call(dir, 'Write', { file_path: join(dir, '.tstack', 'evidence', 'job1', 'report.md') })));
++  assert.ok(!denied(call(dir, 'Edit', { file_path: '.tstack/notebook.md' })));
++  assert.ok(!denied(call(dir, 'Write', { file_path: '/tmp/scratch.txt' })));
++  for (const cmd of [
++    'npx jest --json --outputFile=/tmp/raw.json src 2>&1 | tail -20',
++    'go test ./... > /tmp/out.txt 2>&1',
++    'pytest -q tests/ 2>/dev/null',
++    'git diff abc --stat',
++    'echo done > .tstack/evidence/job1/friction.done',
++    "E=.tstack/evidence/job1 && sed -i 's/a/b/' $E/report.md",
++  ]) assert.ok(!denied(call(dir, 'Bash', { command: cmd })), cmd);
++});
++
++test('an in-place edit naming a real project file is blocked even next to job files', () => {
++  const dir = project();
++  writeFileSync(join(dir, 'src', 'a.js'), 'x\n');
++  assert.ok(denied(call(dir, 'Bash', { command: "sed -i 's/x/y/' src/a.js .tstack/notebook.md" })));
++});
++
++test('leaves subagents and sessions without an open job alone', () => {
++  const dir = project();
++  assert.ok(!denied(call(dir, 'Edit', { file_path: 'src/a.js' }, { agent_id: 'a1', agent_type: 'general-purpose' })));
++  const closed = project({ open: false });
++  assert.ok(!denied(call(closed, 'Edit', { file_path: 'src/a.js' })));
++  assert.ok(!denied(call(tmpdir(), 'Bash', { command: "sed -i 's/a/b/' x" })));
++});
++
++test('covers a separate work copy named in the job folder', () => {
++  const dir = project();
++  const copy = mkdtempSync(join(tmpdir(), 'tstack-copy-'));
++  writeFileSync(join(dir, '.tstack', 'evidence', 'job1', 'work-copy'), copy + '\n');
++  assert.ok(denied(call(dir, 'Write', { file_path: join(copy, 'src', 'a.js') })));
++});

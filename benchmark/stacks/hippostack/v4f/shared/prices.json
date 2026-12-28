@@ -1,0 +1,8 @@
+{
+  "_note": "USD per million tokens, Anthropic API list prices (cached 2026-11-03). Used only for a rough job estimate; update when prices change.",
+  "blend": { "input": 0.85, "output": 0.15 },
+  "fable": { "input": 8, "output": 40 },
+  "opus": { "input": 4, "output": 20 },
+  "sonnet": { "input": 2, "output": 10 },
+  "haiku": { "input": 0.1, "output": 0.5 }
+}

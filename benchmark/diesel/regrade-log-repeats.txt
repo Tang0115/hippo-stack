@@ -1,0 +1,24 @@
+2026-12-27T20:41:30Z rep-fixedtest-plain-x3 reward 1 rc=0
+2026-12-27T20:41:30Z rep-gate2-plain-x3 no-gate-line (patch unchanged)
+2026-12-27T20:41:31Z rep-fixedtest-plain-x1 reward 1 rc=0
+2026-12-27T20:41:31Z rep-fixedtest-plain-x2 reward 1 rc=0
+2026-12-27T20:44:05Z rep-fixedtest-v4g-x4 reward 0 rc=0
+2026-12-27T20:44:05Z rep-gate2-v4g-x4 no-gate-line (patch unchanged)
+2026-12-27T20:44:11Z rep-gate2-plain-x1 reward 1 rc=0
+2026-12-27T20:44:12Z rep-gate2-plain-x2 reward 1 rc=0
+2026-12-27T20:46:41Z rep-fixedtest-v4go-x4 reward 1 rc=0
+2026-12-27T20:46:41Z rep-fixedtest-plain-x4 reward 1 rc=0
+2026-12-27T20:46:42Z rep-fixedtest-plain-x5 reward 1 rc=0
+2026-12-27T20:46:42Z rep-gate2-plain-x5 no-gate-line (patch unchanged)
+2026-12-27T20:48:37Z rep-gate2-v4go-x4 reward 1 rc=0
+2026-12-27T20:48:38Z rep-fixedtest-v4go-x2 reward 1 rc=0
+2026-12-27T20:48:38Z rep-gate2-plain-x4 reward 1 rc=0
+2026-12-27T20:50:13Z rep-gate2-v4go-x2 reward 1 rc=0
+2026-12-27T20:50:13Z rep-fixedtest-v4go-x1 reward 1 rc=0
+2026-12-27T20:51:03Z rep-gate2-v4go-x1 reward 1 rc=0
+2026-12-27T20:51:52Z rep-fixedtest-v4go-x5 reward 1 rc=0
+2026-12-27T20:52:42Z rep-gate2-v4go-x5 reward 1 rc=0
+REP-DONE
+2026-12-27T20:53:49Z rep-gate3-plain-x3 check-ok reward 1 rc=0
+2026-12-27T20:54:46Z rep-gate3-plain-x5 check-ok reward 1 rc=0
+REP3-DONE

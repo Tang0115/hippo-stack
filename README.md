@@ -29,7 +29,7 @@ bash benchmark/rebuild.sh                  # charts and tables from the publishe
 python3 -I benchmark/checks/check_all.py   # numbers, denominators, charts and links
 ```
 
-Data dictionary, preregistrations, deviation logs, the harness and the claim ledger are in [`benchmark/`](benchmark/README.md). Illustrations are in [`assets/images/`](assets/images/) and the 30 charts in [`benchmark/charts/`](benchmark/charts/). To cite it, use [`CITATION.cff`](CITATION.cff).
+Data dictionary, preregistrations, deviation logs, exact stack versions, the runner and graders, the Diesel experiment, the claim ledger and [reproduction steps](benchmark/REPRODUCE.md) are in [`benchmark/`](benchmark/README.md). Limitations: report [Chapter 17](TECHNICAL_REPORT.md#17-limitations-and-fine-print). Illustrations are in [`assets/images/`](assets/images/) and the 30 charts in [`benchmark/charts/`](benchmark/charts/). To cite it, use [`CITATION.cff`](CITATION.cff).
 
 ## How it works
 

@@ -1,0 +1,96 @@
+diff --git a/README.md b/README.md
+index e2238f9..f85b8cd 100644
+--- a/README.md
++++ b/README.md
+@@ -5,27 +5,41 @@ what you want in plain words and get back results with proof.
+ 
+ ## How it works
+ 
++You say what you want in plain words. tstack picks a lane for the job, does it, and hands back a
++results report: proof, how to check it yourself, and what wasn't tested.
++
++**Most jobs: solo lane, on Haiku.** The `tstack` launcher starts the session on Haiku (in a
++measured 13-file job it wrote code as correct and clean as Opus, at about 1/27 of the cost).
++Any job one session can do, up to about 30 files, is done by that one session: a short brief,
++the build, a test for every promised item, the report. A risky job (login, permissions, payments,
++existing user data) is handed to one Opus helper to do, plus one fresh reviewer: not a team. If
++Haiku's own proof still fails after two honest fixes, it hands the rest to Opus.
++
++**Too big for one session: fast lane.** Over about 30 files and work that splits into independent
++parts: Opus manages, Sonnet helpers build and test in parallel, Opus reviews. No Fable.
++
++**Too big for one session and risky, or when you ask for "the full team": full lane.**
++
+ ```
+ You (plain words)
+   -> Fable (CTO)        turns your words into a real engineering job, adds edge cases and extras
+   -> Opus (manager)     plans it; Fable checks the plan
+-  -> Sonnet (developer) builds it; Opus reviews and sends fixes back
++  -> Sonnet (developer) builds it; Opus reviews and sends fixes back until it passes
+   -> Sonnet (tester)    uses the real app, headless, like a person would
++  -> Opus               checks the evidence
+   -> Fable              final check
+-  -> You                a results report: proof, how to check it yourself, what wasn't tested
++  -> You                the results report
+ ```
+ 
++Why solo is the default: in tstack's own benchmarks, helpers on a 13-file job cost 3x and took
++5x as long for the same result, and a full team on an 18-file risky job cost about 15x, because
++each helper re-reads the project. On SWE-Bench Pro's hardest tasks the full lane solved tasks
++the solo lane missed, so it stays one sentence away ("use the full team").
++
+ Agents hand off through one shared job folder, numbered items (B1, E1, X1) that run from your
+ words to the proof, and a fixed answer form that's rejected when it claims "done" without proof
+-(`shared/handoffs.md`, `drivers/trace.mjs`, `drivers/handback.mjs`).
+-
+-Helpers are used sparingly, the way gstack and pstack do it: jobs up to ~30 files are done by
+-one session in your project folder (solo lane), plus one fresh reviewer when the job is risky (login,
+-payments, permissions, existing data). The full team above is only for jobs too big for one session; helpers get a short context pack instead of re-reading the project, a
+-model and effort per role, a 300-word answer limit, cheap read-only scouts for bulk reading, and
+-risk reviewers only when the change touches login, payments, data or complex flows.
+-
+-Opus asks Fable mid-job only when stuck (the same fix failed twice).
++(`shared/handoffs.md`, `drivers/trace.mjs`, `drivers/handback.mjs`). Helpers get a short context
++pack instead of re-reading the project, a model and effort per role, and a 300-word answer limit.
+ Nothing is saved, pushed, or deployed until you say so, every time.
+ 
+ ## It gets better
+@@ -154,3 +168,12 @@ docs/        design spec and build plan
+ 
+ `npm test` runs everything. Skills must stay ≤ 6 KB and every `~/.claude/tstack/...` path
+ they mention must exist (the lint checks both).
++
++## Credits
++
++tstack takes its inspiration from two skill packs, and calls some of their skills directly (see Specialists):
++
++- **[gstack](https://github.com/garrytan/gstack)** by Garry Tan: one command that routes plain requests to playbooks, plus the review, QA and ship workflows and the design, docs, security and monitoring skills.
++- **[pstack](https://github.com/cursor/plugins/tree/main/pstack)** by [poteto](https://x.com/poteto): the depth-first, quality-over-throughput way of working, sparing use of helpers, and the performance and technical-writing playbooks.
++
++tstack's own parts are the plain-words job flow (brief, proof for every item, owner report), the Fable / Opus / Sonnet / Haiku roles, the project notebook and self-improvement loop, and the guard-rail hooks. Credit for the ideas above goes to their authors.
+diff --git a/shared/solo.md b/shared/solo.md
+index 0a4312e..96d08b8 100644
+--- a/shared/solo.md
++++ b/shared/solo.md
+@@ -65,6 +65,11 @@ panel or form, undo). List them all on that action's one line, not as separate i
+   report them, don't fix them.
+ - **No exceptions the owner didn't state.** A promise covers everything its words cover
+   ("in search results" means every kind of search). Never write an X item that narrows a promise.
++- **Spelled-out words are a contract.** Each exact value, order or duty the owner's words name (a literal
++  like `[s.n.]`, "ahead of", "selects the manager") is a B item, read as an output to produce, not an input
++  to match. `grep -rn` that literal in the project's fixtures and expected outputs and add a test row per hit,
++  using that real input. A class or function the owner names with a duty: build it the way its closest
++  sibling in the repo does (grep the sibling's method names and copy the pattern).
+ - **Neighbors.** Behavior next to yours that your change could disturb and no existing test
+   covers: one E item each.
+ - **A bug?** B1 is what should happen instead. Before any fix, write a test in the project's
+@@ -141,7 +146,8 @@ words cover (an empty list, null, letter case, accents, a kind or operator), abo
+ from the code that produces the real data; or if it breaks something that worked before your change. Fix it with
+ the smallest edit and a test row, and prefer deleting your own extra code. Never add a cache, timer, ref or special
+ case for speed, style or code you didn't change: those findings go in the report under NOT TESTED / RISKS, one
+-line each. One round only.
++line each. A finding that would change an output the owner's words spell out goes under RISKS, not into
++the code: the owner's words decide. Never edit a test that matches the owner's words to fit a fix. One round only.
+ 
+ **Then the real app**, only if you changed layout, styling or markup that tests can't see.
+ Otherwise don't start the app: log "journey skipped: tests prove every item" in

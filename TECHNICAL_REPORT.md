@@ -40,7 +40,7 @@ The strongest caveat: I built one of the setups, and I gave each setup one go pe
 14. [Would I still use HippoStack?](#14-would-i-still-use-hippostack)
 15. [What I actually learned](#15-what-i-actually-learned)
 16. [What I want to test next](#16-what-i-want-to-test-next)
-17. [Some fine print](#17-some-fine-print)
+17. [Limitations and fine print](#17-limitations-and-fine-print)
 
 Appendices: [A. Inclusion sensitivity](#appendix-a-inclusion-sensitivity) · [B. Statistics](#appendix-b-statistics-planned-and-added-later) · [C. Cost method and rate card](#appendix-c-cost-method-and-rate-card) · [D. Data and reproduction](#appendix-d-data-and-reproduction) · [E. Figures](#appendix-e-list-of-figures) · [F. Claim ledger and errata](#appendix-f-claim-ledger-and-errata) · [G. References and credits](#appendix-g-references-and-credits) · [Known gaps](#known-gaps)
 
@@ -909,7 +909,10 @@ The one I most want to run is much smaller. Give one agent the dropdown bug and 
 
 ---
 
-## 17. Some fine print
+## 17. Limitations and fine print
+
+The limits that matter most, in one place. Each chapter also states its own where it first matters, and [Known gaps](#known-gaps) lists what can't be checked.
+
 
 - **One run per task and setup.** A one or two task difference is within noise. The Diesel repeats showed the same setup landing 0 of 5 and 4 of 5 depending on who held the pen.
 - **Small samples.** 47 and 19 tasks. The 95% Wilson intervals on solve rates are 11 to 41 points wide.
@@ -1040,7 +1043,7 @@ python3 -I benchmark/checks/check_all.py  # duplicates, denominators, exclusions
 
 On my machine the rebuild reproduces every published chart and chart CSV byte for byte. The run-level CSVs themselves are built from raw result rows that I haven't published (they hold agents' final messages). Rebuilding them from those rows gives byte-identical files.
 
-**Paid reruns** need a Claude subscription or API key, the SWE-Bench Pro and RoadmapBench task images, Docker, and the harness in [`benchmark/harness/`](benchmark/harness/). They cost real money and time, and results will differ run to run. Nothing in the checks or CI calls a model.
+**Paid reruns** need a Claude subscription or API key, the SWE-Bench Pro and RoadmapBench task images, Docker, and the harness in [`benchmark/harness/`](benchmark/harness/). Step-by-step instructions are in [`benchmark/REPRODUCE.md`](benchmark/REPRODUCE.md). The exact pack versions, prompts, models and effort for every setup are in [`benchmark/stacks/`](benchmark/stacks/README.md), and the Diesel experiment's scripts and logs in [`benchmark/diesel/`](benchmark/diesel/README.md). They cost real money and time, and results will differ run to run. Nothing in the checks or CI calls a model.
 
 **Not published:** raw transcripts and result rows, hidden tests and reference solutions, task images, credentials, and my private trace notes.
 

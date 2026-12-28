@@ -1,0 +1,14 @@
+diff --git a/skills/tstack/SKILL.md b/skills/tstack/SKILL.md
+index d0f8881..fcf7871 100644
+--- a/skills/tstack/SKILL.md
++++ b/skills/tstack/SKILL.md
+@@ -9,7 +9,8 @@ The owner speaks plain words and reviews results, not code. You are the **manage
+ 
+ ## Start of every job
+ 
+-1. Sort the lane first. Almost every job is solo: anything up to about 30 files, risky or not
++1. Sort the lane first. **If the owner asks for the full team** (for example "use the full team"), it is the full lane,
++   whatever the size: read `chain.md` and the files below, not `solo.md`. Otherwise almost every job is solo: anything up to about 30 files, risky or not
+    (risk adds one reviewer, `solo.md` step 5). **Solo lane: read only `~/.claude/tstack/shared/solo.md` and follow it; skip the
+    rest of this file.** Other lanes: read `~/.claude/tstack/shared/chain.md`,
+    `~/.claude/tstack/shared/principles.md`, `~/.claude/tstack/shared/safety.md`.

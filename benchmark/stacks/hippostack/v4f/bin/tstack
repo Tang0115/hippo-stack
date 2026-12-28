@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# Start a tstack session on Haiku (the cheap default; tstack steps up to Opus when a job needs it).
+#   tstack                    interactive session, then type what you want
+#   tstack "add dark mode"    start straight away with a request
+if [[ $# -gt 0 ]]; then exec claude --model haiku "/tstack $*"; else exec claude --model haiku; fi

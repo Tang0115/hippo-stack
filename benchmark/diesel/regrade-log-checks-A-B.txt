@@ -1,0 +1,70 @@
+2026-12-26T04:00:20Z control-plain-unchanged reward 0 rc=0
+2026-12-26T04:24:14Z gate-plain reward 1 rc=0
+2026-12-26T04:38:24Z gate-pstack reward 1 rc=0
+2026-12-26T04:49:47Z gate-plain-parallel reward 0 rc=fail
+2026-12-26T04:56:57Z gate-tstack-v4g-opus reward 1 rc=0
+2026-12-26T05:24:27Z gate-tstack-v4k reward 1 rc=0
+2026-12-26T06:02:34Z gate-gstack reward 1 rc=0
+2026-12-26T06:32:25Z gate-v4go-first reward 0 rc=fail
+REGRADE-DONE
+2026-12-26T06:32:37Z fixedtest-check-gold dsl-2.1.0 gold reward 1 rc=solve 28.6m 
+2026-12-26T07:02:11Z fixedtest-check-empty dsl-2.1.0 empty reward 0 empty 14.8m 
+2026-12-26T07:20:47Z fixedtest-plain reward 1 rc=0
+2026-12-26T07:23:42Z fixedtest-tstack-v4g reward 1 rc=0
+2026-12-26T07:28:21Z fixedtest-pstack reward 1 rc=0
+2026-12-26T07:31:41Z fixedtest-tstack-v4j reward 1 rc=0
+2026-12-26T07:36:04Z fixedtest-plain-parallel reward 1 rc=0
+2026-12-26T07:40:23Z fixedtest-tstack-v4g-opus reward 1 rc=0
+2026-12-26T07:44:56Z fixedtest-tstack-v4k reward 1 rc=0
+2026-12-26T07:49:36Z fixedtest-gstack reward 1 rc=0
+2026-12-26T08:01:25Z fixedtest-v4go-first reward 1 rc=0
+FIXEDTEST-DONE
+2026-12-26T08:02:39Z gate2-plain-parallel check-ok  node:internal/modules/cjs/loader:1433
+  throw err;
+  ^
+
+Error: Cannot find module '/root/swebp/rb-explore/regrade/gate2-plain-parallel/grade.json'
+Require stack:
+- /root/swebp/rb-explore/[eval]
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1430:15)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1040:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1045:22)
+    at Function._load (node:internal/modules/cjs/loader:1216:25)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:254:19)
+    at Module.require (node:internal/modules/cjs/loader:1527:12)
+    at require (node:internal/modules/helpers:147:16)
+    at [eval]:1:9
+    at runScriptInThisContext (node:internal/vm:209:10)
+    at node:internal/process/execution:446:12 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [ '/root/swebp/rb-explore/[eval]' ]
+}
+
+Node.js v22.23.3
+2026-12-26T08:03:14Z gate2-v4go-first check-ok  node:internal/modules/cjs/loader:1433
+  throw err;
+  ^
+
+Error: Cannot find module '/root/swebp/rb-explore/regrade/gate2-v4go-first/grade.json'
+Require stack:
+- /root/swebp/rb-explore/[eval]
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1430:15)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1040:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1045:22)
+    at Function._load (node:internal/modules/cjs/loader:1216:25)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:254:19)
+    at Module.require (node:internal/modules/cjs/loader:1527:12)
+    at require (node:internal/modules/helpers:147:16)
+    at [eval]:1:9
+    at runScriptInThisContext (node:internal/vm:209:10)
+    at node:internal/process/execution:446:12 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [ '/root/swebp/rb-explore/[eval]' ]
+}
+
+Node.js v22.23.3
+GATE2-DONE
+2026-12-26T08:05:37Z note: the gate2 attempt above ran without SWEBP_ROOT/SWEBP_TASKS (grader looked for a Mac path), no grade; rerun as gate2b
+2026-12-26T08:14:58Z gate2b-plain-parallel check-ok  reward 1 rc=0
+2026-12-26T08:31:57Z gate2b-v4go-first check-ok  reward 1 rc=0
+GATE2B-DONE

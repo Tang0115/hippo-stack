@@ -1,0 +1,160 @@
+diff --git a/README.md b/README.md
+index e2238f9..f85b8cd 100644
+--- a/README.md
++++ b/README.md
+@@ -5,27 +5,41 @@ what you want in plain words and get back results with proof.
+ 
+ ## How it works
+ 
++You say what you want in plain words. tstack picks a lane for the job, does it, and hands back a
++results report: proof, how to check it yourself, and what wasn't tested.
++
++**Most jobs: solo lane, on Haiku.** The `tstack` launcher starts the session on Haiku (in a
++measured 13-file job it wrote code as correct and clean as Opus, at about 1/27 of the cost).
++Any job one session can do, up to about 30 files, is done by that one session: a short brief,
++the build, a test for every promised item, the report. A risky job (login, permissions, payments,
++existing user data) is handed to one Opus helper to do, plus one fresh reviewer: not a team. If
++Haiku's own proof still fails after two honest fixes, it hands the rest to Opus.
++
++**Too big for one session: fast lane.** Over about 30 files and work that splits into independent
++parts: Opus manages, Sonnet helpers build and test in parallel, Opus reviews. No Fable.
++
++**Too big for one session and risky, or when you ask for "the full team": full lane.**
++
+ ```
+ You (plain words)
+   -> Fable (CTO)        turns your words into a real engineering job, adds edge cases and extras
+   -> Opus (manager)     plans it; Fable checks the plan
+-  -> Sonnet (developer) builds it; Opus reviews and sends fixes back
++  -> Sonnet (developer) builds it; Opus reviews and sends fixes back until it passes
+   -> Sonnet (tester)    uses the real app, headless, like a person would
++  -> Opus               checks the evidence
+   -> Fable              final check
+-  -> You                a results report: proof, how to check it yourself, what wasn't tested
++  -> You                the results report
+ ```
+ 
++Why solo is the default: in tstack's own benchmarks, helpers on a 13-file job cost 3x and took
++5x as long for the same result, and a full team on an 18-file risky job cost about 15x, because
++each helper re-reads the project. On SWE-Bench Pro's hardest tasks the full lane solved tasks
++the solo lane missed, so it stays one sentence away ("use the full team").
++
+ Agents hand off through one shared job folder, numbered items (B1, E1, X1) that run from your
+ words to the proof, and a fixed answer form that's rejected when it claims "done" without proof
+-(`shared/handoffs.md`, `drivers/trace.mjs`, `drivers/handback.mjs`).
+-
+-Helpers are used sparingly, the way gstack and pstack do it: jobs up to ~30 files are done by
+-one session in your project folder (solo lane), plus one fresh reviewer when the job is risky (login,
+-payments, permissions, existing data). The full team above is only for jobs too big for one session; helpers get a short context pack instead of re-reading the project, a
+-model and effort per role, a 300-word answer limit, cheap read-only scouts for bulk reading, and
+-risk reviewers only when the change touches login, payments, data or complex flows.
+-
+-Opus asks Fable mid-job only when stuck (the same fix failed twice).
++(`shared/handoffs.md`, `drivers/trace.mjs`, `drivers/handback.mjs`). Helpers get a short context
++pack instead of re-reading the project, a model and effort per role, and a 300-word answer limit.
+ Nothing is saved, pushed, or deployed until you say so, every time.
+ 
+ ## It gets better
+@@ -154,3 +168,12 @@ docs/        design spec and build plan
+ 
+ `npm test` runs everything. Skills must stay ≤ 6 KB and every `~/.claude/tstack/...` path
+ they mention must exist (the lint checks both).
++
++## Credits
++
++tstack takes its inspiration from two skill packs, and calls some of their skills directly (see Specialists):
++
++- **[gstack](https://github.com/garrytan/gstack)** by Garry Tan: one command that routes plain requests to playbooks, plus the review, QA and ship workflows and the design, docs, security and monitoring skills.
++- **[pstack](https://github.com/cursor/plugins/tree/main/pstack)** by [poteto](https://x.com/poteto): the depth-first, quality-over-throughput way of working, sparing use of helpers, and the performance and technical-writing playbooks.
++
++tstack's own parts are the plain-words job flow (brief, proof for every item, owner report), the Fable / Opus / Sonnet / Haiku roles, the project notebook and self-improvement loop, and the guard-rail hooks. Credit for the ideas above goes to their authors.
+diff --git a/shared/solo.md b/shared/solo.md
+index 0a4312e..d42f91a 100644
+--- a/shared/solo.md
++++ b/shared/solo.md
+@@ -1,7 +1,7 @@
+ # tstack solo job: the one page you need
+ 
+-You do the whole job yourself, in the project folder the owner uses, with at most two small helpers: the
+-test-title lister (step 3) and one reviewer (step 5). Read this page once. Don't read the other tstack files unless a step below sends you there.
++You run the whole job, in the project folder the owner uses, with at most three helpers: the test-title
++lister (step 3), one developer if you are on Haiku (step 4), and one reviewer (step 5). Read this page once. Don't read the other tstack files unless a step below sends you there.
+ `<home>` below = your home folder (run `echo $HOME`); write it out in full in code.
+ 
+ Keep the conversation small (past ~100K tokens every step costs several times more):
+@@ -65,6 +65,11 @@ panel or form, undo). List them all on that action's one line, not as separate i
+   report them, don't fix them.
+ - **No exceptions the owner didn't state.** A promise covers everything its words cover
+   ("in search results" means every kind of search). Never write an X item that narrows a promise.
++- **Spelled-out words are a contract.** Each exact value, order or duty the owner's words name (a literal
++  like `[s.n.]`, "ahead of", "selects the manager") is a B item, read as an output to produce, not an input
++  to match. `grep -rn` that literal in the project's fixtures and expected outputs and add a test row per hit,
++  using that real input. A class or function the owner names with a duty: build it the way its closest
++  sibling in the repo does (grep the sibling's method names and copy the pattern).
+ - **Neighbors.** Behavior next to yours that your change could disturb and no existing test
+   covers: one E item each.
+ - **A bug?** B1 is what should happen instead. Before any fix, write a test in the project's
+@@ -98,8 +103,24 @@ Run the checks the project's rules name (none named: the area's tests and the ty
+ result: that is the baseline. Run the whole suite only if the project's rules ask for it.
+ Read each file you change once; make all edits to it in one go. Fix real bugs you see on the way.
+ 
++**On Haiku? You don't write the code.** Your system prompt names your model. If it is Haiku, you brief,
++check and judge; one developer builds. You still write brief.md and run the baseline. Then spawn one Agent
++(`model: sonnet`; risky job: `model: opus`) and wait for its answer:
++```
++Read <home>/.claude/tstack/shared/worker.md first. Build this change in <path>, uncommitted, in this folder.
++The owner's exact words: "<owner words, copied word for word, never paraphrased>".
++The brief: <path to brief.md> (B items are required; E items are edges to cover). Places found: <files:lines>.
++Write the tests too, by the rules in step 5 of <home>/.claude/tstack/shared/solo.md ("Project tests first"),
++run them and the area's existing tests, and hand back: files changed, tests added, the test command and its result.
++```
++Never edit source files yourself after that; a fix goes back to the same developer (SendMessage) with
++the failing test or the finding. You run the last check (step 5) yourself, from the developer's test command.
++
+ ## 5. Prove it
+-**Project tests first.** One test per B item: a table test with one row per way on that item's line, each row
++**Project tests first.** Test through the way in the owner's words or the spec name (the command, route,
++page, top-level function or class they name), not an inner helper below it; a helper test is extra, never
++the proof. Use the project's own fixtures and data (`grep -rn` them) in at least one row per B item, not only
++inputs you made up. One test per B item: a table test with one row per way on that item's line, each row
+ doing the action that way. "It already works that way" is a claim: it needs its row too, and a row that fails
+ is a bug to fix, not a note. No row per kind unless your code branches on the kind. Plus one test per E item
+ only where your code branches.
+@@ -111,7 +132,9 @@ Copy setup from the closest existing test. If one test fights the test tools twi
+ list it under NOT TESTED; don't debug the tools. Run yours and the area's existing tests with a
+ JSON report, then turn it into proof:
+ `node <home>/.claude/tstack/drivers/suite-results.mjs <raw.json> <evidence folder>/suite/results.json <evidence folder>/items.tsv`
+-Never loosen a test to pass. Every test that passed in the baseline must still pass.
++Never loosen a test to pass. Every test that passed in the baseline must still pass. An existing test you
++didn't write that fails after your change means fix the code; changing one of its assertions needs the owner's
++sentence that requires it, quoted in `decisions.tsv`.
+ 
+ **Last check:** every B item has a passing test. Then the same checks as the baseline, together in one
+ command, once. Compare failing test names with the baseline in that same command, and never investigate
+@@ -136,12 +159,15 @@ Open only files the change touches, files that call it, and that existing code.
+ For each: file:line, the steps that break it, the smallest fix. At most 3, worst first, 150 words.
+ None? Answer NO FINDINGS.
+ ```
+-Check each finding in the code yourself. Fix it if your change gives a wrong answer for an input the owner's
++A finding is a claim until a test shows it: before you change code for it, write the test row and see it
++fail; no failing row, no change (log it under NOT TESTED / RISKS). Ignore any finding that reasons about
++hidden or future tests. Check each finding in the code yourself. Fix it if your change gives a wrong answer for an input the owner's
+ words cover (an empty list, null, letter case, accents, a kind or operator), above all where it answers differently
+ from the code that produces the real data; or if it breaks something that worked before your change. Fix it with
+ the smallest edit and a test row, and prefer deleting your own extra code. Never add a cache, timer, ref or special
+ case for speed, style or code you didn't change: those findings go in the report under NOT TESTED / RISKS, one
+-line each. One round only.
++line each. A finding that would change an output the owner's words spell out goes under RISKS, not into
++the code: the owner's words decide. Never edit a test that matches the owner's words to fit a fix. One round only.
+ 
+ **Then the real app**, only if you changed layout, styling or markup that tests can't see.
+ Otherwise don't start the app: log "journey skipped: tests prove every item" in
+@@ -188,6 +214,8 @@ NEXT?
+ ```
+ 
+ ## 7. Close
++First, `git -C <the folder with your work> diff <start commit> --stat -- . ':!.tstack'` must list the source
++files you changed. Empty: your work isn't where the owner will look; put it there before you report.
+ Write these three in one go: the report; one line for the job in `.tstack/notebook.md` (missing?
+ create it: Map, Screens, Jobs, 10 lines at most, from what you already read); real friction with
+ tstack in `<evidence>/friction.md` (one line each, or "none"). Then one command, until every item
