@@ -4,6 +4,7 @@
   "private": true,
   "type": "module",
   "description": "Claude Code skill pack: Fable/Opus/Sonnet chain, headless user-style testing, project notebook.",
+  "license": "MIT",
   "scripts": {
     "test": "node --test tests/"
   },

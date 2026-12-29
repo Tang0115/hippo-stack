@@ -214,3 +214,7 @@ hippostack takes its inspiration from two skill packs, and calls some of their s
 - **[pstack](https://github.com/cursor/plugins/tree/main/pstack)** by Lauren Tan ([poteto](https://x.com/poteto)): the depth-first, quality-over-throughput way of working, sparing use of helpers, and the performance and technical-writing playbooks.
 
 hippostack's own parts are the plain-words job flow (brief, proof for every item, owner report), the Fable / Opus / Sonnet / Haiku roles, the project notebook and self-improvement loop, and the guard-rail hooks. Credit for the ideas above goes to their authors.
+
+## License
+
+MIT, see [LICENSE](LICENSE). gstack and pstack keep their own licences (both MIT). The benchmark tasks come from SWE-Bench Pro and RoadmapBench and stay under their own terms.
